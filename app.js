@@ -57,7 +57,7 @@ const GROUPERS = {
   theme: { keys: (g) => [g.theme] },
   publisher: { keys: publishers },
   type: { keys: (g) => [g.type], order: TYPE_ORDER },
-  cubby: { keys: (g) => [g.cubby ? cubbyLabel(g.cubby) : "Not placed"] },
+  cubby: { keys: (g) => [cubbyLabel(g.cubby)] },
 };
 
 const SORTS = {
@@ -104,7 +104,10 @@ let games = [];
 let shelf = null; // data/shelf.json + data/shelf-plan.json, if present
 const ROW_NAMES = ["Top row", "2nd row", "3rd row", "4th row", "5th row", "6th row"];
 function cubbyLabel(id) {
+  if (!id) return "Not on the shelf";
   if (!shelf) return id;
+  const off = shelf.sections.find((s) => s.offShelf && (s.cubby ?? "OFF") === id);
+  if (off) return `${off.label ?? off.name} (${(off.place ?? "off the shelf").toLowerCase()})`;
   const r = id.charCodeAt(0) - 65, c = Number(id.slice(1)) - 1;
   const row = r === shelf.rows - 1 ? "Bottom row" : ROW_NAMES[r];
   const col = shelf.columns === 3 ? ["left", "middle", "right"][c] : `column ${c + 1}`;
@@ -116,16 +119,21 @@ function shelfMapHtml(list, idx) {
   const secIdx = (g) => shelf.sections.findIndex((x) => x.name === g.section);
   const order = (g) => [secIdx(g), g.box ?? (g.expands ?? g.name), g.expands ? 1 : 0, g.name];
   const cmp = (a, b) => { const x = order(a), y = order(b); return x[0] - y[0] || byTitle(x[1], y[1]) || x[2] - y[2] || byTitle(x[3], y[3]); };
-  const cells = shelf.plan.cubbies.map((c) => {
+  const extra = [
+    ...shelf.sections.filter((s) => s.offShelf).map((s) => ({ id: s.cubby ?? "OFF", label: s.label ?? s.name, sections: [s.place ?? "Off the shelf"] })),
+    { id: undefined, label: "Not on the shelf", sections: ["No room; stored elsewhere"] },
+  ];
+  for (const g of list) if (!g.cubby) (inCubby.get(undefined) ?? inCubby.set(undefined, []).get(undefined)).push(g);
+  const cells = [...shelf.plan.cubbies, ...extra.filter((c) => inCubby.get(c.id)?.length)].map((c) => {
     const items = (inCubby.get(c.id) ?? []).sort(cmp);
     return `<section class="cubby${items.length ? "" : " dim"}">
-      <header><strong>${esc(c.id)}</strong> <span>${esc(c.sections.join(" + ") || "Empty")}</span>
-        <span class="fill" title="About ${c.fill}% of the width used"><i style="width:${Math.min(100, c.fill)}%"></i></span></header>
-      <ul>${items.map((g, i) => `${c.sections.length > 1 && (i === 0 || items[i - 1].section !== g.section) ? `<li class="sec">${esc(g.section ?? "")}</li>` : ""}<li${g.expands ? ' class="exp" title="Expansion: stack it beside its base game"' : ""}><button class="link plain" data-i="${idx.get(g)}">${g.image ? `<img src="${esc(g.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : "<span class=\"noimg\"></span>"}${esc(g.name)}</button></li>`).join("")}</ul>
+      <header><strong>${esc(c.label ?? c.id)}</strong> <span>${esc(c.sections.join(" + ") || "Empty")}</span>
+        ${c.fill == null ? "" : `<span class="fill" title="About ${c.fill}% full"><i style="width:${Math.min(100, c.fill)}%"></i></span>`}</header>
+      <ul>${items.map((g, i) => `${c.fill != null && c.sections.length > 1 && (i === 0 || items[i - 1].section !== g.section) ? `<li class="sec">${esc(g.section ?? "")}</li>` : ""}<li${g.expands ? ' class="exp" title="Expansion: stack it beside its base game"' : ""}><button class="link plain" data-i="${idx.get(g)}">${g.image ? `<img src="${esc(g.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : "<span class=\"noimg\"></span>"}${esc(g.name)}</button></li>`).join("")}</ul>
     </section>`;
   });
   const note = shelf.sections.map((x) => `<b>${esc(x.name)}</b>: ${esc(x.note)}`).join(" · ");
-  return `<p class="count">Each cubby is ${shelf.cubbyWidth}″ × ${shelf.cubbyHeight}″. Big boxes stand on edge with smaller ones laid flat on top; the bar shows roughly how full each cubby is. Filtered-out games are hidden. ${note}</p>
+  return `<p class="count">Each cubby is ${shelf.cubbyWidth}″ × ${shelf.cubbyHeight}″, and the top row (A) stands on top of the bookcase. Boxes stand on edge like books; the bar shows roughly how full each cubby is. Filtered-out games are hidden. ${note}</p>
     <div class="shelf" style="grid-template-columns:repeat(${shelf.columns},minmax(0,1fr))">${cells.join("")}</div>`;
 }
 let visible = [];

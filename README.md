@@ -69,12 +69,13 @@ image URL yourself).
 | `genres` | List; reuse existing ones where possible (`Cooperative`, `Strategy`, `Deck-building`, `Bluffing`…) |
 | `theme` | One setting, e.g. `Fantasy`, `Space`, `Disney`, `Trains` |
 | `box` | Name of a box that holds several games (e.g. `AEG Black Box`); those games are listed separately but shelved together |
+| `series` | Games of one family (e.g. `Pandemic`, `Carcassonne`); they're always shelved side by side. Set `shelfSection` on each if they'd otherwise land in different sections |
 | `bggId` | The number in the game's BoardGameGeek URL |
 | `image` | Cover image URL. Add `"imageLocked": true` to stop scripts replacing it |
 | `cubby`, `section` | Where it lives on the shelf. Written by `plan-shelf`; edit `cubby` by hand to move a game |
 | `shelfSection` | Puts a game in a named shelf section, overriding the automatic choice |
 | `size` | Box `[length, width, depth]` in inches. Add `"sizeLocked": true` if BGG's size is wrong |
-| `value` | `low`, `mid` or `high` replacement cost, if the guess is wrong. High-value games stay off the bottom row |
+| `value` | `low`, `mid` or `high`: how hard the game is to replace, if the guess is wrong. Only `low` games (cheap, still in print) go on the bottom row, where small children can reach |
 | `needsReview` | `true` marks details that are a best guess; the site shows a note |
 
 Expansions and accessories are hidden unless **Show expansions & accessories** is ticked.
@@ -99,7 +100,7 @@ changing anything.
 
 The site's **Group by → Shelf map** shows which cubby every game is in. The shelf is
 described in `data/shelf.json`: 3 × 4 cubbies, each 32″ wide and 17″ tall, with rows A
-(top) to D (bottom) and columns 1 to 3. Games are grouped into sections, which fill the
+(top) to D (bottom) and columns 1 to 3. Row A is the top of the bookcase. Games are grouped into sections, which fill the
 shelf top-left first in the order listed there:
 
 1. **Grown-ups only**: adult-content games, top shelf
@@ -107,19 +108,29 @@ shelf top-left first in the order listed there:
 3. **Co-op**
 4. **Two-player**
 5. **Family**
-6. **Card game bin**: small card games, loose in a bin
-7. **Party, word & trivia**
-8. **Kids**: always the bottom row
+6. **Card game bin**: small card games, loose in a bin stored next to the shelf (cubby `OFF`)
+7. **Legacy & less-used**: legacy games, which can only be played through once, stored
+   away from the shelf with the less-used games (cubby `STORE`). Every game with the
+   Legacy genre goes here (the section's `genre` in `shelf.json`).
+8. **Party, word & trivia**
+9. **Kids**: the bottom row
 
-Since the pricier games sort first, cheap ones end up low, near the kids' games.
-Expansions sit with their base game, and games that share a `box` stay together.
-Boxes stand on edge, and small ones lie flat in the space above them. A cubby counts as
-full at 78% so there's room to get games out. Games with no BoardGameGeek size get a
-typical size for their style.
+Only cheap, easy-to-replace games (`value` `low`) go on the bottom row: the kids' games
+first, then low-value games from the other sections, party games first. Kids' games that
+aren't cheap go up with the family games. Expansions sit with their base game, and games
+that share a `box` or a `series` stay together.
+Boxes stand on edge like books, so each one uses its thickness of shelf width. A cubby
+counts as full when the thicknesses add up to 1.15 × its width (`fillLimit`), since a few
+small boxes end up lying flat on top. That figure was measured on the real shelf. Games
+with no BoardGameGeek size get a typical size for their style.
+
+The collection is bigger than the shelf. Games that don't fit have no cubby, and the site
+lists them under **Not on the shelf**. `fullCubbies` in `shelf.json` lists cubbies that
+are full in real life, and new games are never put there.
 
 Plain `plan-shelf` never moves a game that already has a cubby. Each new game goes in the
-emptiest cubby that already holds its section. If none has room, it says so, and
-`--fresh` re-sorts everything.
+emptiest cubby that already holds its section. If none has room, the game is listed as not
+on the shelf. `--fresh` re-sorts everything, ignoring `fullCubbies`.
 
 ## Running locally
 

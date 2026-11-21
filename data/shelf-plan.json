@@ -3,16 +3,17 @@
     {
       "id": "A1",
       "sections": [
+        "Grown-ups only",
         "Strategy & campaigns"
       ],
-      "fill": 63
+      "fill": 92
     },
     {
       "id": "A2",
       "sections": [
         "Strategy & campaigns"
       ],
-      "fill": 73
+      "fill": 97
     },
     {
       "id": "A3",
@@ -20,7 +21,7 @@
         "Strategy & campaigns",
         "Co-op"
       ],
-      "fill": 75
+      "fill": 93
     },
     {
       "id": "B1",
@@ -29,66 +30,65 @@
         "Two-player",
         "Family"
       ],
-      "fill": 78
+      "fill": 99
     },
     {
       "id": "B2",
       "sections": [
         "Family"
       ],
-      "fill": 76
+      "fill": 96
     },
     {
       "id": "B3",
       "sections": [
         "Family"
       ],
-      "fill": 77
+      "fill": 87
     },
     {
       "id": "C1",
       "sections": [
         "Family"
       ],
-      "fill": 76
+      "fill": 95
     },
     {
       "id": "C2",
       "sections": [
-        "Family",
-        "Card game bin",
-        "Party, word & trivia"
+        "Family"
       ],
-      "fill": 77
+      "fill": 98
     },
     {
       "id": "C3",
       "sections": [
-        "Party, word & trivia"
+        "Family"
       ],
-      "fill": 77
+      "fill": 90
     },
     {
       "id": "D1",
       "sections": [
         "Kids",
-        "Family"
+        "Family",
+        "Party, word & trivia"
       ],
-      "fill": 51
+      "fill": 99
     },
     {
       "id": "D2",
       "sections": [
         "Party, word & trivia"
       ],
-      "fill": 77
+      "fill": 98
     },
     {
       "id": "D3",
       "sections": [
         "Party, word & trivia"
       ],
-      "fill": 67
+      "fill": 94
     }
   ]
 }

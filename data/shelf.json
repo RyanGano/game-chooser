@@ -3,7 +3,8 @@
   "rows": 4,
   "cubbyWidth": 32,
   "cubbyHeight": 17,
-  "fillLimit": 0.78,
+  "fillLimit": 1.15,
+  "fullCubbies": [],
   "kidsSection": "Kids",
   "sections": [
     {
@@ -28,8 +29,21 @@
     },
     {
       "name": "Card game bin",
-      "note": "Small-box card games, loose in a bin to dig through",
-      "bin": true
+      "note": "Small-box card games, loose in a bin stored next to the shelf",
+      "bin": true,
+      "offShelf": true,
+      "cubby": "OFF",
+      "label": "Card game bin",
+      "place": "Stored next to the shelf"
+    },
+    {
+      "name": "Legacy & less-used",
+      "note": "Legacy games can only be played through once, so they live with the less-used games away from the shelf",
+      "offShelf": true,
+      "genre": "Legacy",
+      "cubby": "STORE",
+      "label": "Less-used games",
+      "place": "Stored away from the shelf"
     },
     {
       "name": "Party, word & trivia",
@@ -37,10 +51,8 @@
     },
     {
       "name": "Kids",
-      "note": "Always on the bottom row"
+      "note": "Bottom row, along with other cheap, easy-to-replace games"
     }
   ],
-  "note": "Sections fill top-left to bottom-right, most expensive first, so cheap and kid-friendly games end up low.",
-  "cubbyDepth": 15,
-  "binPacking": 0.6
+  "note": "Sections fill top-left to bottom-right, most expensive first, so cheap and kid-friendly games end up low."
 }

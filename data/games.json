@@ -1,5 +1,33 @@
 [
   {
+    "name": "20 Express",
+    "publisher": "Blue Orange Games",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 99,
+    "minAge": 8,
+    "minTime": 10,
+    "maxTime": 10,
+    "difficulty": "Easy",
+    "style": "Puzzle",
+    "genres": [
+      "Puzzle",
+      "Family"
+    ],
+    "theme": "Trains",
+    "description": "Place drawn numbers in your train line to build the longest ascending runs.",
+    "bggId": 103814,
+    "image": "https://cf.geekdo-images.com/vGlITjrYQAKquWeopiy20g__itemrep/img/iySYglimAsJU2O5ICtKIqR2dctk=/fit-in/246x300/filters:strip_icc()/pic3760784.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/103814",
+    "size": [
+      4,
+      3.5,
+      0.5
+    ],
+    "section": "Family",
+    "cubby": "D1"
+  },
+  {
     "name": "30 Second Mysteries",
     "publisher": "University Games",
     "type": "Base game",
@@ -24,13 +52,14 @@
       10,
       3
     ],
-    "cubby": "C2",
+    "cubby": "D1",
     "section": "Party, word & trivia"
   },
   {
     "name": "7 Wonders",
     "publisher": "Repos Production",
     "type": "Base game",
+    "series": "7 Wonders",
     "minPlayers": 3,
     "maxPlayers": 7,
     "minAge": 10,
@@ -53,8 +82,70 @@
       11.7,
       3
     ],
-    "cubby": "B1",
-    "section": "Family"
+    "shelfSection": "Family",
+    "section": "Family",
+    "cubby": "B1"
+  },
+  {
+    "name": "7 Wonders Duel",
+    "publisher": "Repos Production",
+    "type": "Base game",
+    "series": "7 Wonders",
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minAge": 10,
+    "minTime": 30,
+    "maxTime": 30,
+    "difficulty": "Medium",
+    "style": "Card",
+    "genres": [
+      "Drafting",
+      "Strategy",
+      "Civilization"
+    ],
+    "theme": "Ancient",
+    "description": "Two rival civilizations draft cards to win by science, military or points.",
+    "bggId": 173346,
+    "image": "https://cf.geekdo-images.com/zdagMskTF7wJBPjX74XsRw__itemrep@2x/img/MfMm8FX7KX0xxieQowGXpPfJlh4=/fit-in/492x600/filters:strip_icc()/pic2576399.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/173346",
+    "size": [
+      12.1,
+      12.1,
+      2
+    ],
+    "shelfSection": "Family",
+    "section": "Family",
+    "cubby": "B1"
+  },
+  {
+    "name": "Act Your Wage!",
+    "publisher": "Lampo Group",
+    "type": "Base game",
+    "minPlayers": 2,
+    "maxPlayers": 4,
+    "minAge": 10,
+    "minTime": 45,
+    "maxTime": 60,
+    "difficulty": "Easy",
+    "style": "Board",
+    "genres": [
+      "Family",
+      "Educational",
+      "Economic"
+    ],
+    "theme": "Business",
+    "description": "Dave Ramsey's money game: pay off your debts first to win.",
+    "bggId": 87747,
+    "image": "https://cf.geekdo-images.com/zxVVmggfpHJpmnJY9j-k1w__itemrep/img/Py7CTY0tSBSwKQ0sgVjRFfsVUZU=/fit-in/246x300/filters:strip_icc()/pic1657689.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/87747",
+    "needsReview": true,
+    "size": [
+      14.6,
+      10.7,
+      2.2
+    ],
+    "section": "Family",
+    "cubby": "B1"
   },
   {
     "name": "Air, Land & Sea",
@@ -81,7 +172,7 @@
       4.5,
       1.5
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -138,7 +229,7 @@
       5.5,
       1.5
     ],
-    "cubby": "B1",
+    "cubby": "D1",
     "section": "Family"
   },
   {
@@ -166,7 +257,7 @@
       3.8,
       2.4
     ],
-    "cubby": "C2",
+    "cubby": "D1",
     "section": "Party, word & trivia"
   },
   {
@@ -202,6 +293,7 @@
     "name": "Azul",
     "publisher": "Next Move Games",
     "type": "Base game",
+    "series": "Azul",
     "minPlayers": 2,
     "maxPlayers": 4,
     "minAge": 8,
@@ -224,8 +316,9 @@
       5.9,
       2
     ],
-    "cubby": "B1",
-    "section": "Family"
+    "cubby": "B2",
+    "section": "Family",
+    "value": "mid"
   },
   {
     "name": "Azul: Crystal Mosaic",
@@ -253,8 +346,9 @@
       10.2,
       1.1
     ],
-    "cubby": "B1",
-    "section": "Family"
+    "cubby": "B2",
+    "section": "Family",
+    "value": "mid"
   },
   {
     "name": "Back to the Future: Dice Through Time",
@@ -339,7 +433,7 @@
       8.1,
       4
     ],
-    "cubby": "C2",
+    "cubby": "D1",
     "section": "Party, word & trivia"
   },
   {
@@ -367,8 +461,9 @@
       4.5,
       1.5
     ],
-    "cubby": "B1",
-    "section": "Family"
+    "cubby": "B2",
+    "section": "Family",
+    "value": "mid"
   },
   {
     "name": "Bananagrams",
@@ -395,8 +490,9 @@
       3,
       1
     ],
-    "cubby": "C2",
-    "section": "Party, word & trivia"
+    "cubby": "OFF",
+    "section": "Card game bin",
+    "shelfSection": "Card game bin"
   },
   {
     "name": "Bang!",
@@ -426,7 +522,7 @@
     "bggVerified": true,
     "imageLocked": true,
     "sizeLocked": true,
-    "cubby": "B1",
+    "cubby": "B2",
     "section": "Family"
   },
   {
@@ -454,13 +550,43 @@
       10.6,
       2
     ],
-    "cubby": "C3",
+    "cubby": "D1",
+    "section": "Party, word & trivia"
+  },
+  {
+    "name": "Befudiom",
+    "publisher": "Merriam-Webster",
+    "type": "Base game",
+    "minPlayers": 4,
+    "maxPlayers": 99,
+    "minAge": 8,
+    "minTime": 30,
+    "maxTime": 30,
+    "difficulty": "Easy",
+    "style": "Word",
+    "genres": [
+      "Word",
+      "Party",
+      "Acting",
+      "Drawing"
+    ],
+    "theme": "Words",
+    "description": "Teams act, draw, spell and shout out clues to guess idioms.",
+    "bggId": 30228,
+    "image": "https://cf.geekdo-images.com/zGp1Wb6DySM7hu2VdGQsZg__itemrep/img/9uI9W31GC07VsB-sh_2MtzYMJiY=/fit-in/246x300/filters:strip_icc()/pic222509.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/30228",
+    "size": [
+      6.5,
+      6.5,
+      6.5
+    ],
     "section": "Party, word & trivia"
   },
   {
     "name": "Black Box: Guildhall",
     "publisher": "Alderac Entertainment Group (AEG)",
     "type": "Standalone",
+    "box": "AEG Black Box",
     "minPlayers": 2,
     "maxPlayers": 4,
     "minAge": 12,
@@ -474,7 +600,6 @@
     ],
     "theme": "Medieval",
     "description": "Build sets of professions whose powers let you steal, trade and score.",
-    "box": "AEG Black Box",
     "bggId": 169814,
     "image": "https://cf.geekdo-images.com/6wyvet2Ru6fI6oIRn5-C6g__itemrep@2x/img/hRXMMWSnxnEZprAzEI2xLS2jqzk=/fit-in/492x600/filters:strip_icc()/pic2356372.jpg",
     "imageCredit": "https://boardgamegeek.com/boardgame/169814",
@@ -490,6 +615,7 @@
     "name": "Black Box: Maximum Throwdown: Overload",
     "publisher": "Alderac Entertainment Group (AEG)",
     "type": "Standalone",
+    "box": "AEG Black Box",
     "minPlayers": 2,
     "maxPlayers": 6,
     "minAge": 10,
@@ -503,7 +629,6 @@
     ],
     "theme": "Fighting",
     "description": "Throw cards onto the table to cover opponents and trigger powers.",
-    "box": "AEG Black Box",
     "bggId": 169814,
     "image": "https://cf.geekdo-images.com/6wyvet2Ru6fI6oIRn5-C6g__itemrep@2x/img/hRXMMWSnxnEZprAzEI2xLS2jqzk=/fit-in/492x600/filters:strip_icc()/pic2356372.jpg",
     "imageCredit": "https://boardgamegeek.com/boardgame/169814",
@@ -519,6 +644,7 @@
     "name": "Black Box: Seventh Hero",
     "publisher": "Alderac Entertainment Group (AEG)",
     "type": "Standalone",
+    "box": "AEG Black Box",
     "minPlayers": 2,
     "maxPlayers": 6,
     "minAge": 10,
@@ -532,7 +658,6 @@
     ],
     "theme": "Fantasy",
     "description": "A fast shedding card game where seven heroes battle to get rid of their hands.",
-    "box": "AEG Black Box",
     "bggId": 169814,
     "image": "https://cf.geekdo-images.com/6wyvet2Ru6fI6oIRn5-C6g__itemrep@2x/img/hRXMMWSnxnEZprAzEI2xLS2jqzk=/fit-in/492x600/filters:strip_icc()/pic2356372.jpg",
     "imageCredit": "https://boardgamegeek.com/boardgame/169814",
@@ -548,6 +673,7 @@
     "name": "Black Box: Trains",
     "publisher": "Alderac Entertainment Group (AEG)",
     "type": "Standalone",
+    "box": "AEG Black Box",
     "minPlayers": 2,
     "maxPlayers": 4,
     "minAge": 12,
@@ -561,7 +687,6 @@
     ],
     "theme": "Trains",
     "description": "Deck-building meets route building on a railway map.",
-    "box": "AEG Black Box",
     "bggId": 169814,
     "image": "https://cf.geekdo-images.com/6wyvet2Ru6fI6oIRn5-C6g__itemrep@2x/img/hRXMMWSnxnEZprAzEI2xLS2jqzk=/fit-in/492x600/filters:strip_icc()/pic2356372.jpg",
     "imageCredit": "https://boardgamegeek.com/boardgame/169814",
@@ -619,12 +744,17 @@
     ],
     "theme": "Movies",
     "description": "Teams name, quote and act out movies in a race against the clock.",
-    "cubby": "C3",
+    "cubby": "D2",
     "section": "Party, word & trivia",
     "bggId": 272438,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/OixUz80u_9uHo2cax1hjIw__itemrep@2x/img/TuFQLmsoZMayFns0zbNa4gzl_3E=/fit-in/492x600/filters:strip_icc()/pic6348636.png",
-    "imageCredit": "https://boardgamegeek.com/boardgame/272438"
+    "imageCredit": "https://boardgamegeek.com/boardgame/272438",
+    "size": [
+      9.4,
+      5.6,
+      1.6
+    ]
   },
   {
     "name": "Blockers!",
@@ -651,7 +781,7 @@
       6.8,
       2.8
     ],
-    "cubby": "B1",
+    "cubby": "D1",
     "section": "Family"
   },
   {
@@ -679,7 +809,7 @@
       10.5,
       2
     ],
-    "cubby": "B2",
+    "cubby": "D1",
     "section": "Family"
   },
   {
@@ -707,7 +837,6 @@
       10.2,
       2.2
     ],
-    "cubby": "C3",
     "section": "Party, word & trivia"
   },
   {
@@ -730,13 +859,14 @@
     "bggId": 313100,
     "image": "https://cf.geekdo-images.com/B3ymzCeNVSKDqE2IgImibw__itemrep@2x/img/427ufIfuRGc4zpXMxEmDh9mGAfg=/fit-in/492x600/filters:strip_icc()/pic5501803.jpg",
     "imageCredit": "https://boardgamegeek.com/boardgame/313100",
-    "cubby": "C3",
+    "cubby": "D2",
     "section": "Party, word & trivia"
   },
   {
     "name": "Carcassonne Big Box",
     "publisher": "Z-Man Games",
     "type": "Collection",
+    "series": "Carcassonne",
     "minPlayers": 2,
     "maxPlayers": 6,
     "minAge": 7,
@@ -759,8 +889,9 @@
       12,
       4
     ],
-    "cubby": "B2",
-    "section": "Family"
+    "shelfSection": "Family",
+    "section": "Family",
+    "cubby": "B2"
   },
   {
     "name": "Carcassonne: Abbey & Mayor",
@@ -779,17 +910,24 @@
     ],
     "theme": "Medieval",
     "description": "Expansion adding abbeys, mayors, barns and wagons.",
-    "cubby": "B2",
-    "section": "Family",
     "bggId": 31784,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/QGzPcd0qfC4VV4aQNj-Oug__itemrep@2x/img/qlZe_x0LpQ9NZGH9_-sBjLDSJHM=/fit-in/492x600/filters:strip_icc()/pic3513934.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/31784"
+    "imageCredit": "https://boardgamegeek.com/boardgame/31784",
+    "size": [
+      7.5,
+      5.4,
+      2.6
+    ],
+    "shelfSection": "Family",
+    "section": "Family",
+    "cubby": "B2"
   },
   {
     "name": "Carcassonne: Amazonas",
     "publisher": "Z-Man Games",
     "type": "Standalone",
+    "series": "Carcassonne",
     "minPlayers": 2,
     "maxPlayers": 5,
     "minAge": 8,
@@ -803,17 +941,19 @@
     ],
     "theme": "Jungle",
     "description": "A standalone Carcassonne along the Amazon river with boat racing.",
-    "cubby": "B2",
-    "section": "Family",
     "bggId": 206940,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/_4RAdG5_9sBDHweuwo7jhw__itemrep@2x/img/Hq8sor649yCLG7Tni2iB12o_tPU=/fit-in/492x600/filters:strip_icc()/pic3147391.png",
-    "imageCredit": "https://boardgamegeek.com/boardgame/206940"
+    "imageCredit": "https://boardgamegeek.com/boardgame/206940",
+    "shelfSection": "Family",
+    "section": "Family",
+    "cubby": "B2"
   },
   {
     "name": "Carcassonne: Mists over Carcassonne",
     "publisher": "Hans im Glueck / Z-Man Games",
     "type": "Standalone",
+    "series": "Carcassonne",
     "minPlayers": 1,
     "maxPlayers": 5,
     "minAge": 10,
@@ -835,8 +975,9 @@
       7.5,
       2.4
     ],
-    "cubby": "A3",
-    "section": "Co-op"
+    "shelfSection": "Family",
+    "section": "Family",
+    "cubby": "B2"
   },
   {
     "name": "Carcassonne: The Tower",
@@ -864,8 +1005,9 @@
       4.8,
       1.8
     ],
-    "cubby": "B2",
-    "section": "Family"
+    "shelfSection": "Family",
+    "section": "Family",
+    "cubby": "B2"
   },
   {
     "name": "Cascadia",
@@ -921,7 +1063,6 @@
       10.8,
       2.2
     ],
-    "cubby": "C3",
     "section": "Party, word & trivia"
   },
   {
@@ -948,7 +1089,7 @@
       5.1,
       1.6
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -1006,8 +1147,8 @@
       11.7,
       2.8
     ],
-    "cubby": "D1",
-    "section": "Kids"
+    "cubby": "B2",
+    "section": "Family"
   },
   {
     "name": "Chain Game",
@@ -1027,7 +1168,36 @@
     "description": "A puzzle game; details need checking.",
     "needsReview": true,
     "cubby": "B2",
-    "section": "Family"
+    "section": "Family",
+    "value": "mid"
+  },
+  {
+    "name": "Chronology: Disney Edition",
+    "publisher": "Buffalo Games",
+    "type": "Base game",
+    "minPlayers": 2,
+    "maxPlayers": 8,
+    "minAge": 14,
+    "minTime": 20,
+    "maxTime": 20,
+    "difficulty": "Easy",
+    "style": "Card",
+    "genres": [
+      "Trivia",
+      "Family"
+    ],
+    "theme": "Disney",
+    "description": "Place Disney moments in the right spot on your timeline.",
+    "bggId": 395369,
+    "image": "https://cf.geekdo-images.com/4AwjQ_QQfoPA0DhtwDK9Gg__itemrep@2x/img/noqe6Ac03DrfleJtsPRsykSV_8E=/fit-in/492x600/filters:strip_icc()/pic7626864.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/395369",
+    "size": [
+      7.5,
+      4,
+      1
+    ],
+    "cubby": "OFF",
+    "section": "Card game bin"
   },
   {
     "name": "Circulo",
@@ -1045,7 +1215,7 @@
     ],
     "theme": "Abstract",
     "description": "An abstract game; details need checking.",
-    "cubby": "B2",
+    "cubby": "D1",
     "section": "Family",
     "bggId": 69459,
     "bggVerified": true,
@@ -1077,7 +1247,7 @@
       10.6,
       2.2
     ],
-    "cubby": "B2",
+    "cubby": "D1",
     "section": "Family"
   },
   {
@@ -1098,13 +1268,14 @@
     ],
     "theme": "Programming",
     "description": "Solo logic puzzles that teach programming concepts.",
-    "cubby": "D1",
-    "section": "Kids"
+    "cubby": "B2",
+    "section": "Family"
   },
   {
     "name": "Codenames",
     "publisher": "Czech Games Edition",
     "type": "Base game",
+    "series": "Codenames",
     "minPlayers": 2,
     "maxPlayers": 8,
     "minAge": 10,
@@ -1127,13 +1298,14 @@
       6.3,
       1.6
     ],
-    "cubby": "C3",
+    "shelfSection": "Party, word & trivia",
     "section": "Party, word & trivia"
   },
   {
     "name": "Codenames: Duet",
     "publisher": "Czech Games Edition",
     "type": "Standalone",
+    "series": "Codenames",
     "minPlayers": 2,
     "maxPlayers": 2,
     "minAge": 11,
@@ -1156,13 +1328,14 @@
       9.1,
       2.8
     ],
-    "cubby": "A3",
-    "section": "Co-op"
+    "shelfSection": "Party, word & trivia",
+    "section": "Party, word & trivia"
   },
   {
     "name": "Codenames: Pictures",
     "publisher": "Czech Games Edition",
     "type": "Standalone",
+    "series": "Codenames",
     "minPlayers": 2,
     "maxPlayers": 8,
     "minAge": 10,
@@ -1184,7 +1357,7 @@
       6.3,
       2
     ],
-    "cubby": "C3",
+    "shelfSection": "Party, word & trivia",
     "section": "Party, word & trivia"
   },
   {
@@ -1204,12 +1377,17 @@
     ],
     "theme": "Disney",
     "description": "Answer Disney questions with color cards.",
-    "cubby": "C3",
+    "cubby": "D2",
     "section": "Party, word & trivia",
     "bggId": 277017,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/WbGXKgbJF7Yashr7YPfigg__itemrep@2x/img/pIIVGI1Ptah6WCg74zeZ6s_gnDA=/fit-in/492x600/filters:strip_icc()/pic4669116.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/277017"
+    "imageCredit": "https://boardgamegeek.com/boardgame/277017",
+    "size": [
+      9,
+      6,
+      1.8
+    ]
   },
   {
     "name": "Compatibility",
@@ -1235,7 +1413,6 @@
       8.7,
       2.8
     ],
-    "cubby": "C3",
     "section": "Party, word & trivia"
   },
   {
@@ -1292,13 +1469,44 @@
       6.9,
       2.9
     ],
-    "cubby": "B2",
-    "section": "Family"
+    "cubby": "OFF",
+    "section": "Card game bin",
+    "shelfSection": "Card game bin"
+  },
+  {
+    "name": "Cover Your Assets",
+    "publisher": "Grandpa Beck's Games",
+    "type": "Base game",
+    "minPlayers": 2,
+    "maxPlayers": 6,
+    "minAge": 7,
+    "minTime": 20,
+    "maxTime": 40,
+    "difficulty": "Easy",
+    "style": "Card",
+    "genres": [
+      "Set collection",
+      "Take-that",
+      "Family"
+    ],
+    "theme": "Business",
+    "description": "Stack matching asset pairs and steal your rivals' piles to be first to a million.",
+    "bggId": 121193,
+    "image": "https://cf.geekdo-images.com/dQiQjpVa7mGbyAmrmQsQIA__itemrep@2x/img/zfkmQQaWAp79XbwpIIYZLqTIEoQ=/fit-in/492x600/filters:strip_icc()/pic8689177.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/121193",
+    "size": [
+      5.8,
+      4.1,
+      1.3
+    ],
+    "cubby": "OFF",
+    "section": "Card game bin"
   },
   {
     "name": "Cranium",
     "publisher": "Hasbro",
     "type": "Base game",
+    "series": "Cranium",
     "minPlayers": 4,
     "maxPlayers": 16,
     "minAge": 13,
@@ -1322,8 +1530,8 @@
       11.7,
       2.8
     ],
-    "cubby": "C3",
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "value": "mid"
   },
   {
     "name": "Cranium Booster Box 1",
@@ -1351,8 +1559,8 @@
       5.3,
       3
     ],
-    "cubby": "C3",
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "value": "mid"
   },
   {
     "name": "Crazy 8s",
@@ -1373,8 +1581,35 @@
     "description": "The classic shedding game: match suit or number, eights are wild.",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Crazy_Eights.jpg/500px-Crazy_Eights.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageCredit": "https://en.wikipedia.org/wiki/Crazy_Eights",
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
+  },
+  {
+    "name": "Creationary",
+    "publisher": "LEGO",
+    "type": "Base game",
+    "minPlayers": 3,
+    "maxPlayers": 8,
+    "minAge": 7,
+    "minTime": 30,
+    "maxTime": 60,
+    "difficulty": "Easy",
+    "style": "Party",
+    "genres": [
+      "Party",
+      "Family"
+    ],
+    "theme": "Construction",
+    "description": "Build things out of LEGO bricks until your team guesses what they are.",
+    "bggId": 41833,
+    "image": "https://cf.geekdo-images.com/QZU-UHSJv-q8W5UQ9Je6OQ__itemrep/img/6Dxx4YsWzmXYirNcp3cMvrSwlk0=/fit-in/246x300/filters:strip_icc()/pic508464.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/41833",
+    "size": [
+      17,
+      10.7,
+      2.6
+    ],
+    "section": "Party, word & trivia"
   },
   {
     "name": "Cube Checkers",
@@ -1397,7 +1632,13 @@
     "bggId": 6678,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/Gp6XSHxcBQ2ktybeF0IXOw__itemrep@2x/img/6IuQiE_ggB_qbwkwh6R-CEtWnV0=/fit-in/492x600/filters:strip_icc()/pic36044.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/6678"
+    "imageCredit": "https://boardgamegeek.com/boardgame/6678",
+    "size": [
+      10.5,
+      10.5,
+      2
+    ],
+    "value": "mid"
   },
   {
     "name": "Decrypto",
@@ -1425,8 +1666,64 @@
       6.3,
       2
     ],
-    "cubby": "C3",
+    "cubby": "D2",
     "section": "Party, word & trivia"
+  },
+  {
+    "name": "DICEcapades!",
+    "publisher": "Haywire Group",
+    "type": "Base game",
+    "minPlayers": 2,
+    "maxPlayers": 6,
+    "minAge": 12,
+    "minTime": 30,
+    "maxTime": 30,
+    "difficulty": "Easy",
+    "style": "Party",
+    "genres": [
+      "Party",
+      "Trivia",
+      "Dice"
+    ],
+    "theme": "Humor",
+    "description": "Over 100 dice drive trivia, drawing, word play and physical challenges.",
+    "bggId": 29613,
+    "image": "https://cf.geekdo-images.com/vNN4S31En8wut0RQdCBJ-w__itemrep/img/WjFTX36qjfwMhB-YaTFbYc2g-gA=/fit-in/246x300/filters:strip_icc()/pic336540.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/29613",
+    "size": [
+      10.5,
+      10.5,
+      3
+    ],
+    "section": "Party, word & trivia"
+  },
+  {
+    "name": "Disney Villainous",
+    "publisher": "Ravensburger",
+    "type": "Base game",
+    "minPlayers": 2,
+    "maxPlayers": 6,
+    "minAge": 10,
+    "minTime": 45,
+    "maxTime": 120,
+    "difficulty": "Medium",
+    "style": "Board",
+    "genres": [
+      "Strategy",
+      "Take-that"
+    ],
+    "theme": "Disney",
+    "description": "Play a Disney villain and race to complete your own wicked goal.",
+    "bggId": 256382,
+    "image": "https://cf.geekdo-images.com/7Ej5V5Dq92QdvVFvISfl_A__itemrep@2x/img/ht9-6jbd9IhMFW5GjGEzCO1dvKY=/fit-in/492x600/filters:strip_icc()/pic4216110.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/256382",
+    "size": [
+      10.5,
+      10.5,
+      2.5
+    ],
+    "section": "Strategy & campaigns",
+    "cubby": "A1"
   },
   {
     "name": "Dixit",
@@ -1453,13 +1750,36 @@
       11.7,
       2.8
     ],
-    "cubby": "C3",
     "section": "Party, word & trivia"
+  },
+  {
+    "name": "dnup",
+    "publisher": "Asmodee",
+    "type": "Base game",
+    "minPlayers": 2,
+    "maxPlayers": 5,
+    "minAge": 8,
+    "minTime": 15,
+    "maxTime": 20,
+    "difficulty": "Easy",
+    "style": "Card",
+    "genres": [
+      "Shedding",
+      "Family"
+    ],
+    "theme": "Abstract",
+    "description": "Flip cards to get the right numbers and ditch your hand.",
+    "bggId": 432456,
+    "image": "https://cf.geekdo-images.com/mhNZFwA0kAS0gX2Tjh0pJw__itemrep@2x/img/z9mjQsDJZIqcYBfFQAPmumhEp74=/fit-in/492x600/filters:strip_icc()/pic9490614.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/432456",
+    "cubby": "OFF",
+    "section": "Card game bin"
   },
   {
     "name": "Dominion",
     "publisher": "Rio Grande Games",
     "type": "Base game",
+    "series": "Dominion",
     "minPlayers": 2,
     "maxPlayers": 4,
     "minAge": 13,
@@ -1481,7 +1801,7 @@
       11.7,
       2.8
     ],
-    "cubby": "B2",
+    "cubby": "B3",
     "section": "Family"
   },
   {
@@ -1509,7 +1829,7 @@
       11.7,
       2.8
     ],
-    "cubby": "B2",
+    "cubby": "B3",
     "section": "Family"
   },
   {
@@ -1537,7 +1857,7 @@
       3.6,
       0.8
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -1558,8 +1878,8 @@
     "theme": "Everyday",
     "description": "Drawing and guessing game based on the mobile app.",
     "needsReview": true,
-    "cubby": "C3",
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "value": "mid"
   },
   {
     "name": "Dutch Blitz",
@@ -1580,7 +1900,7 @@
     "description": "A frantic real-time race to play numbered cards onto shared piles.",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Homeschoolers_playing_Dutch_Blitz_at_picnic_gathering.jpg/500px-Homeschoolers_playing_Dutch_Blitz_at_picnic_gathering.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageCredit": "https://en.wikipedia.org/wiki/Dutch_Blitz",
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -1601,8 +1921,38 @@
     ],
     "theme": "Mystery",
     "description": "Use an app to listen to audio clues and piece a mystery together.",
-    "cubby": "A1",
-    "section": "Strategy & campaigns"
+    "cubby": "OFF",
+    "section": "Card game bin",
+    "shelfSection": "Card game bin"
+  },
+  {
+    "name": "Electronic Guesstures",
+    "publisher": "Hasbro",
+    "type": "Base game",
+    "minPlayers": 4,
+    "maxPlayers": 24,
+    "minAge": 10,
+    "minTime": 30,
+    "maxTime": 30,
+    "difficulty": "Easy",
+    "style": "Party",
+    "genres": [
+      "Party",
+      "Acting"
+    ],
+    "theme": "Movies",
+    "description": "Speed charades: act out the words before the handheld snatches them away.",
+    "bggId": 36944,
+    "image": "https://cf.geekdo-images.com/jJWvLBoQ3FfqGCEwMIAHrA__itemrep/img/S5lSB_PSmWGO6CCZqmT4PNs7KY4=/fit-in/246x300/filters:strip_icc()/pic343257.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/36944",
+    "needsReview": true,
+    "size": [
+      10.8,
+      8.1,
+      2.9
+    ],
+    "section": "Party, word & trivia",
+    "value": "mid"
   },
   {
     "name": "Escape: The Curse of the Temple Big Box",
@@ -1659,7 +2009,7 @@
       4.4,
       1.5
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -1680,7 +2030,7 @@
     "theme": "Family",
     "description": "Family challenges and trivia for kids and adults.",
     "needsReview": true,
-    "cubby": "C3",
+    "cubby": "D2",
     "section": "Party, word & trivia"
   },
   {
@@ -1708,7 +2058,6 @@
       10.6,
       2.4
     ],
-    "cubby": "C3",
     "section": "Party, word & trivia"
   },
   {
@@ -1736,7 +2085,7 @@
       9.5,
       2
     ],
-    "cubby": "B2",
+    "cubby": "B3",
     "section": "Family"
   },
   {
@@ -1757,12 +2106,17 @@
     ],
     "theme": "Adventure",
     "description": "Race over the island while dodging rolling fireballs.",
-    "cubby": "B2",
+    "cubby": "B3",
     "section": "Family",
     "bggId": 345435,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/_EGJ_QBZzM6dQC67kORkQw__itemrep@2x/img/n2ag9c6N2Cl5kAMO7g4L9AtAq3c=/fit-in/492x600/filters:strip_icc()/pic6386589.png",
-    "imageCredit": "https://boardgamegeek.com/boardgame/345435"
+    "imageCredit": "https://boardgamegeek.com/boardgame/345435",
+    "size": [
+      18,
+      12,
+      4.3
+    ]
   },
   {
     "name": "Five Crowns",
@@ -1789,7 +2143,7 @@
       5,
       1.5
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -1817,7 +2171,7 @@
       3.6,
       0.9
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -1845,13 +2199,14 @@
       2.3,
       1
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
     "name": "Forbidden Desert",
     "publisher": "Gamewright",
     "type": "Base game",
+    "series": "Forbidden Island",
     "minPlayers": 2,
     "maxPlayers": 5,
     "minAge": 10,
@@ -1873,12 +2228,14 @@
       3
     ],
     "cubby": "A3",
-    "section": "Co-op"
+    "section": "Co-op",
+    "shelfSection": "Co-op"
   },
   {
     "name": "Forbidden Island",
     "publisher": "Gamewright",
     "type": "Base game",
+    "series": "Forbidden Island",
     "minPlayers": 2,
     "maxPlayers": 4,
     "minAge": 10,
@@ -1901,8 +2258,9 @@
       3.3
     ],
     "sizeLocked": true,
-    "cubby": "B1",
-    "section": "Co-op"
+    "cubby": "A3",
+    "section": "Co-op",
+    "shelfSection": "Co-op"
   },
   {
     "name": "Formula D",
@@ -1957,7 +2315,8 @@
       2.2
     ],
     "cubby": "B3",
-    "section": "Family"
+    "section": "Family",
+    "value": "mid"
   },
   {
     "name": "Fortune and Glory: Rise of the Crimson Hand",
@@ -1981,12 +2340,18 @@
     "bggId": 140149,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/DHbs60utzSZjk2mYWUTdMg__itemrep@2x/img/xA9tLJ0Os1Uqf5SdRy-se0fMU_g=/fit-in/492x600/filters:strip_icc()/pic1610080.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/140149"
+    "imageCredit": "https://boardgamegeek.com/boardgame/140149",
+    "size": [
+      12,
+      7.5,
+      2.8
+    ]
   },
   {
     "name": "Fortune and Glory: The Cliffhanger Game",
     "publisher": "Flying Frog Productions",
     "type": "Base game",
+    "series": "Fortune and Glory",
     "minPlayers": 1,
     "maxPlayers": 8,
     "minAge": 12,
@@ -2065,8 +2430,8 @@
       12,
       4
     ],
-    "cubby": "D2",
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "value": "mid"
   },
   {
     "name": "Galactic Destiny",
@@ -2188,8 +2553,8 @@
     "theme": "Everyday",
     "description": "A party game; details need checking.",
     "needsReview": true,
-    "cubby": "D2",
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "value": "mid"
   },
   {
     "name": "Gravwell: Escape from the 9th Dimension",
@@ -2245,35 +2610,36 @@
       2
     ],
     "cubby": "B1",
-    "section": "Two-player"
+    "section": "Two-player",
+    "value": "mid"
   },
   {
-    "name": "Hoity Toity",
-    "publisher": "Uberplay",
+    "name": "How to Rob a Bank",
+    "publisher": "Big G Creative",
     "type": "Base game",
-    "minPlayers": 3,
-    "maxPlayers": 6,
+    "minPlayers": 2,
+    "maxPlayers": 4,
     "minAge": 10,
-    "minTime": 45,
-    "maxTime": 45,
+    "minTime": 30,
+    "maxTime": 30,
     "difficulty": "Medium",
     "style": "Board",
     "genres": [
-      "Bluffing",
-      "Set collection"
+      "Hidden movement",
+      "Strategy"
     ],
-    "theme": "Collecting",
-    "description": "Eccentric collectors bluff, steal and show off antiques.",
-    "bggId": 120,
-    "image": "https://cf.geekdo-images.com/hOby2j2vNp7CJSySwmczyA__itemrep@2x/img/SW7m5k9-cs7KYFYxwFicJssf9tM=/fit-in/492x600/filters:strip_icc()/pic38466.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/120",
+    "theme": "Crime",
+    "description": "Robbers sneak through a bank to grab the loot while the guards try to catch them.",
+    "bggId": 232079,
+    "image": "https://cf.geekdo-images.com/fcn9UjnV-uG41chEmw-KYA__itemrep@2x/img/a6sViTivT_XXKfRZ19VAv98m8ek=/fit-in/492x600/filters:strip_icc()/pic4274327.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/232079",
     "size": [
-      11.5,
-      8.4,
-      2.1
+      8,
+      6,
+      2
     ],
-    "cubby": "B3",
-    "section": "Family"
+    "section": "Family",
+    "cubby": "B3"
   },
   {
     "name": "Hues and Cues",
@@ -2324,7 +2690,6 @@
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/zxVVmggfpHJpmnJY9j-k1w__itemrep/img/Py7CTY0tSBSwKQ0sgVjRFfsVUZU=/fit-in/246x300/filters:strip_icc()/pic1657689.jpg",
     "imageCredit": "https://boardgamegeek.com/boardgame/62163",
-    "cubby": "C3",
     "section": "Party, word & trivia"
   },
   {
@@ -2371,8 +2736,9 @@
     "theme": "Abstract",
     "description": "A family game; details need checking.",
     "needsReview": true,
-    "cubby": "B3",
-    "section": "Family"
+    "cubby": "OFF",
+    "section": "Card game bin",
+    "shelfSection": "Card game bin"
   },
   {
     "name": "Jurassic Park: Danger! Adventure Strategy Game",
@@ -2566,7 +2932,12 @@
     "bggId": 148290,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/pzKia7m_hIHdfut7cKevXg__itemrep/img/biWPTvcQKVhIfro-o7dLZwU-dI8=/fit-in/246x300/filters:strip_icc()/pic1783744.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/148290"
+    "imageCredit": "https://boardgamegeek.com/boardgame/148290",
+    "size": [
+      8.7,
+      4.7,
+      1.2
+    ]
   },
   {
     "name": "Lords of Waterdeep",
@@ -2621,7 +2992,7 @@
       4.7,
       1.3
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -2642,7 +3013,8 @@
     "description": "A family game; details need checking.",
     "needsReview": true,
     "cubby": "B3",
-    "section": "Family"
+    "section": "Family",
+    "value": "mid"
   },
   {
     "name": "Mancala",
@@ -2698,8 +3070,9 @@
       10.5,
       6
     ],
-    "cubby": "B3",
-    "section": "Family"
+    "cubby": "C1",
+    "section": "Family",
+    "value": "mid"
   },
   {
     "name": "Megaland",
@@ -2726,7 +3099,7 @@
       10,
       3
     ],
-    "cubby": "B3",
+    "cubby": "C1",
     "section": "Family"
   },
   {
@@ -2754,6 +3127,7 @@
     "name": "MicroMacro: Crime City",
     "publisher": "Edition Spielwiese / Pegasus Spiele",
     "type": "Base game",
+    "series": "MicroMacro",
     "minPlayers": 1,
     "maxPlayers": 4,
     "minAge": 12,
@@ -2776,12 +3150,14 @@
       1.4
     ],
     "cubby": "B1",
-    "section": "Co-op"
+    "section": "Co-op",
+    "value": "mid"
   },
   {
     "name": "MicroMacro: Crime City – Full House",
     "publisher": "Pegasus Spiele",
     "type": "Standalone",
+    "series": "MicroMacro",
     "minPlayers": 1,
     "maxPlayers": 4,
     "minAge": 12,
@@ -2804,35 +3180,36 @@
       1.5
     ],
     "cubby": "B1",
-    "section": "Co-op"
+    "section": "Co-op",
+    "value": "mid"
   },
   {
-    "name": "MIND MGMT: The Psychic Espionage Game",
-    "publisher": "Off the Page Games",
+    "name": "Mind the Gap",
+    "publisher": "Solid Roots",
     "type": "Base game",
-    "minPlayers": 1,
-    "maxPlayers": 5,
-    "minAge": 13,
-    "minTime": 45,
-    "maxTime": 90,
-    "difficulty": "Hard",
-    "style": "Board",
+    "minPlayers": 2,
+    "maxPlayers": 99,
+    "minAge": 10,
+    "minTime": 10,
+    "maxTime": 60,
+    "difficulty": "Easy",
+    "style": "Trivia",
     "genres": [
-      "Hidden movement",
-      "Deduction"
+      "Trivia",
+      "Party",
+      "Family"
     ],
-    "theme": "Spies",
-    "description": "Recruiters hide from a team of rogue agents in a hidden-movement chase.",
-    "bggId": 284653,
-    "image": "https://cf.geekdo-images.com/hYP-VIJGRFR8yB78-UN7Rg__itemrep@2x/img/EHtJm8RZJ11inTHs1rGH7ZnLqmE=/fit-in/492x600/filters:strip_icc()/pic5154610.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/284653",
+    "theme": "Pop culture",
+    "description": "Trivia from each generation's era: can you answer the other generations' questions?",
+    "bggId": 323377,
+    "image": "https://cf.geekdo-images.com/742px5E-1DV2wH-0ykK5ew__itemrep@2x/img/FKiOyqqWT9AuurtV-7vP6kGu5Sw=/fit-in/492x600/filters:strip_icc()/pic8174631.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/323377",
     "size": [
-      13.7,
-      9.6,
-      4.1
+      10,
+      10,
+      3
     ],
-    "cubby": "A2",
-    "section": "Strategy & campaigns"
+    "section": "Party, word & trivia"
   },
   {
     "name": "Minecraft Card Game?",
@@ -2859,13 +3236,14 @@
       4.3,
       1
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
     "name": "Monopoly Gamer",
     "publisher": "Hasbro",
     "type": "Base game",
+    "series": "Monopoly",
     "minPlayers": 2,
     "maxPlayers": 4,
     "minAge": 8,
@@ -2887,13 +3265,15 @@
       10.5,
       1.6
     ],
-    "cubby": "B3",
-    "section": "Family"
+    "section": "Family",
+    "value": "mid",
+    "cubby": "C1"
   },
   {
     "name": "Monopoly Millionaire",
     "publisher": "Hasbro",
     "type": "Base game",
+    "series": "Monopoly",
     "minPlayers": 2,
     "maxPlayers": 4,
     "minAge": 8,
@@ -2915,8 +3295,8 @@
       10.6,
       2
     ],
-    "cubby": "B3",
-    "section": "Family"
+    "section": "Family",
+    "cubby": "C1"
   },
   {
     "name": "Munchkin",
@@ -2943,8 +3323,8 @@
       10.5,
       2
     ],
-    "cubby": "B3",
-    "section": "Family"
+    "section": "Family",
+    "cubby": "C1"
   },
   {
     "name": "My City",
@@ -2973,7 +3353,36 @@
       2.8
     ],
     "cubby": "A2",
-    "section": "Strategy & campaigns"
+    "section": "Strategy & campaigns",
+    "shelfSection": "Strategy & campaigns"
+  },
+  {
+    "name": "Nab-It!",
+    "publisher": "Hasbro",
+    "type": "Base game",
+    "minPlayers": 2,
+    "maxPlayers": 4,
+    "minAge": 8,
+    "minTime": 30,
+    "maxTime": 45,
+    "difficulty": "Easy",
+    "style": "Word",
+    "genres": [
+      "Word",
+      "Family"
+    ],
+    "theme": "Words",
+    "description": "Make words on the grid, and steal other players' letters to make better ones.",
+    "bggId": 67695,
+    "image": "https://cf.geekdo-images.com/5sHZIvz00F5W2QV6ESfFqA__itemrep@2x/img/N05FeqDO4kkDfeY1kfg_3DOSZVI=/fit-in/492x600/filters:strip_icc()/pic677546.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/67695",
+    "size": [
+      10.5,
+      10.5,
+      2.1
+    ],
+    "section": "Party, word & trivia",
+    "value": "mid"
   },
   {
     "name": "Name 5",
@@ -2997,7 +3406,12 @@
     "bggId": 282559,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/m2Y5PPsepxICjQryv5tIjw__itemrep@2x/img/kIqFSvshOJ4aa-e2wabpet_ttoo=/fit-in/492x600/filters:strip_icc()/pic4800275.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/282559"
+    "imageCredit": "https://boardgamegeek.com/boardgame/282559",
+    "size": [
+      4.7,
+      3.7,
+      0.8
+    ]
   },
   {
     "name": "New York 1901",
@@ -3052,7 +3466,7 @@
       3.5,
       0.8
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -3084,9 +3498,40 @@
     "section": "Strategy & campaigns"
   },
   {
+    "name": "Old Maid",
+    "publisher": "Unknown",
+    "type": "Base game",
+    "minPlayers": 2,
+    "maxPlayers": 6,
+    "minAge": 4,
+    "minTime": 5,
+    "maxTime": 5,
+    "difficulty": "Easy",
+    "style": "Card",
+    "genres": [
+      "Classic",
+      "Kids"
+    ],
+    "theme": "Classic",
+    "description": "Pair up your cards and don't get stuck holding the Old Maid.",
+    "bggId": 10799,
+    "image": "https://cf.geekdo-images.com/UKKTv_tLR0BkO2SgJgaB1Q__itemrep@2x/img/GQeap0B8td7PglPvaT8QWoYawcA=/fit-in/492x600/filters:strip_icc()/pic9453538.png",
+    "imageCredit": "https://boardgamegeek.com/boardgame/10799",
+    "needsReview": true,
+    "size": [
+      5,
+      3.5,
+      0.8
+    ],
+    "section": "Card game bin",
+    "shelfSection": "Card game bin",
+    "cubby": "OFF"
+  },
+  {
     "name": "Pandemic",
     "publisher": "Z-Man Games",
     "type": "Base game",
+    "series": "Pandemic",
     "minPlayers": 2,
     "maxPlayers": 4,
     "minAge": 8,
@@ -3108,13 +3553,15 @@
       9.4,
       2.6
     ],
-    "cubby": "B1",
-    "section": "Co-op"
+    "shelfSection": "Co-op",
+    "section": "Co-op",
+    "cubby": "B1"
   },
   {
     "name": "Pandemic Legacy: Season 1",
     "publisher": "Z-Man Games",
     "type": "Standalone",
+    "series": "Pandemic Legacy",
     "minPlayers": 2,
     "maxPlayers": 4,
     "minAge": 13,
@@ -3136,13 +3583,14 @@
       10.6,
       3
     ],
-    "cubby": "A3",
-    "section": "Strategy & campaigns"
+    "section": "Legacy & less-used",
+    "cubby": "STORE"
   },
   {
     "name": "Pandemic Legacy: Season 2",
     "publisher": "Z-Man Games",
     "type": "Standalone",
+    "series": "Pandemic Legacy",
     "minPlayers": 2,
     "maxPlayers": 4,
     "minAge": 14,
@@ -3164,8 +3612,8 @@
       10.6,
       3.1
     ],
-    "cubby": "A3",
-    "section": "Strategy & campaigns"
+    "section": "Legacy & less-used",
+    "cubby": "STORE"
   },
   {
     "name": "Pandemic: In the Lab",
@@ -3192,13 +3640,15 @@
       8.7,
       1.7
     ],
-    "cubby": "B1",
-    "section": "Co-op"
+    "shelfSection": "Co-op",
+    "section": "Co-op",
+    "cubby": "B1"
   },
   {
     "name": "Pandemic: Rapid Response",
     "publisher": "Z-Man Games",
     "type": "Standalone",
+    "series": "Pandemic",
     "minPlayers": 2,
     "maxPlayers": 4,
     "minAge": 8,
@@ -3221,13 +3671,15 @@
       8.7,
       1.8
     ],
-    "cubby": "B1",
-    "section": "Co-op"
+    "shelfSection": "Co-op",
+    "section": "Co-op",
+    "cubby": "B1"
   },
   {
     "name": "Pandemic: The Cure",
     "publisher": "Z-Man Games",
     "type": "Standalone",
+    "series": "Pandemic",
     "minPlayers": 2,
     "maxPlayers": 5,
     "minAge": 8,
@@ -3250,8 +3702,37 @@
       8.8,
       2.2
     ],
-    "cubby": "B1",
-    "section": "Co-op"
+    "shelfSection": "Co-op",
+    "section": "Co-op",
+    "cubby": "B1"
+  },
+  {
+    "name": "Party Pooper",
+    "publisher": "Out of the Box",
+    "type": "Base game",
+    "minPlayers": 4,
+    "maxPlayers": 10,
+    "minAge": 12,
+    "minTime": 40,
+    "maxTime": 40,
+    "difficulty": "Easy",
+    "style": "Party",
+    "genres": [
+      "Party",
+      "Humor"
+    ],
+    "theme": "Humor",
+    "description": "Party challenges where having fun is the point.",
+    "bggId": 29119,
+    "image": "https://cf.geekdo-images.com/GjprlEhBllBCfy0a1VWdqQ__itemrep/img/uBnPJLg_AweX2XNgTVJIeaVc09U=/fit-in/246x300/filters:strip_icc()/pic400155.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/29119",
+    "size": [
+      10.2,
+      8.5,
+      2.5
+    ],
+    "section": "Party, word & trivia",
+    "value": "mid"
   },
   {
     "name": "Pentago",
@@ -3305,14 +3786,15 @@
       2.7,
       2.7
     ],
-    "cubby": "B3",
+    "bggVerified": true,
     "section": "Family",
-    "bggVerified": true
+    "cubby": "C1"
   },
   {
     "name": "Phase 10",
     "publisher": "Mattel Games",
     "type": "Base game",
+    "series": "Phase 10",
     "minPlayers": 2,
     "maxPlayers": 6,
     "minAge": 7,
@@ -3334,8 +3816,8 @@
       7.5,
       1.5
     ],
-    "cubby": "B3",
-    "section": "Family"
+    "section": "Family",
+    "cubby": "C1"
   },
   {
     "name": "Phase 10 Flip",
@@ -3354,12 +3836,47 @@
     ],
     "theme": "Classic",
     "description": "A Phase 10 variant with cards that flip the game around.",
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin",
     "bggId": 423153,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/1dG1OGplGAEvAfAlCBAf7A__itemrep@2x/img/CxWb1EQ8ByTA2XMFgzOaKlFzO6g=/fit-in/492x600/filters:strip_icc()/pic8266586.png",
-    "imageCredit": "https://boardgamegeek.com/boardgame/423153"
+    "imageCredit": "https://boardgamegeek.com/boardgame/423153",
+    "size": [
+      5.8,
+      3.8,
+      0.8
+    ]
+  },
+  {
+    "name": "Phase 10 Twist",
+    "publisher": "Mattel Games",
+    "type": "Base game",
+    "series": "Phase 10",
+    "minPlayers": 2,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 30,
+    "maxTime": 30,
+    "difficulty": "Easy",
+    "style": "Board",
+    "genres": [
+      "Rummy",
+      "Family"
+    ],
+    "theme": "Classic",
+    "description": "Phase 10 on a board, with twist spaces that bring risks and rewards.",
+    "bggId": 38187,
+    "image": "https://cf.geekdo-images.com/wHDgYkbZdJGFOPhvytGSMg__itemrep@2x/img/Be8yC0Oczbwe9AyQau9s0IXMqd0=/fit-in/492x600/filters:strip_icc()/pic2654263.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/38187",
+    "size": [
+      10.8,
+      10.8,
+      2.8
+    ],
+    "section": "Family",
+    "value": "mid",
+    "cubby": "C1"
   },
   {
     "name": "Pictionary",
@@ -3415,6 +3932,63 @@
       2
     ],
     "cubby": "D2",
+    "section": "Party, word & trivia"
+  },
+  {
+    "name": "Pirates vs. Ninjas",
+    "publisher": "Wiggles 3D",
+    "type": "Base game",
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minAge": 8,
+    "minTime": 15,
+    "maxTime": 15,
+    "difficulty": "Easy",
+    "style": "Dice",
+    "genres": [
+      "Dice",
+      "Fighting"
+    ],
+    "theme": "Pirates",
+    "description": "A two-player dice duel between a crew of pirates and a clan of ninjas.",
+    "bggId": 150162,
+    "image": "https://cf.geekdo-images.com/Zzh_PbUNLMOcrfbP4h7QmQ__itemrep@2x/img/mAfOKlUhZkFxYNYBlnfUDm-qvKY=/fit-in/492x600/filters:strip_icc()/pic1450248.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/150162",
+    "size": [
+      10,
+      3,
+      3
+    ],
+    "sizeLocked": true,
+    "section": "Card game bin",
+    "shelfSection": "Card game bin",
+    "cubby": "OFF"
+  },
+  {
+    "name": "PIX",
+    "publisher": "Gamewright",
+    "type": "Base game",
+    "minPlayers": 4,
+    "maxPlayers": 9,
+    "minAge": 8,
+    "minTime": 30,
+    "maxTime": 30,
+    "difficulty": "Easy",
+    "style": "Party",
+    "genres": [
+      "Party",
+      "Drawing"
+    ],
+    "theme": "Art & Design",
+    "description": "Describe a word in pixel art on a tiny grid, using as few pieces as you can.",
+    "bggId": 67181,
+    "image": "https://cf.geekdo-images.com/v0aV2aeRQpanMFtSzYMX2g__itemrep@2x/img/iJMnW3fvywDMoiSPTGkGeFjSm3E=/fit-in/492x600/filters:strip_icc()/pic1558327.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/67181",
+    "size": [
+      10.2,
+      10.2,
+      3.3
+    ],
     "section": "Party, word & trivia"
   },
   {
@@ -3527,7 +4101,7 @@
       10.6,
       2
     ],
-    "cubby": "A3",
+    "cubby": "A2",
     "section": "Strategy & campaigns"
   },
   {
@@ -3555,8 +4129,8 @@
       10.2,
       1.6
     ],
-    "cubby": "B3",
-    "section": "Family"
+    "section": "Family",
+    "cubby": "C1"
   },
   {
     "name": "Quarriors!",
@@ -3639,8 +4213,8 @@
       11.5,
       3
     ],
-    "cubby": "B3",
-    "section": "Family"
+    "section": "Family",
+    "cubby": "C1"
   },
   {
     "name": "Qwixx Deluxe",
@@ -3696,7 +4270,7 @@
       1.5
     ],
     "sizeLocked": true,
-    "cubby": "C2",
+    "cubby": "C1",
     "section": "Family"
   },
   {
@@ -3718,9 +4292,10 @@
     "bggId": 4097,
     "image": "https://cf.geekdo-images.com/XU-74YEFMJCmOdlmf9D7oA__itemrep/img/vzMPhQGMY0xAlc--32_OrV__Xdo=/fit-in/246x300/filters:strip_icc()/pic495864.jpg",
     "imageCredit": "https://boardgamegeek.com/boardgame/4097",
-    "cubby": "C1",
-    "section": "Family",
-    "bggVerified": true
+    "cubby": "OFF",
+    "section": "Card game bin",
+    "bggVerified": true,
+    "shelfSection": "Card game bin"
   },
   {
     "name": "Rapidoodle",
@@ -3776,7 +4351,7 @@
       4.3,
       1.6
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -3825,7 +4400,8 @@
     "description": "A reptile-themed game; details need checking.",
     "needsReview": true,
     "cubby": "C1",
-    "section": "Family"
+    "section": "Family",
+    "value": "mid"
   },
   {
     "name": "Reverse Charades",
@@ -3852,7 +4428,7 @@
       4.5,
       2
     ],
-    "cubby": "D2",
+    "cubby": "D3",
     "section": "Party, word & trivia"
   },
   {
@@ -3882,12 +4458,14 @@
       1.7
     ],
     "cubby": "A3",
-    "section": "Strategy & campaigns"
+    "section": "Strategy & campaigns",
+    "value": "mid"
   },
   {
-    "name": "Roll Through the Ages",
+    "name": "Roll Through the Ages: The Bronze Age",
     "publisher": "Gryphon Games / Eagle-Gryphon Games",
     "type": "Base game",
+    "series": "Roll Through the Ages",
     "minPlayers": 1,
     "maxPlayers": 4,
     "minAge": 8,
@@ -3910,8 +4488,41 @@
       6.3,
       2
     ],
-    "cubby": "C1",
-    "section": "Family"
+    "shelfSection": "Family",
+    "section": "Family",
+    "value": "mid",
+    "cubby": "C2"
+  },
+  {
+    "name": "Roll Through the Ages: The Iron Age",
+    "publisher": "Eagle-Gryphon Games",
+    "type": "Base game",
+    "series": "Roll Through the Ages",
+    "minPlayers": 1,
+    "maxPlayers": 4,
+    "minAge": 10,
+    "minTime": 40,
+    "maxTime": 60,
+    "difficulty": "Medium",
+    "style": "Dice",
+    "genres": [
+      "Roll & write",
+      "Civilization",
+      "Dice"
+    ],
+    "theme": "Ancient",
+    "description": "Roll dice to grow an Iron Age empire, with trade goods, merchants and conquest.",
+    "bggId": 150926,
+    "image": "https://cf.geekdo-images.com/t43L1i4naYsIvIHRYRGKYw__itemrep/img/4RrdhxBK_ToRnpBdkzf4oHnMNcI=/fit-in/246x300/filters:strip_icc()/pic1840147.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/150926",
+    "size": [
+      12.4,
+      8.9,
+      2.8
+    ],
+    "shelfSection": "Family",
+    "section": "Family",
+    "cubby": "C2"
   },
   {
     "name": "Rummikub",
@@ -3938,8 +4549,37 @@
       6.9,
       2
     ],
-    "cubby": "C1",
+    "cubby": "C2",
     "section": "Family"
+  },
+  {
+    "name": "Sagrada",
+    "publisher": "Floodgate Games",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 4,
+    "minAge": 14,
+    "minTime": 45,
+    "maxTime": 45,
+    "difficulty": "Medium",
+    "style": "Dice",
+    "genres": [
+      "Dice",
+      "Drafting",
+      "Puzzle"
+    ],
+    "theme": "Art & Design",
+    "description": "Draft dice to build a stained glass window that follows your pattern's rules.",
+    "bggId": 199561,
+    "image": "https://cf.geekdo-images.com/77OxPP4ckbOgK9sPg-6KDw__itemrep@2x/img/otQ7UkZheNnEiG2S8vqKM7p66hE=/fit-in/492x600/filters:strip_icc()/pic9374520.png",
+    "imageCredit": "https://boardgamegeek.com/boardgame/199561",
+    "size": [
+      11.6,
+      8.9,
+      3
+    ],
+    "section": "Family",
+    "cubby": "C2"
   },
   {
     "name": "Santorini",
@@ -3966,8 +4606,9 @@
       5,
       3
     ],
-    "cubby": "C1",
-    "section": "Family"
+    "cubby": "C2",
+    "section": "Family",
+    "value": "mid"
   },
   {
     "name": "Scattergories",
@@ -3994,7 +4635,7 @@
       8.4,
       2.6
     ],
-    "cubby": "D2",
+    "cubby": "D3",
     "section": "Party, word & trivia"
   },
   {
@@ -4024,27 +4665,8 @@
       2
     ],
     "cubby": "A3",
-    "section": "Strategy & campaigns"
-  },
-  {
-    "name": "Scrigami",
-    "publisher": "Fat Brain Toys",
-    "type": "Base game",
-    "minPlayers": 1,
-    "maxPlayers": 4,
-    "minAge": 8,
-    "minTime": 15,
-    "maxTime": 15,
-    "difficulty": "Easy",
-    "style": "Puzzle",
-    "genres": [
-      "Puzzle"
-    ],
-    "theme": "Abstract",
-    "description": "A spatial puzzle game; details need checking.",
-    "needsReview": true,
-    "cubby": "C1",
-    "section": "Family"
+    "section": "Strategy & campaigns",
+    "value": "mid"
   },
   {
     "name": "Search Party: Chaos at the Park",
@@ -4099,7 +4721,7 @@
       5.7,
       2.4
     ],
-    "cubby": "C1",
+    "cubby": "C2",
     "section": "Family"
   },
   {
@@ -4126,7 +4748,7 @@
       10.4,
       1.6
     ],
-    "cubby": "C1",
+    "cubby": "C2",
     "section": "Family",
     "bggVerified": true
   },
@@ -4147,7 +4769,6 @@
     "theme": "Words",
     "description": "A word game; details need checking.",
     "needsReview": true,
-    "cubby": "D2",
     "section": "Party, word & trivia"
   },
   {
@@ -4203,7 +4824,7 @@
       6.5,
       2
     ],
-    "cubby": "D2",
+    "cubby": "D3",
     "section": "Party, word & trivia"
   },
   {
@@ -4231,7 +4852,7 @@
       4,
       1
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -4260,7 +4881,8 @@
       2
     ],
     "cubby": "B1",
-    "section": "Co-op"
+    "section": "Co-op",
+    "value": "mid"
   },
   {
     "name": "Skyjo",
@@ -4286,7 +4908,7 @@
       3.1,
       1.6
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -4314,7 +4936,7 @@
       3.7,
       1.3
     ],
-    "cubby": "D2",
+    "cubby": "D3",
     "section": "Party, word & trivia"
   },
   {
@@ -4342,7 +4964,7 @@
       9.4,
       3
     ],
-    "cubby": "C1",
+    "cubby": "C2",
     "section": "Family"
   },
   {
@@ -4370,7 +4992,7 @@
       4,
       3.9
     ],
-    "cubby": "D2",
+    "cubby": "D3",
     "section": "Party, word & trivia"
   },
   {
@@ -4389,7 +5011,7 @@
     ],
     "theme": "Classic",
     "description": "The classic card game with a pegging board.",
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -4419,7 +5041,7 @@
       2.7
     ],
     "sizeLocked": true,
-    "cubby": "C1",
+    "cubby": "C2",
     "section": "Family"
   },
   {
@@ -4442,7 +5064,7 @@
     "bggId": 63141,
     "image": "https://cf.geekdo-images.com/BzJ5GlNDqMWGtInwG35-Sw__itemrep@2x/img/EOXcpfBekIOXq-1VFdpj92rL2kY=/fit-in/492x600/filters:strip_icc()/pic6245525.jpg",
     "imageCredit": "https://boardgamegeek.com/boardgame/63141",
-    "cubby": "C1",
+    "cubby": "C2",
     "section": "Family"
   },
   {
@@ -4470,7 +5092,7 @@
       8.5,
       2.6
     ],
-    "cubby": "C1",
+    "cubby": "C2",
     "section": "Family"
   },
   {
@@ -4498,7 +5120,7 @@
       10.5,
       1.3
     ],
-    "cubby": "C1",
+    "cubby": "C2",
     "section": "Family"
   },
   {
@@ -4526,8 +5148,32 @@
       8,
       1.9
     ],
-    "cubby": "D2",
+    "cubby": "D3",
     "section": "Party, word & trivia"
+  },
+  {
+    "name": "Squashed",
+    "publisher": "PlaSmart",
+    "type": "Base game",
+    "minPlayers": 2,
+    "maxPlayers": 4,
+    "minAge": 6,
+    "minTime": 5,
+    "maxTime": 10,
+    "difficulty": "Easy",
+    "style": "Board",
+    "genres": [
+      "Kids",
+      "Abstract"
+    ],
+    "theme": "Kids",
+    "description": "Move your pawns across the board without getting squashed by the falling jug.",
+    "bggId": 147673,
+    "image": "https://cf.geekdo-images.com/J6r_wF6l1o9Sy-PG-I143g__itemrep@2x/img/DOA0PZMiS_Dl5UznIJ17RDfqaPI=/fit-in/492x600/filters:strip_icc()/pic3875654.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/147673",
+    "needsReview": true,
+    "section": "Family",
+    "cubby": "C2"
   },
   {
     "name": "Squint",
@@ -4553,7 +5199,7 @@
       4.1,
       2.4
     ],
-    "cubby": "D2",
+    "cubby": "D3",
     "section": "Party, word & trivia"
   },
   {
@@ -4581,7 +5227,7 @@
       3.8,
       1
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -4609,7 +5255,7 @@
       11.7,
       2.8
     ],
-    "cubby": "C1",
+    "cubby": "C2",
     "section": "Family"
   },
   {
@@ -4665,7 +5311,7 @@
       4,
       2
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -4693,7 +5339,7 @@
       8.9,
       2.2
     ],
-    "cubby": "D2",
+    "cubby": "D3",
     "section": "Party, word & trivia"
   },
   {
@@ -4720,9 +5366,30 @@
       3.6,
       0.9
     ],
-    "cubby": "C1",
+    "cubby": "C2",
     "section": "Family",
     "bggVerified": true
+  },
+  {
+    "name": "TAG",
+    "publisher": "Unknown",
+    "type": "Base game",
+    "minPlayers": 3,
+    "maxPlayers": 8,
+    "minAge": 12,
+    "minTime": 20,
+    "maxTime": 30,
+    "difficulty": "Easy",
+    "style": "Party",
+    "genres": [
+      "Party",
+      "Bluffing"
+    ],
+    "theme": "Spies",
+    "description": "Find your target and take them down, one by one, before someone tags you.",
+    "needsReview": true,
+    "section": "Party, word & trivia",
+    "value": "mid"
   },
   {
     "name": "Take Off",
@@ -4741,12 +5408,17 @@
     ],
     "theme": "Travel",
     "description": "Fly planes around a world map and learn geography on the way.",
-    "cubby": "D1",
-    "section": "Kids",
+    "cubby": "C3",
+    "section": "Family",
     "bggId": 4558,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/XYOddbCbTs723HQ5AihcPA__itemrep/img/LbmHNd0MIp772N3S9ljwiJ0bPR8=/fit-in/246x300/filters:strip_icc()/pic1623530.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/4558"
+    "imageCredit": "https://boardgamegeek.com/boardgame/4558",
+    "size": [
+      25.5,
+      15.5,
+      2.1
+    ]
   },
   {
     "name": "Tapple",
@@ -4774,7 +5446,7 @@
       11.7,
       2.8
     ],
-    "cubby": "D2",
+    "cubby": "D3",
     "section": "Party, word & trivia"
   },
   {
@@ -4860,7 +5532,7 @@
       5,
       1.5
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -4916,7 +5588,7 @@
       11.5,
       1.5
     ],
-    "cubby": "C1",
+    "cubby": "B3",
     "section": "Family"
   },
   {
@@ -4943,7 +5615,7 @@
       3.7,
       0.8
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -4966,8 +5638,9 @@
     "bggId": 16086,
     "image": "https://cf.geekdo-images.com/NygzP5tovO_DdL9bvLP5OA__itemrep/img/mIekhvMiHCwfpOyYwpNbXTAY4CY=/fit-in/246x300/filters:strip_icc()/pic66533.jpg",
     "imageCredit": "https://boardgamegeek.com/boardgame/16086",
-    "cubby": "D3",
-    "section": "Party, word & trivia"
+    "shelfSection": "Grown-ups only",
+    "section": "Grown-ups only",
+    "cubby": "A1"
   },
   {
     "name": "The Magical World of Disney Trivia",
@@ -4994,7 +5667,7 @@
       10.5,
       3
     ],
-    "cubby": "D3",
+    "cubby": "D2",
     "section": "Party, word & trivia"
   },
   {
@@ -5021,7 +5694,7 @@
       3.9,
       0.8
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -5041,12 +5714,17 @@
     ],
     "theme": "Pioneer",
     "description": "Make it to Oregon together without dying of dysentery.",
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin",
     "bggId": 205322,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/DCel3jD_8RTlCwZwUR6Z4w__itemrep@2x/img/cntv3xGXmQpGKZk6Op6tjcbF3-Y=/fit-in/492x600/filters:strip_icc()/pic8898081.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/205322"
+    "imageCredit": "https://boardgamegeek.com/boardgame/205322",
+    "size": [
+      7.5,
+      5.3,
+      1.5
+    ]
   },
   {
     "name": "The Original Tiny Hands Challenge Game",
@@ -5066,7 +5744,7 @@
     ],
     "theme": "Humor",
     "description": "Do everyday challenges while wearing tiny hands.",
-    "cubby": "D3",
+    "cubby": "D2",
     "section": "Party, word & trivia",
     "bggId": 272991,
     "bggVerified": true,
@@ -5098,7 +5776,7 @@
       3.7,
       0.8
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -5126,7 +5804,7 @@
       4,
       1.3
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -5146,13 +5824,18 @@
     ],
     "theme": "Books",
     "description": "Do Wimpy Kid challenges in 10 seconds.",
-    "cubby": "D1",
-    "section": "Kids",
+    "cubby": "C3",
+    "section": "Family",
     "bggId": 153426,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/pEiU_jkvHPXV_M9yFlq0rg__itemrep@2x/img/xTWd294sLgbXCXBagN34kz6WbFI=/fit-in/492x600/filters:strip_icc()/pic6031650.jpg",
     "imageCredit": "https://boardgamegeek.com/boardgameversion/554764",
-    "imageLocked": true
+    "imageLocked": true,
+    "size": [
+      11.7,
+      11.7,
+      2.8
+    ]
   },
   {
     "name": "The Wizard Always Wins",
@@ -5181,7 +5864,7 @@
       2.5
     ],
     "sizeLocked": true,
-    "cubby": "D1",
+    "cubby": "C3",
     "section": "Family"
   },
   {
@@ -5206,12 +5889,18 @@
     "bggId": 10934,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/uW55tB9HBOkNIRi5xdDS3A__itemrep@2x/img/l-KYX_-6F4EMHKvDJUohmHqA9Qs=/fit-in/492x600/filters:strip_icc()/pic8139953.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/10934"
+    "imageCredit": "https://boardgamegeek.com/boardgame/10934",
+    "size": [
+      10.5,
+      7.9,
+      2.5
+    ]
   },
   {
     "name": "Ticket to Ride",
     "publisher": "Days of Wonder",
     "type": "Base game",
+    "series": "Ticket to Ride",
     "minPlayers": 2,
     "maxPlayers": 5,
     "minAge": 8,
@@ -5234,13 +5923,14 @@
       11.7,
       2.8
     ],
-    "cubby": "C1",
+    "cubby": "C3",
     "section": "Family"
   },
   {
     "name": "Ticket to Ride Europe",
     "publisher": "Days of Wonder",
     "type": "Standalone",
+    "series": "Ticket to Ride",
     "minPlayers": 2,
     "maxPlayers": 5,
     "minAge": 8,
@@ -5263,7 +5953,7 @@
       11.7,
       2.8
     ],
-    "cubby": "C2",
+    "cubby": "C3",
     "section": "Family"
   },
   {
@@ -5291,7 +5981,7 @@
       7.1,
       3.2
     ],
-    "cubby": "C2",
+    "cubby": "C3",
     "section": "Family"
   },
   {
@@ -5319,7 +6009,7 @@
       11.7,
       2.9
     ],
-    "cubby": "C2",
+    "cubby": "C3",
     "section": "Family"
   },
   {
@@ -5347,7 +6037,7 @@
       11.6,
       2
     ],
-    "cubby": "C2",
+    "cubby": "C3",
     "section": "Family"
   },
   {
@@ -5376,7 +6066,7 @@
       4.6,
       1.5
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -5395,8 +6085,36 @@
     ],
     "theme": "Pop culture",
     "description": "Trivial Pursuit with DVD video questions.",
-    "cubby": "D3",
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "value": "mid"
+  },
+  {
+    "name": "Tsuro of the Seas",
+    "publisher": "Calliope Games",
+    "type": "Base game",
+    "minPlayers": 2,
+    "maxPlayers": 8,
+    "minAge": 8,
+    "minTime": 20,
+    "maxTime": 40,
+    "difficulty": "Easy",
+    "style": "Tile",
+    "genres": [
+      "Tile placement",
+      "Family"
+    ],
+    "theme": "Ocean",
+    "description": "Lay tiles to sail your ship safely while dragons roam the sea.",
+    "bggId": 124172,
+    "image": "https://cf.geekdo-images.com/mQgUEukVc97EDZ_YIRxxwg__itemrep@2x/img/TsIYsvCP20mBR5VdHOUYytX1y-k=/fit-in/492x600/filters:strip_icc()/pic1301853.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/124172",
+    "size": [
+      9.8,
+      9.8,
+      2.8
+    ],
+    "section": "Family",
+    "cubby": "C3"
   },
   {
     "name": "Ultra Tiny Epic Galaxies",
@@ -5415,12 +6133,18 @@
     ],
     "theme": "Space",
     "description": "A pocket roll-and-write version of Tiny Epic Galaxies.",
-    "cubby": "C2",
-    "section": "Family",
+    "cubby": "OFF",
+    "section": "Card game bin",
     "bggId": 285826,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/yZL4_F3rIs9epI_QR31oPg__itemrep@2x/img/23MS3nuEpJpy2EFWCK2H5MFX0q0=/fit-in/492x600/filters:strip_icc()/pic4875881.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/285826"
+    "imageCredit": "https://boardgamegeek.com/boardgame/285826",
+    "size": [
+      3.5,
+      2.5,
+      1
+    ],
+    "shelfSection": "Card game bin"
   },
   {
     "name": "UNO",
@@ -5447,7 +6171,7 @@
       3.6,
       0.8
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -5467,12 +6191,17 @@
     ],
     "theme": "Classic",
     "description": "UNO where every card is wild.",
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin",
     "bggId": 352997,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/5ErD2aOFqXUCL8QNoR5aAw__itemrep/img/2eG7lDPIctXLh_7poYgOta3_9aw=/fit-in/246x300/filters:strip_icc()/pic6572165.png",
-    "imageCredit": "https://boardgamegeek.com/boardgame/352997"
+    "imageCredit": "https://boardgamegeek.com/boardgame/352997",
+    "size": [
+      5.8,
+      3.8,
+      0.8
+    ]
   },
   {
     "name": "UNO Flip!",
@@ -5499,7 +6228,7 @@
       3.6,
       0.8
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
@@ -5520,8 +6249,8 @@
     "theme": "Everyday",
     "description": "Solve visual word puzzles from pictures.",
     "needsReview": true,
-    "cubby": "D3",
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "value": "mid"
   },
   {
     "name": "We Didn't Playtest This at All",
@@ -5548,13 +6277,14 @@
       2.5,
       0.5
     ],
-    "cubby": "C2",
+    "cubby": "OFF",
     "section": "Card game bin"
   },
   {
     "name": "What Do You Meme?",
     "publisher": "What Do You Meme?",
     "type": "Base game",
+    "series": "What Do You Meme?",
     "minPlayers": 3,
     "maxPlayers": 20,
     "minAge": 12,
@@ -5576,13 +6306,14 @@
       4.8,
       4.5
     ],
-    "cubby": "D3",
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "D3"
   },
   {
     "name": "What Do You Meme? Family",
     "publisher": "What Do You Meme?",
     "type": "Base game",
+    "series": "What Do You Meme?",
     "minPlayers": 3,
     "maxPlayers": 20,
     "minAge": 8,
@@ -5596,12 +6327,17 @@
     ],
     "theme": "Pop culture",
     "description": "The kid-friendly version of What Do You Meme?",
-    "cubby": "D3",
-    "section": "Party, word & trivia",
     "bggId": 311659,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/U-v1wL_A4KXiviHytWU9Yw__itemrep@2x/img/OSjXZBhWdCg4hvnnb3x9QeO8bko=/fit-in/492x600/filters:strip_icc()/pic5574661.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/311659"
+    "imageCredit": "https://boardgamegeek.com/boardgame/311659",
+    "size": [
+      10.5,
+      8,
+      2
+    ],
+    "section": "Party, word & trivia",
+    "cubby": "D3"
   },
   {
     "name": "What Do You Meme? Fresh Memes",
@@ -5629,8 +6365,8 @@
       4.5,
       1.5
     ],
-    "cubby": "D3",
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "D3"
   },
   {
     "name": "Where in the World Is Carmen Sandiego?",
@@ -5649,8 +6385,9 @@
     ],
     "theme": "Travel",
     "description": "Follow clues around the world to track down Carmen Sandiego.",
-    "cubby": "D1",
-    "section": "Kids"
+    "cubby": "C3",
+    "section": "Family",
+    "value": "mid"
   },
   {
     "name": "Whitewater",
@@ -5669,7 +6406,7 @@
     "theme": "Outdoors",
     "description": "A river-rafting race game; details need checking.",
     "needsReview": true,
-    "cubby": "C2",
+    "cubby": "C3",
     "section": "Family"
   },
   {
@@ -5690,8 +6427,8 @@
     "theme": "Everyday",
     "description": "A party game of secret winks; details need checking.",
     "needsReview": true,
-    "cubby": "D3",
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "value": "mid"
   },
   {
     "name": "Wits & Wagers",
@@ -5718,7 +6455,6 @@
       11.6,
       3.1
     ],
-    "cubby": "D3",
     "section": "Party, word & trivia"
   },
   {
@@ -5738,12 +6474,17 @@
     ],
     "theme": "Abstract",
     "description": "Stack wonky blocks according to your cards without toppling the tower.",
-    "cubby": "C2",
     "section": "Family",
     "bggId": 179217,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/69XxHTUVrlf35jBq-_3h0g__itemrep@2x/img/cFQ5P6Ttgi5oRX18_UidmkbvUb0=/fit-in/492x600/filters:strip_icc()/pic8172774.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/179217"
+    "imageCredit": "https://boardgamegeek.com/boardgame/179217",
+    "size": [
+      10,
+      8.1,
+      3.3
+    ],
+    "cubby": "C3"
   },
   {
     "name": "Would You Rather?",
@@ -5762,7 +6503,6 @@
     ],
     "theme": "Everyday",
     "description": "Pick between two ridiculous options and argue your case.",
-    "cubby": "D3",
     "section": "Party, word & trivia"
   },
   {
@@ -5791,13 +6531,15 @@
       7.8,
       2.8
     ],
-    "cubby": "C2",
-    "section": "Family"
+    "cubby": "OFF",
+    "section": "Card game bin",
+    "shelfSection": "Card game bin"
   },
   {
     "name": "Zombicide",
     "publisher": "Cool Mini or Not / Guillotine Games",
     "type": "Base game",
+    "series": "Zombicide",
     "minPlayers": 1,
     "maxPlayers": 6,
     "minAge": 13,
@@ -5819,13 +6561,15 @@
       11.7,
       2.8
     ],
-    "cubby": "A3",
-    "section": "Strategy & campaigns"
+    "shelfSection": "Strategy & campaigns",
+    "section": "Strategy & campaigns",
+    "cubby": "A3"
   },
   {
     "name": "Zombicide Zombie Core Paint Set",
     "publisher": "The Army Painter / Cool Mini or Not",
     "type": "Accessory",
+    "series": "Zombicide",
     "minPlayers": 1,
     "maxPlayers": 1,
     "minAge": 13,
@@ -5838,8 +6582,10 @@
     ],
     "theme": "Zombies",
     "description": "Paints for the Zombicide miniatures.",
-    "cubby": "C2",
-    "section": "Family"
+    "shelfSection": "Strategy & campaigns",
+    "section": "Strategy & campaigns",
+    "value": "mid",
+    "cubby": "A3"
   },
   {
     "name": "Zombicide: Toxic City Mall",
@@ -5859,7 +6605,38 @@
     ],
     "theme": "Zombies",
     "description": "Expansion set in a mall overrun by toxic zombies.",
-    "cubby": "A3",
-    "section": "Strategy & campaigns"
+    "shelfSection": "Strategy & campaigns",
+    "section": "Strategy & campaigns",
+    "cubby": "A3"
+  },
+  {
+    "name": "Zombie Dice",
+    "publisher": "Steve Jackson Games",
+    "type": "Base game",
+    "minPlayers": 2,
+    "maxPlayers": 99,
+    "minAge": 10,
+    "minTime": 10,
+    "maxTime": 20,
+    "difficulty": "Easy",
+    "style": "Dice",
+    "genres": [
+      "Dice",
+      "Push-your-luck"
+    ],
+    "theme": "Zombies",
+    "description": "Roll for brains, and stop before you get shotgunned three times.",
+    "bggId": 62871,
+    "image": "https://cf.geekdo-images.com/iPy584JMAJYrupqRdQp8gA__itemrep/img/-eoNaJ0RxYQ0vxngXn-HnMU_PY4=/fit-in/246x300/filters:strip_icc()/pic4991962.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/62871",
+    "size": [
+      6,
+      3,
+      3
+    ],
+    "sizeLocked": true,
+    "section": "Card game bin",
+    "shelfSection": "Card game bin",
+    "cubby": "OFF"
   }
 ]
