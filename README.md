@@ -70,7 +70,7 @@ image URL yourself).
 | `box` | Name of a box that holds several games (e.g. `AEG Black Box`); those games are listed separately but shelved together |
 | `series` | Games of one family (e.g. `Pandemic`, `Carcassonne`); they're always shelved side by side. Set `shelfSection` on each if they'd otherwise land in different sections |
 | `bggId` | The number in the game's BoardGameGeek URL |
-| `image` | Cover image URL. Add `"imageLocked": true` to stop scripts replacing it |
+| `image` | Cover image URL, or a file in this repo such as `images/act-your-wage.jpg`. Add `"imageLocked": true` to stop scripts replacing it |
 | `cubby`, `section` | Where it lives on the shelf. Written by `plan-shelf`; edit `cubby` by hand to move a game |
 | `shelfSection` | Puts a game in a named shelf section, overriding the automatic choice |
 | `size` | Box `[length, width, depth]` in inches. Add `"sizeLocked": true` if BGG's size is wrong |

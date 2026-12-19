@@ -137,8 +137,8 @@
     "theme": "Business",
     "description": "Dave Ramsey's money game: pay off your debts first to win.",
     "bggId": 87747,
-    "image": "https://cf.geekdo-images.com/zxVVmggfpHJpmnJY9j-k1w__itemrep/img/Py7CTY0tSBSwKQ0sgVjRFfsVUZU=/fit-in/246x300/filters:strip_icc()/pic1657689.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/87747",
+    "image": "images/act-your-wage.jpg",
+    "imageLocked": true,
     "needsReview": true,
     "size": [
       14.6,
@@ -2764,8 +2764,8 @@
     "needsReview": true,
     "bggId": 62163,
     "bggVerified": true,
-    "image": "https://cf.geekdo-images.com/zxVVmggfpHJpmnJY9j-k1w__itemrep/img/Py7CTY0tSBSwKQ0sgVjRFfsVUZU=/fit-in/246x300/filters:strip_icc()/pic1657689.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/62163",
+    "image": "images/ive-never.jpg",
+    "imageLocked": true,
     "section": "Party, word & trivia"
   },
   {
@@ -5199,11 +5199,10 @@
       "Economic"
     ],
     "theme": "Business",
-    "description": "A stock speculation game; details need checking.",
-    "needsReview": true,
-    "bggId": 63141,
-    "image": "https://cf.geekdo-images.com/BzJ5GlNDqMWGtInwG35-Sw__itemrep@2x/img/EOXcpfBekIOXq-1VFdpj92rL2kY=/fit-in/492x600/filters:strip_icc()/pic6245525.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/63141",
+    "description": "Buy and sell shares as prices climb and crash; the most money at the end wins.",
+    "bggId": 1036,
+    "image": "images/speculation.jpg",
+    "imageLocked": true,
     "cubby": "C2",
     "section": "Family"
   },
