@@ -52,8 +52,9 @@
       10,
       3
     ],
-    "cubby": "D1",
-    "section": "Party, word & trivia"
+    "cubby": "OFF",
+    "section": "Card game bin",
+    "shelfSection": "Card game bin"
   },
   {
     "name": "7 Wonders",
@@ -1063,7 +1064,8 @@
       10.8,
       2.2
     ],
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "B3"
   },
   {
     "name": "Cat in the Box",
@@ -1299,7 +1301,8 @@
       1.6
     ],
     "shelfSection": "Party, word & trivia",
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "C3"
   },
   {
     "name": "Codenames: Duet",
@@ -1329,7 +1332,8 @@
       2.8
     ],
     "shelfSection": "Party, word & trivia",
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "C3"
   },
   {
     "name": "Codenames: Pictures",
@@ -1358,7 +1362,8 @@
       2
     ],
     "shelfSection": "Party, word & trivia",
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "C3"
   },
   {
     "name": "Color Brain: Disney Edition",
@@ -1413,7 +1418,9 @@
       8.7,
       2.8
     ],
-    "section": "Party, word & trivia"
+    "section": "Grown-ups only",
+    "shelfSection": "Grown-ups only",
+    "cubby": "A1"
   },
   {
     "name": "Concentration",
@@ -1862,7 +1869,7 @@
   },
   {
     "name": "Draw Something",
-    "publisher": "Unknown",
+    "publisher": "Hasbro",
     "type": "Base game",
     "minPlayers": 4,
     "maxPlayers": 8,
@@ -1879,7 +1886,16 @@
     "description": "Drawing and guessing game based on the mobile app.",
     "needsReview": true,
     "section": "Party, word & trivia",
-    "value": "mid"
+    "value": "mid",
+    "bggId": 151532,
+    "bggVerified": true,
+    "size": [
+      13,
+      8.3,
+      2
+    ],
+    "image": "https://cf.geekdo-images.com/l50fmNwr_NDd3vFZgzIOOA__itemrep/img/wgIulwLdrBMs7yW-9csqB9zk57Y=/fit-in/246x300/filters:strip_icc()/pic1854888.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/151532"
   },
   {
     "name": "Dutch Blitz",
@@ -1898,10 +1914,17 @@
     ],
     "theme": "Farm",
     "description": "A frantic real-time race to play numbered cards onto shared piles.",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Homeschoolers_playing_Dutch_Blitz_at_picnic_gathering.jpg/500px-Homeschoolers_playing_Dutch_Blitz_at_picnic_gathering.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://en.wikipedia.org/wiki/Dutch_Blitz",
     "cubby": "OFF",
-    "section": "Card game bin"
+    "section": "Card game bin",
+    "bggId": 410108,
+    "bggVerified": true,
+    "size": [
+      5,
+      3.5,
+      1.5
+    ],
+    "image": "https://cf.geekdo-images.com/aPMLR-xOeKZTGZ4Xgx2Iig__itemrep@2x/img/w-ZkTSCQzDDjhbsBMBd94novfbc=/fit-in/492x600/filters:strip_icc()/pic8193117.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/410108"
   },
   {
     "name": "Echoes",
@@ -1923,7 +1946,16 @@
     "description": "Use an app to listen to audio clues and piece a mystery together.",
     "cubby": "OFF",
     "section": "Card game bin",
-    "shelfSection": "Card game bin"
+    "shelfSection": "Card game bin",
+    "bggId": 342209,
+    "bggVerified": true,
+    "size": [
+      5.1,
+      3.9,
+      1.2
+    ],
+    "image": "https://cf.geekdo-images.com/S4ib41DlOTmh-o0v5RPRJw__itemrep@2x/img/5ouolXFE3QkN7AS4vuIns-r1Z3E=/fit-in/492x600/filters:strip_icc()/pic6279660.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/342209"
   },
   {
     "name": "Electronic Guesstures",
@@ -2031,7 +2063,16 @@
     "description": "Family challenges and trivia for kids and adults.",
     "needsReview": true,
     "cubby": "D2",
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "bggId": 164304,
+    "bggVerified": true,
+    "size": [
+      10.5,
+      10.5,
+      2
+    ],
+    "image": "https://cf.geekdo-images.com/a0dOolo20vzn_ZYUgICuDw__itemrep@2x/img/hG-SQ5Xx7y4GlbJvFRV0XU52P5Y=/fit-in/492x600/filters:strip_icc()/pic2215020.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/164304"
   },
   {
     "name": "Family Feud",
@@ -2505,8 +2546,9 @@
     ],
     "theme": "Outdoors",
     "description": "Oversized dice with classic dice games for lawn or living room.",
-    "cubby": "B3",
-    "section": "Family"
+    "cubby": "OUTDOOR",
+    "section": "Outdoor",
+    "shelfSection": "Outdoor"
   },
   {
     "name": "Giants Moving Tiny Furniture",
@@ -2538,7 +2580,7 @@
   },
   {
     "name": "Gotcha!",
-    "publisher": "Unknown",
+    "publisher": "Buffalo Games",
     "type": "Base game",
     "minPlayers": 2,
     "maxPlayers": 6,
@@ -2554,7 +2596,11 @@
     "description": "A party game; details need checking.",
     "needsReview": true,
     "section": "Party, word & trivia",
-    "value": "mid"
+    "value": "mid",
+    "bggId": 93094,
+    "bggVerified": true,
+    "image": "https://cf.geekdo-images.com/JmtVNbyAvgRvd2HIH23EPA__itemrep@2x/img/jYFbswL4o1GDNVnMUEPOgBP9nms=/fit-in/492x600/filters:strip_icc()/pic2521102.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/93094"
   },
   {
     "name": "Gravwell: Escape from the 9th Dimension",
@@ -2721,7 +2767,7 @@
   },
   {
     "name": "Jungo",
-    "publisher": "Unknown",
+    "publisher": "Cocktail Games",
     "type": "Base game",
     "minPlayers": 2,
     "maxPlayers": 4,
@@ -2738,7 +2784,16 @@
     "needsReview": true,
     "cubby": "OFF",
     "section": "Card game bin",
-    "shelfSection": "Card game bin"
+    "shelfSection": "Card game bin",
+    "bggId": 424816,
+    "bggVerified": true,
+    "size": [
+      5.7,
+      4.7,
+      1.5
+    ],
+    "image": "https://cf.geekdo-images.com/-s3g7tvzTk-aylhc7Uy2pw__itemrep@2x/img/XK28TkGG3xiRd7ewm_wH4WWJ6cY=/fit-in/492x600/filters:strip_icc()/pic8918687.png",
+    "imageCredit": "https://boardgamegeek.com/boardgame/424816"
   },
   {
     "name": "Jurassic Park: Danger! Adventure Strategy Game",
@@ -2997,7 +3052,7 @@
   },
   {
     "name": "Mad Scientist",
-    "publisher": "Unknown",
+    "publisher": "Wizards of the Coast",
     "type": "Base game",
     "minPlayers": 2,
     "maxPlayers": 4,
@@ -3014,7 +3069,16 @@
     "needsReview": true,
     "cubby": "B3",
     "section": "Family",
-    "value": "mid"
+    "value": "mid",
+    "bggId": 1902,
+    "bggVerified": true,
+    "size": [
+      5.5,
+      5.5,
+      3.1
+    ],
+    "image": "https://cf.geekdo-images.com/fyLp5ZV56GBzC0hGV5mw1A__itemrep@2x/img/pypo2ZImSmj-vCv09ICxxwUgrLk=/fit-in/492x600/filters:strip_icc()/pic937883.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/1902"
   },
   {
     "name": "Mancala",
@@ -3104,7 +3168,7 @@
   },
   {
     "name": "Memory Challenge: Super Mario Edition",
-    "publisher": "Unknown",
+    "publisher": "The Op Games",
     "type": "Base game",
     "minPlayers": 2,
     "maxPlayers": 4,
@@ -3121,7 +3185,16 @@
     "description": "Match pairs of Super Mario cards.",
     "needsReview": true,
     "cubby": "D1",
-    "section": "Kids"
+    "section": "Kids",
+    "bggId": 111919,
+    "bggVerified": true,
+    "size": [
+      8.8,
+      8.8,
+      2.5
+    ],
+    "image": "https://cf.geekdo-images.com/BBrEBgOjMoJ2h7D6MMrIlg__itemrep/img/b3znFinFh42vrC7zbhr8E55vbwE=/fit-in/246x300/filters:strip_icc()/pic1383056.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/111919"
   },
   {
     "name": "MicroMacro: Crime City",
@@ -3794,7 +3867,6 @@
     "name": "Phase 10",
     "publisher": "Mattel Games",
     "type": "Base game",
-    "series": "Phase 10",
     "minPlayers": 2,
     "maxPlayers": 6,
     "minAge": 7,
@@ -3816,8 +3888,9 @@
       7.5,
       1.5
     ],
-    "section": "Family",
-    "cubby": "C1"
+    "section": "Card game bin",
+    "cubby": "OFF",
+    "shelfSection": "Card game bin"
   },
   {
     "name": "Phase 10 Flip",
@@ -3852,7 +3925,6 @@
     "name": "Phase 10 Twist",
     "publisher": "Mattel Games",
     "type": "Base game",
-    "series": "Phase 10",
     "minPlayers": 2,
     "maxPlayers": 6,
     "minAge": 8,
@@ -4260,8 +4332,8 @@
     ],
     "theme": "Classic",
     "description": "Swap cards to put your rack in ascending order first.",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Racko-game.jpg/500px-Racko-game.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://en.wikipedia.org/wiki/Rack-O",
+    "image": "https://cf.geekdo-images.com/M49aMRX_EmQIh56Kx-Snfg__itemrep@2x/img/JfCbvUco2O66uw2fxbTd1soQt4Q=/fit-in/492x600/filters:strip_icc()/pic1287239.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/917",
     "bggId": 917,
     "bggVerified": true,
     "size": [
@@ -4384,7 +4456,7 @@
   },
   {
     "name": "Reptiles",
-    "publisher": "Unknown",
+    "publisher": "Jakks Wild Games",
     "type": "Base game",
     "minPlayers": 2,
     "maxPlayers": 4,
@@ -4401,7 +4473,16 @@
     "needsReview": true,
     "cubby": "C1",
     "section": "Family",
-    "value": "mid"
+    "value": "mid",
+    "bggId": 396608,
+    "bggVerified": true,
+    "size": [
+      10.5,
+      10.5,
+      2.5
+    ],
+    "image": "https://cf.geekdo-images.com/084Dnvc0pvwmsxvxbIPR3g__itemrep@2x/img/985OmDGHQ-S7UANC95QjQMnCFZA=/fit-in/492x600/filters:strip_icc()/pic7654453.png",
+    "imageCredit": "https://boardgamegeek.com/boardgame/396608"
   },
   {
     "name": "Reverse Charades",
@@ -4769,7 +4850,16 @@
     "theme": "Words",
     "description": "A word game; details need checking.",
     "needsReview": true,
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "bggId": 406037,
+    "bggVerified": true,
+    "size": [
+      8.1,
+      5.1,
+      2.2
+    ],
+    "image": "https://cf.geekdo-images.com/feDfQsVvpkiBbI1pxOzMwQ__itemrep@2x/img/OJ7SJfgNbYKEejFdD--_0lnQpP4=/fit-in/492x600/filters:strip_icc()/pic7984291.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/406037"
   },
   {
     "name": "Sheriff of Nottingham",
@@ -5172,8 +5262,14 @@
     "image": "https://cf.geekdo-images.com/J6r_wF6l1o9Sy-PG-I143g__itemrep@2x/img/DOA0PZMiS_Dl5UznIJ17RDfqaPI=/fit-in/492x600/filters:strip_icc()/pic3875654.jpg",
     "imageCredit": "https://boardgamegeek.com/boardgame/147673",
     "needsReview": true,
-    "section": "Family",
-    "cubby": "C2"
+    "section": "Kids",
+    "value": "low",
+    "size": [
+      6.5,
+      6.5,
+      6.5
+    ],
+    "sizeLocked": true
   },
   {
     "name": "Squint",
@@ -5371,25 +5467,30 @@
     "bggVerified": true
   },
   {
-    "name": "TAG",
-    "publisher": "Unknown",
+    "name": "TAG: Take 'em Down One by One",
+    "publisher": "PlayMonster",
     "type": "Base game",
-    "minPlayers": 3,
-    "maxPlayers": 8,
-    "minAge": 12,
+    "minPlayers": 4,
+    "maxPlayers": 10,
+    "minAge": 14,
     "minTime": 20,
     "maxTime": 30,
     "difficulty": "Easy",
     "style": "Party",
     "genres": [
       "Party",
-      "Bluffing"
+      "Bluffing",
+      "Active"
     ],
     "theme": "Spies",
     "description": "Find your target and take them down, one by one, before someone tags you.",
-    "needsReview": true,
     "section": "Party, word & trivia",
-    "value": "mid"
+    "value": "mid",
+    "size": [
+      9,
+      6,
+      2.5
+    ]
   },
   {
     "name": "Take Off",
@@ -5408,7 +5509,7 @@
     ],
     "theme": "Travel",
     "description": "Fly planes around a world map and learn geography on the way.",
-    "cubby": "C3",
+    "cubby": "A2",
     "section": "Family",
     "bggId": 4558,
     "bggVerified": true,
@@ -5418,7 +5519,8 @@
       25.5,
       15.5,
       2.1
-    ]
+    ],
+    "behind": true
   },
   {
     "name": "Tapple",
@@ -5476,7 +5578,7 @@
       10,
       3
     ],
-    "cubby": "D3",
+    "cubby": "A3",
     "section": "Party, word & trivia"
   },
   {
@@ -5506,6 +5608,27 @@
     ],
     "cubby": "A3",
     "section": "Strategy & campaigns"
+  },
+  {
+    "name": "The Core Thing: Core Values",
+    "publisher": "Unknown",
+    "type": "Accessory",
+    "minPlayers": 1,
+    "maxPlayers": 10,
+    "minAge": 12,
+    "minTime": 10,
+    "maxTime": 30,
+    "difficulty": "Easy",
+    "style": "Accessory",
+    "genres": [
+      "Conversation"
+    ],
+    "theme": "Everyday",
+    "description": "A deck of cards for working out which values matter most to you. Not really a game; it just lives with the card games.",
+    "needsReview": true,
+    "shelfSection": "Card game bin",
+    "section": "Card game bin",
+    "cubby": "OFF"
   },
   {
     "name": "The Crew: The Quest for Planet Nine",
@@ -5884,7 +6007,7 @@
     ],
     "theme": "Everyday",
     "description": "Write anonymous answers to prompts, then guess who wrote what.",
-    "cubby": "D3",
+    "cubby": "A3",
     "section": "Party, word & trivia",
     "bggId": 10934,
     "bggVerified": true,
@@ -6085,8 +6208,10 @@
     ],
     "theme": "Pop culture",
     "description": "Trivial Pursuit with DVD video questions.",
-    "section": "Party, word & trivia",
-    "value": "mid"
+    "section": "Legacy & less-used",
+    "value": "mid",
+    "shelfSection": "Legacy & less-used",
+    "cubby": "STORE"
   },
   {
     "name": "Tsuro of the Seas",
@@ -6233,7 +6358,7 @@
   },
   {
     "name": "VisualEyes",
-    "publisher": "Unknown",
+    "publisher": "Buffalo Games",
     "type": "Base game",
     "minPlayers": 2,
     "maxPlayers": 8,
@@ -6250,7 +6375,16 @@
     "description": "Solve visual word puzzles from pictures.",
     "needsReview": true,
     "section": "Party, word & trivia",
-    "value": "mid"
+    "value": "mid",
+    "bggId": 6566,
+    "bggVerified": true,
+    "size": [
+      9.5,
+      7.5,
+      2.3
+    ],
+    "image": "https://cf.geekdo-images.com/1jS4znu7CuGTMabzP-uCUQ__itemrep@2x/img/m2xD3_xZTTjo7_Rp09uw5wt7TCE=/fit-in/492x600/filters:strip_icc()/pic1191579.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/6566"
   },
   {
     "name": "We Didn't Playtest This at All",
@@ -6306,8 +6440,7 @@
       4.8,
       4.5
     ],
-    "section": "Party, word & trivia",
-    "cubby": "D3"
+    "section": "Party, word & trivia"
   },
   {
     "name": "What Do You Meme? Family",
@@ -6336,8 +6469,7 @@
       8,
       2
     ],
-    "section": "Party, word & trivia",
-    "cubby": "D3"
+    "section": "Party, word & trivia"
   },
   {
     "name": "What Do You Meme? Fresh Memes",
@@ -6365,8 +6497,7 @@
       4.5,
       1.5
     ],
-    "section": "Party, word & trivia",
-    "cubby": "D3"
+    "section": "Party, word & trivia"
   },
   {
     "name": "Where in the World Is Carmen Sandiego?",
@@ -6387,7 +6518,16 @@
     "description": "Follow clues around the world to track down Carmen Sandiego.",
     "cubby": "C3",
     "section": "Family",
-    "value": "mid"
+    "value": "mid",
+    "bggId": 232944,
+    "bggVerified": true,
+    "size": [
+      7.5,
+      5.3,
+      2.5
+    ],
+    "image": "https://cf.geekdo-images.com/NSTV1XZCE7OP1WmbUln5yA__itemrep/img/l2a0wjrd2uS4OwoWFAvCqhy4R3k=/fit-in/246x300/filters:strip_icc()/pic3902270.png",
+    "imageCredit": "https://boardgamegeek.com/boardgame/232944"
   },
   {
     "name": "Whitewater",
@@ -6407,11 +6547,20 @@
     "description": "A river-rafting race game; details need checking.",
     "needsReview": true,
     "cubby": "C3",
-    "section": "Family"
+    "section": "Family",
+    "bggId": 93563,
+    "bggVerified": true,
+    "size": [
+      10.9,
+      7.6,
+      2.6
+    ],
+    "image": "https://cf.geekdo-images.com/q7UHp0MsME6xxs_AHfYXaQ__itemrep@2x/img/K3Szy20gJgRP6rzt-5QacsiI-EU=/fit-in/492x600/filters:strip_icc()/pic1131317.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/93563"
   },
   {
     "name": "Wink",
-    "publisher": "Unknown",
+    "publisher": "Blue Orange Games",
     "type": "Base game",
     "minPlayers": 4,
     "maxPlayers": 8,
@@ -6428,7 +6577,16 @@
     "description": "A party game of secret winks; details need checking.",
     "needsReview": true,
     "section": "Party, word & trivia",
-    "value": "mid"
+    "value": "mid",
+    "bggId": 13507,
+    "bggVerified": true,
+    "size": [
+      10.3,
+      9.5,
+      2.1
+    ],
+    "image": "https://cf.geekdo-images.com/cl6xoa6vtLvaTsmaCKwNXw__itemrep@2x/img/8bnDnU14mTI3hSZDLZKEEtrC5ac=/fit-in/492x600/filters:strip_icc()/pic2378096.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/13507"
   },
   {
     "name": "Wits & Wagers",
@@ -6503,7 +6661,38 @@
     ],
     "theme": "Everyday",
     "description": "Pick between two ridiculous options and argue your case.",
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "bggId": 677,
+    "bggVerified": true,
+    "size": [
+      10.2,
+      10.2,
+      3.4
+    ],
+    "image": "https://cf.geekdo-images.com/FXs_Jdasyh1CnPfc4A4EhA__itemrep@2x/img/z8XUjp02gb-qAA5WPZtli9XfRfg=/fit-in/492x600/filters:strip_icc()/pic8783277.png",
+    "imageCredit": "https://boardgamegeek.com/boardgame/677"
+  },
+  {
+    "name": "Would You Rather? (Card Game)",
+    "publisher": "Unknown",
+    "type": "Standalone",
+    "minPlayers": 3,
+    "maxPlayers": 6,
+    "minAge": 12,
+    "minTime": 20,
+    "maxTime": 30,
+    "difficulty": "Easy",
+    "style": "Card",
+    "genres": [
+      "Party",
+      "Humor"
+    ],
+    "theme": "Everyday",
+    "description": "The card-only version: pick between two ridiculous options.",
+    "needsReview": true,
+    "shelfSection": "Card game bin",
+    "section": "Card game bin",
+    "cubby": "OFF"
   },
   {
     "name": "Yahtzee",
@@ -6566,28 +6755,6 @@
     "cubby": "A3"
   },
   {
-    "name": "Zombicide Zombie Core Paint Set",
-    "publisher": "The Army Painter / Cool Mini or Not",
-    "type": "Accessory",
-    "series": "Zombicide",
-    "minPlayers": 1,
-    "maxPlayers": 1,
-    "minAge": 13,
-    "minTime": 0,
-    "maxTime": 0,
-    "difficulty": "Medium",
-    "style": "Accessory",
-    "genres": [
-      "Painting"
-    ],
-    "theme": "Zombies",
-    "description": "Paints for the Zombicide miniatures.",
-    "shelfSection": "Strategy & campaigns",
-    "section": "Strategy & campaigns",
-    "value": "mid",
-    "cubby": "A3"
-  },
-  {
     "name": "Zombicide: Toxic City Mall",
     "publisher": "Cool Mini or Not / Guillotine Games",
     "type": "Expansion",
@@ -6607,7 +6774,16 @@
     "description": "Expansion set in a mall overrun by toxic zombies.",
     "shelfSection": "Strategy & campaigns",
     "section": "Strategy & campaigns",
-    "cubby": "A3"
+    "cubby": "A3",
+    "bggId": 137987,
+    "bggVerified": true,
+    "size": [
+      12.2,
+      12.2,
+      3.3
+    ],
+    "image": "https://cf.geekdo-images.com/HodJdxcZFlIXJlrT6RLG4g__itemrep@2x/img/6ydEPU9eSKWU8p2pxBY81PWjDGI=/fit-in/492x600/filters:strip_icc()/pic1805936.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/137987"
   },
   {
     "name": "Zombie Dice",

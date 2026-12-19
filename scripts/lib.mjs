@@ -215,3 +215,17 @@ export async function lookupWikipediaMany(names) {
   for (const [game, list] of hits) out.set(game, list.sort((a, b) => a.rank - b.rank)[0].cover);
   return out;
 }
+
+/**
+ * Box size of a game as [l, w, d] inches, from its first editions on BGG that list one
+ * (English editions first, so the first hit is a common retail box). Null if none do.
+ */
+export async function bggGameSize(gameId) {
+  const eds = await bggEditions(gameId).catch(() => []);
+  const ranked = [...eds.filter((e) => /english|multilingual/i.test(e.name)), ...eds.filter((e) => !/english|multilingual/i.test(e.name))];
+  for (const e of ranked.slice(0, 4)) {
+    const size = await bggVersionSize(e.id).catch(() => null);
+    if (size) return { size, edition: e.name };
+  }
+  return null;
+}

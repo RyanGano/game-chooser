@@ -6,12 +6,13 @@
         "Grown-ups only",
         "Strategy & campaigns"
       ],
-      "fill": 92
+      "fill": 99
     },
     {
       "id": "A2",
       "sections": [
-        "Strategy & campaigns"
+        "Strategy & campaigns",
+        "Family"
       ],
       "fill": 97
     },
@@ -19,9 +20,10 @@
       "id": "A3",
       "sections": [
         "Strategy & campaigns",
-        "Co-op"
+        "Co-op",
+        "Party, word & trivia"
       ],
-      "fill": 93
+      "fill": 103
     },
     {
       "id": "B1",
@@ -42,53 +44,55 @@
     {
       "id": "B3",
       "sections": [
-        "Family"
+        "Family",
+        "Party, word & trivia"
       ],
-      "fill": 87
+      "fill": 86
     },
     {
       "id": "C1",
       "sections": [
         "Family"
       ],
-      "fill": 95
+      "fill": 89
     },
     {
       "id": "C2",
       "sections": [
         "Family"
       ],
-      "fill": 98
+      "fill": 90
     },
     {
       "id": "C3",
       "sections": [
-        "Family"
-      ],
-      "fill": 90
-    },
-    {
-      "id": "D1",
-      "sections": [
-        "Kids",
         "Family",
         "Party, word & trivia"
       ],
       "fill": 99
     },
     {
+      "id": "D1",
+      "sections": [
+        "Family",
+        "Party, word & trivia",
+        "Kids"
+      ],
+      "fill": 94
+    },
+    {
       "id": "D2",
       "sections": [
         "Party, word & trivia"
       ],
-      "fill": 98
+      "fill": 95
     },
     {
       "id": "D3",
       "sections": [
         "Party, word & trivia"
       ],
-      "fill": 94
+      "fill": 57
     }
   ]
 }

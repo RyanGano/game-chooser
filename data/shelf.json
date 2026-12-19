@@ -4,7 +4,7 @@
   "cubbyWidth": 32,
   "cubbyHeight": 17,
   "fillLimit": 1.15,
-  "fullCubbies": [],
+  "fullCubbies": ["B1", "B2", "B3", "C1", "C2", "C3", "D1", "D2", "D3"],
   "kidsSection": "Kids",
   "sections": [
     {
@@ -44,6 +44,14 @@
       "cubby": "STORE",
       "label": "Less-used games",
       "place": "Stored away from the shelf"
+    },
+    {
+      "name": "Outdoor",
+      "note": "Lawn and outdoor games, kept in the garage or basement",
+      "offShelf": true,
+      "cubby": "OUTDOOR",
+      "label": "Outdoor games",
+      "place": "In the garage or basement"
     },
     {
       "name": "Party, word & trivia",

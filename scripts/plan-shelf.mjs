@@ -20,7 +20,8 @@
 // A section with "genre" collects every game of that genre (e.g. Legacy).
 //
 // Overrides in games.json: "shelfSection" puts a game in a named section;
-// "size": [l, w, d] in inches fixes a wrong or missing size.
+// "size": [l, w, d] in inches fixes a wrong or missing size;
+// "behind": true means the box sits behind the others in its cubby and takes no width.
 import { readFile, writeFile } from "node:fs/promises";
 import { loadGames, saveGames, GAMES_FILE } from "./lib.mjs";
 
@@ -40,6 +41,7 @@ const offIds = new Set(shelf.sections.filter((s) => s.offShelf).map((s) => s.cub
 const genreSections = shelf.sections.filter((s) => s.genre);
 /** Inches of shelf width a box uses: its thickness, stood on edge like a book. */
 function widthUsed(g) {
+  if (g.behind) return 0; // lies behind the row, so it takes no width
   const [, w, d] = sizeOf(g);
   // Too tall to stand up (wider than the cubby is high): it lies flat, stacked with others.
   return w > shelf.cubbyHeight ? (w * d) / shelf.cubbyHeight : d;
@@ -119,6 +121,17 @@ for (let r = 0; r < shelf.rows; r++)
 
 const bottom = shelf.rows - 1;
 const kidsName = shelf.kidsSection;
+// Only cheap games go on the bottom row, so kids games that aren't low-value go up with the
+// family games. Done for both modes, so a plain run agrees with what --fresh decided.
+{
+  const kids = sections.get(kidsName);
+  const up = kids.filter((u) => u.value !== "low");
+  if (up.length && sections.has("Family")) {
+    sections.set(kidsName, kids.filter((u) => u.value === "low"));
+    sections.get("Family").push(...up);
+    sections.get("Family").sort((a, b) => title(a.key).localeCompare(title(b.key)));
+  }
+}
 // Kids fill the bottom row from the left; everything else fills reading order, skipping
 // whatever bottom-row space the kids section took.
 const notPlaced = [];
@@ -149,8 +162,6 @@ if (fresh) {
   const bottomRow = cubbies.filter((c) => c.row === bottom);
   const upper = cubbies.filter((c) => c.row !== bottom);
   const kids = sections.get(kidsName);
-  sections.get("Family")?.push(...kids.filter((u) => u.value !== "low"));
-  sections.get("Family")?.sort((a, b) => title(a.key).localeCompare(title(b.key)));
   const upperNeed = (list) => list.reduce((t, u) => t + u.width, 0);
   const order = shelf.sections.map((x) => x.name).filter((n) => n !== kidsName && !offShelf.has(n));
   // How much won't fit up top? Move that much (plus whatever fits) of low-value games down.
@@ -182,6 +193,9 @@ if (fresh) {
       const moved = unit.games.some((g) => g.section && g.section !== sectionName);
       const home = moved ? null : unit.games.map((g) => byId.get(g.cubby)).find(Boolean);
       if (moved) for (const g of unit.games) { console.log(`↻ ${g.name} changed section (${g.section} → ${sectionName})`); delete g.cubby; delete g.section; }
+      // Already planned but left off the shelf for lack of room: it's stored elsewhere, so
+      // leave it there rather than squeezing it into a gap. Only brand-new games get placed.
+      if (!home && !moved && unit.games.every((g) => g.section)) { notPlaced.push(unit); continue; }
       if (!home) { newUnits.push([sectionName, unit]); continue; }
       home.used += unit.width;
       home.units.push(unit);

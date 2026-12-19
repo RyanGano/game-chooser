@@ -20,17 +20,12 @@ node scripts/add-game.mjs "Wingspan"
 
 It asks a few questions. Paste the game's BoardGameGeek link when it asks, and it fills
 in players, ages, play time, publisher and the box cover for you. Press Enter to accept
-each suggested answer. Then find it a spot on the shelf, and commit and push:
+each suggested answer.
 
-```bash
-node scripts/fetch-sizes.mjs
-node scripts/plan-shelf.mjs
-git add data && git commit -m "Add Wingspan" && git push
-```
-
-`plan-shelf` prints where the new game goes (for example `+ Wingspan → A2`).
-
-The site updates about a minute after the push.
+Then it does the rest: it fetches the box size from BoardGameGeek, finds the game a cubby
+without moving anything else, and tells you where it goes (for example
+`📍 Wingspan goes in cubby A2 (Family)`). Finally it offers to commit and push. Say yes
+and the site updates about a minute later.
 
 ### By hand
 
@@ -75,6 +70,7 @@ image URL yourself).
 | `cubby`, `section` | Where it lives on the shelf. Written by `plan-shelf`; edit `cubby` by hand to move a game |
 | `shelfSection` | Puts a game in a named shelf section, overriding the automatic choice |
 | `size` | Box `[length, width, depth]` in inches. Add `"sizeLocked": true` if BGG's size is wrong |
+| `behind` | `true` if the box sits behind the others in its cubby (e.g. Take Off on the top row), so it takes no shelf width |
 | `value` | `low`, `mid` or `high`: how hard the game is to replace, if the guess is wrong. Only `low` games (cheap, still in print) go on the bottom row, where small children can reach |
 | `needsReview` | `true` marks details that are a best guess; the site shows a note |
 
@@ -111,9 +107,12 @@ shelf top-left first in the order listed there:
 6. **Card game bin**: small card games, loose in a bin stored next to the shelf (cubby `OFF`)
 7. **Legacy & less-used**: legacy games, which can only be played through once, stored
    away from the shelf with the less-used games (cubby `STORE`). Every game with the
-   Legacy genre goes here (the section's `genre` in `shelf.json`).
-8. **Party, word & trivia**
-9. **Kids**: the bottom row
+   Legacy genre goes here (the section's `genre` in `shelf.json`). To send any game here,
+   set its `shelfSection` to `Legacy & less-used`.
+8. **Outdoor**: lawn and outdoor games, kept in the garage or basement (cubby `OUTDOOR`).
+   Only games whose `shelfSection` is `Outdoor` go here.
+9. **Party, word & trivia**
+10. **Kids**: the bottom row
 
 Only cheap, easy-to-replace games (`value` `low`) go on the bottom row: the kids' games
 first, then low-value games from the other sections, party games first. Kids' games that
@@ -130,7 +129,8 @@ are full in real life, and new games are never put there.
 
 Plain `plan-shelf` never moves a game that already has a cubby. Each new game goes in the
 emptiest cubby that already holds its section. If none has room, the game is listed as not
-on the shelf. `--fresh` re-sorts everything, ignoring `fullCubbies`.
+on the shelf. Games an earlier run left off the shelf stay off it, since they're stored
+elsewhere. `--fresh` re-sorts everything, ignoring `fullCubbies`.
 
 ## Running locally
 

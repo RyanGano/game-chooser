@@ -1,10 +1,17 @@
 // Add a game to data/games.json by answering a few questions.
 //   node scripts/add-game.mjs "Wingspan"
 // Paste the game's BoardGameGeek link when asked and most answers are pre-filled.
-// Press Enter to accept the [default] shown for any question.
+// Press Enter to accept the [default] shown for any question. Afterwards it fetches the
+// box size, gives the game a cubby, and offers to commit and push.
 import readline from "node:readline/promises";
 import { stdin as input, stdout as output } from "node:process";
-import { loadGames, saveGames, bggItem, bggIdsFromWikidata, parseBggId, lookupWikipediaMany } from "./lib.mjs";
+import { spawnSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
+import path from "node:path";
+import { loadGames, saveGames, bggItem, bggIdsFromWikidata, parseBggId, lookupWikipediaMany, bggGameSize } from "./lib.mjs";
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const root = path.resolve(here, "..");
 
 const rl = readline.createInterface({ input, output });
 const games = await loadGames();
@@ -88,7 +95,35 @@ if (!g.image) {
 }
 console.log(g.image ? "Cover image found." : 'No cover found; add an "image" URL in games.json if you like.');
 
+if (g.bggId) {
+  console.log("Looking up the box size…");
+  const hit = await bggGameSize(g.bggId);
+  if (hit) g.size = hit.size;
+  console.log(hit ? `Box is ${hit.size.join(" × ")}″.` : "BGG has no box size; the shelf planner will estimate one.");
+}
+
 games.push(g);
 await saveGames(games);
+console.log(`\nAdded "${name}". Finding it a spot on the shelf…\n`);
+
+// Give it a cubby (nothing else moves), then say where it went.
+const plan = spawnSync(process.execPath, [path.join(here, "plan-shelf.mjs")], { encoding: "utf8" });
+if (plan.status !== 0) {
+  console.log(plan.stdout + plan.stderr + "\nShelf planning failed; run node scripts/plan-shelf.mjs to see why.");
+  rl.close();
+  process.exit(1);
+}
+const placed = (await loadGames()).find((x) => x.name === name);
+console.log(placed?.cubby ? `📍 ${name} goes in cubby ${placed.cubby} (${placed.section}).` : `⚠ No room on the shelf for ${name}; it's listed under "Not on the shelf".`);
+const warnings = plan.stdout.split("\n").filter((l) => (l.startsWith("⚠") && !l.startsWith("⚠ Not on the shelf")) || l.startsWith("↻"));
+if (warnings.length) console.log(warnings.join("\n"));
+
+const push = (await ask("\nCommit and push so the site updates? (y/n)", "y")).toLowerCase();
 rl.close();
-console.log(`\nAdded "${name}". Commit and push data/games.json to update the site.`);
+if (push.startsWith("y")) {
+  const git = (...args) => spawnSync("git", args, { cwd: root, stdio: "inherit" }).status === 0;
+  if (git("add", "data") && git("commit", "-m", `Add ${name}`) && git("push")) console.log("\nPushed. The site updates in about a minute.");
+  else console.log("\nGit didn't finish; the data files are saved, so commit and push them yourself.");
+} else {
+  console.log("Saved. Commit and push the data folder when you're ready.");
+}

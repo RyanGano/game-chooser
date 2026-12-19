@@ -129,7 +129,7 @@ function shelfMapHtml(list, idx) {
     return `<section class="cubby${items.length ? "" : " dim"}">
       <header><strong>${esc(c.label ?? c.id)}</strong> <span>${esc(c.sections.join(" + ") || "Empty")}</span>
         ${c.fill == null ? "" : `<span class="fill" title="About ${c.fill}% full"><i style="width:${Math.min(100, c.fill)}%"></i></span>`}</header>
-      <ul>${items.map((g, i) => `${c.fill != null && c.sections.length > 1 && (i === 0 || items[i - 1].section !== g.section) ? `<li class="sec">${esc(g.section ?? "")}</li>` : ""}<li${g.expands ? ' class="exp" title="Expansion: stack it beside its base game"' : ""}><button class="link plain" data-i="${idx.get(g)}">${g.image ? `<img src="${esc(g.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : "<span class=\"noimg\"></span>"}${esc(g.name)}</button></li>`).join("")}</ul>
+      <ul>${items.map((g, i) => `${c.fill != null && c.sections.length > 1 && (i === 0 || items[i - 1].section !== g.section) ? `<li class="sec">${esc(g.section ?? "")}</li>` : ""}<li${g.expands ? ' class="exp" title="Expansion: stack it beside its base game"' : ""}><button class="link plain" data-i="${idx.get(g)}">${g.image ? `<img src="${esc(g.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : "<span class=\"noimg\"></span>"}${esc(g.name)}${g.behind ? " (at the back)" : ""}</button></li>`).join("")}</ul>
     </section>`;
   });
   const note = shelf.sections.map((x) => `<b>${esc(x.name)}</b>: ${esc(x.note)}`).join(" · ");
@@ -235,7 +235,7 @@ function showDetail(g) {
       <p class="pub">${esc(g.publisher)}${g.type !== "Base game" ? ` · ${esc(g.type)}` : ""}</p>
       <p>${esc(g.description)}</p>
       <dl>
-        ${g.cubby ? `<dt>Shelf</dt><dd>${esc(cubbyLabel(g.cubby))}</dd>` : ""}
+        ${g.cubby ? `<dt>Shelf</dt><dd>${esc(cubbyLabel(g.cubby))}${g.behind ? ", at the back" : ""}</dd>` : ""}
         <dt>Players</dt><dd>${playersText(g)}</dd>
         <dt>Length</dt><dd>${timeText(g)}</dd>
         <dt>Ages</dt><dd>${g.minAge}+</dd>
