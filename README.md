@@ -8,6 +8,10 @@ style, genre, theme or publisher; group and sort the results; or hit **Pick one 
 It's a static site: `index.html`, `styles.css` and `app.js` with no build step. All
 the game data lives in [`data/games.json`](data/games.json).
 
+Open pages offer a **Refresh** button when the site changes. `update.js` does this by comparing
+the files the page loaded with the live ones, every 10 minutes and whenever you return to the
+tab. If you add a file the site loads, add it to `FILES` there.
+
 ## Adding a game
 
 ### Easiest: the add-game script

@@ -1,6 +1,8 @@
 // Game Chooser: loads data/games.json and renders a filterable, groupable shelf.
 // Filter/group/sort choices live in the URL, so any view can be bookmarked or shared.
 
+import { watchForUpdates } from "./update.js";
+
 const $ = (id) => document.getElementById(id);
 const DIFFICULTIES = ["Easy", "Medium", "Hard"];
 const TYPE_ORDER = ["Base game", "Standalone", "Collection", "Expansion", "Accessory"];
@@ -310,4 +312,4 @@ async function init() {
 
 init().catch((err) => {
   $("results").innerHTML = `<p class="empty">Couldn't load the game list (${esc(err.message)}).</p>`;
-});
+}).finally(() => watchForUpdates());
