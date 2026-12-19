@@ -6494,6 +6494,35 @@
     "section": "Party, word & trivia"
   },
   {
+    "name": "What Do You Meme? Basic",
+    "publisher": "What Do You Meme?",
+    "type": "Expansion",
+    "expands": "What Do You Meme?",
+    "minPlayers": 3,
+    "maxPlayers": 20,
+    "minAge": 18,
+    "minTime": 30,
+    "maxTime": 30,
+    "difficulty": "Easy",
+    "style": "Party",
+    "genres": [
+      "Party",
+      "Humor"
+    ],
+    "theme": "Pop culture",
+    "description": "Adult expansion with 65 more photo and caption cards. Needs the base game.",
+    "bggId": 235825,
+    "image": "https://cf.geekdo-images.com/xusy2noCm6JxUTs87_byJg__itemrep/img/H-p2IlD7C9y38xVKxtBW2mYOj8I=/fit-in/246x300/filters:strip_icc()/pic4128378.png",
+    "imageCredit": "https://boardgamegeek.com/boardgame/235825",
+    "size": [
+      6.5,
+      4.5,
+      1.5
+    ],
+    "section": "Party, word & trivia",
+    "bggVerified": true
+  },
+  {
     "name": "What Do You Meme? Family",
     "publisher": "What Do You Meme?",
     "type": "Base game",
