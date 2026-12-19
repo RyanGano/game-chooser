@@ -1729,8 +1729,7 @@
       10.5,
       2.5
     ],
-    "section": "Strategy & campaigns",
-    "cubby": "A1"
+    "section": "Strategy & campaigns"
   },
   {
     "name": "Dixit",
@@ -1757,7 +1756,8 @@
       11.7,
       2.8
     ],
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "A2"
   },
   {
     "name": "dnup",
@@ -2498,7 +2498,6 @@
       12.5,
       4
     ],
-    "cubby": "A2",
     "section": "Strategy & campaigns"
   },
   {
@@ -5509,7 +5508,7 @@
     ],
     "theme": "Travel",
     "description": "Fly planes around a world map and learn geography on the way.",
-    "cubby": "A2",
+    "cubby": "A1",
     "section": "Family",
     "bggId": 4558,
     "bggVerified": true,

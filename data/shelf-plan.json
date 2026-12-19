@@ -4,17 +4,18 @@
       "id": "A1",
       "sections": [
         "Grown-ups only",
-        "Strategy & campaigns"
+        "Strategy & campaigns",
+        "Family"
       ],
-      "fill": 99
+      "fill": 93
     },
     {
       "id": "A2",
       "sections": [
         "Strategy & campaigns",
-        "Family"
+        "Party, word & trivia"
       ],
-      "fill": 97
+      "fill": 93
     },
     {
       "id": "A3",
