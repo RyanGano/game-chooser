@@ -70,7 +70,7 @@
         "Family",
         "Party, word & trivia"
       ],
-      "fill": 99
+      "fill": 93
     },
     {
       "id": "D1",
@@ -91,9 +91,10 @@
     {
       "id": "D3",
       "sections": [
+        "Family",
         "Party, word & trivia"
       ],
-      "fill": 57
+      "fill": 62
     }
   ]
 }
