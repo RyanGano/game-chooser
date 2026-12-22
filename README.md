@@ -3,7 +3,7 @@
 A browsable catalog of our board games. Filter by player count, age, time, difficulty,
 style, genre, theme or publisher; group and sort the results; or hit **Pick one for me**.
 
-**Live site:** https://ryangano.github.io/game-chooser/
+**Live site:** https://games.ryangano.com/
 
 It's a static site: `index.html`, `styles.css` and `app.js` with no build step. All
 the game data lives in [`data/games.json`](data/games.json).
