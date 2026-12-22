@@ -14,7 +14,8 @@
 // "fullCubbies" in shelf.json lists cubbies that are full in real life whatever the numbers
 // say; new games skip them (a --fresh re-sort ignores the list, so clear it after re-shelving).
 //
-// When the shelf runs out, the rest are listed as "not on the shelf" (no cubby).
+// When the shelf runs out, the rest go to the section with "overflow": true (the back bedroom
+// closet). They get its "cubby" id but keep their own section, so --fresh can shelve them again.
 // A section with "offShelf": true (the card bin, the less-used games) is stored elsewhere;
 // its games get that section's "cubby" id (e.g. "OFF") instead of a real cubby.
 // A section with "genre" collects every game of that genre (e.g. Legacy).
@@ -37,7 +38,8 @@ const sizeOf = (g) => g.size ?? ESTIMATES[g.style] ?? [11, 11, 3];
 
 const binSection = shelf.sections.find((s) => s.bin)?.name;
 const offShelf = new Set(shelf.sections.filter((s) => s.offShelf).map((s) => s.name));
-const offIds = new Set(shelf.sections.filter((s) => s.offShelf).map((s) => s.cubby ?? "OFF"));
+const overflow = shelf.sections.find((s) => s.overflow);
+if (!overflow?.cubby) throw new Error('shelf.json needs a section with "overflow": true and a "cubby" id');
 const genreSections = shelf.sections.filter((s) => s.genre);
 /** Inches of shelf width a box uses: its thickness, stood on edge like a book. */
 function widthUsed(g) {
@@ -193,9 +195,13 @@ if (fresh) {
       const moved = unit.games.some((g) => g.section && g.section !== sectionName);
       const home = moved ? null : unit.games.map((g) => byId.get(g.cubby)).find(Boolean);
       if (moved) for (const g of unit.games) { console.log(`↻ ${g.name} changed section (${g.section} → ${sectionName})`); delete g.cubby; delete g.section; }
-      // Already planned but left off the shelf for lack of room: it's stored elsewhere, so
-      // leave it there rather than squeezing it into a gap. Only brand-new games get placed.
-      if (!home && !moved && unit.games.every((g) => g.section)) { notPlaced.push(unit); continue; }
+      // Already planned but left off the shelf for lack of room: it's in the overflow closet, so
+      // leave it there (with any new expansions) rather than squeezing it into a gap.
+      if (!home && !moved && (unit.games.some((g) => g.cubby === overflow.cubby) || unit.games.every((g) => g.section))) {
+        for (const g of unit.games) g.section ??= sectionName;
+        notPlaced.push(unit);
+        continue;
+      }
       if (!home) { newUnits.push([sectionName, unit]); continue; }
       home.used += unit.width;
       home.units.push(unit);
@@ -222,6 +228,9 @@ if (fresh) {
   }
 }
 
+// Whatever didn't fit is kept in the overflow closet.
+for (const u of notPlaced) for (const g of u.games) g.cubby = overflow.cubby;
+
 await saveGames(games);
 await writeFile(GAMES_FILE.replace("games.json", "shelf-plan.json"), JSON.stringify({
   cubbies: cubbies.map((c) => ({ id: c.id, sections: [...c.sections], fill: Math.round((c.used / cap) * 100) })),
@@ -233,8 +242,9 @@ for (const c of cubbies) {
   console.log(`${c.id} [${[...c.sections].join(" + ") || "empty"}] ${pct}% full, ${c.units.reduce((t, u) => t + u.games.length, 0)} games`);
 }
 for (const name of offShelf) {
-  const off = games.filter((g) => offIds.has(g.cubby) && g.section === name);
+  const id = shelf.sections.find((s) => s.name === name).cubby ?? "OFF";
+  const off = games.filter((g) => g.cubby === id);
   if (off.length) console.log(`Stored off the shelf (${name}): ${off.length} games${off.length <= 8 ? ": " + off.map((g) => g.name).join(", ") : ""}`);
 }
 const left = notPlaced.flatMap((u) => u.games);
-if (left.length) console.log(`⚠ Not on the shelf (no room), ${left.length} games, ${notPlaced.reduce((t, u) => t + u.width, 0).toFixed(0)}″: ${left.map((g) => g.name).join(", ")}`);
+if (left.length) console.log(`No room on the shelf, so in the ${overflow.label ?? overflow.name}: ${left.length} games, ${notPlaced.reduce((t, u) => t + u.width, 0).toFixed(0)}″: ${left.map((g) => g.name).join(", ")}`);

@@ -106,7 +106,7 @@ let games = [];
 let shelf = null; // data/shelf.json + data/shelf-plan.json, if present
 const ROW_NAMES = ["Top row", "2nd row", "3rd row", "4th row", "5th row", "6th row"];
 function cubbyLabel(id) {
-  if (!id) return "Not on the shelf";
+  if (!id) return "Location not set";
   if (!shelf) return id;
   const off = shelf.sections.find((s) => s.offShelf && (s.cubby ?? "OFF") === id);
   if (off) return `${off.label ?? off.name} (${(off.place ?? "off the shelf").toLowerCase()})`;
@@ -123,7 +123,7 @@ function shelfMapHtml(list, idx) {
   const cmp = (a, b) => { const x = order(a), y = order(b); return x[0] - y[0] || byTitle(x[1], y[1]) || x[2] - y[2] || byTitle(x[3], y[3]); };
   const extra = [
     ...shelf.sections.filter((s) => s.offShelf).map((s) => ({ id: s.cubby ?? "OFF", label: s.label ?? s.name, sections: [s.place ?? "Off the shelf"] })),
-    { id: undefined, label: "Not on the shelf", sections: ["No room; stored elsewhere"] },
+    { id: undefined, label: "Location not set", sections: ["Run plan-shelf to place these"] },
   ];
   for (const g of list) if (!g.cubby) (inCubby.get(undefined) ?? inCubby.set(undefined, []).get(undefined)).push(g);
   const cells = [...shelf.plan.cubbies, ...extra.filter((c) => inCubby.get(c.id)?.length)].map((c) => {

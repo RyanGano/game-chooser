@@ -8,6 +8,7 @@ import { stdin as input, stdout as output } from "node:process";
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import { readFile } from "node:fs/promises";
 import { loadGames, saveGames, bggItem, bggIdsFromWikidata, parseBggId, lookupWikipediaMany, bggGameSize } from "./lib.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -114,8 +115,10 @@ if (plan.status !== 0) {
   process.exit(1);
 }
 const placed = (await loadGames()).find((x) => x.name === name);
-console.log(placed?.cubby ? `📍 ${name} goes in cubby ${placed.cubby} (${placed.section}).` : `⚠ No room on the shelf for ${name}; it's listed under "Not on the shelf".`);
-const warnings = plan.stdout.split("\n").filter((l) => (l.startsWith("⚠") && !l.startsWith("⚠ Not on the shelf")) || l.startsWith("↻"));
+const { sections } = JSON.parse(await readFile(path.join(root, "data", "shelf.json"), "utf8"));
+const away = sections.find((s) => s.offShelf && s.cubby === placed.cubby);
+console.log(away ? `📍 ${name} goes in: ${away.label ?? away.name}${away.overflow ? " (no room on the shelf)" : ""}.` : `📍 ${name} goes in cubby ${placed.cubby} (${placed.section}).`);
+const warnings = plan.stdout.split("\n").filter((l) => l.startsWith("⚠") || l.startsWith("↻"));
 if (warnings.length) console.log(warnings.join("\n"));
 
 const push = (await ask("\nCommit and push so the site updates? (y/n)", "y")).toLowerCase();

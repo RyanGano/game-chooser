@@ -70,6 +70,15 @@
       "place": "In the upstairs front closet"
     },
     {
+      "name": "Back bedroom closet",
+      "note": "Games that don't fit on the shelf",
+      "offShelf": true,
+      "overflow": true,
+      "cubby": "BACK-CLOSET",
+      "label": "Back bedroom closet",
+      "place": "Games that don't fit on the shelf"
+    },
+    {
       "name": "Party, word & trivia",
       "note": "Groups, teams, laughing"
     },

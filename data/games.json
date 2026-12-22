@@ -602,7 +602,8 @@
       6.5,
       6.5
     ],
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Black Box Puzzle: Kunst (Art)",
@@ -901,7 +902,8 @@
       10.2,
       2.2
     ],
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Bye, Felicia!",
@@ -1697,7 +1699,8 @@
       2.8
     ],
     "section": "Party, word & trivia",
-    "value": "mid"
+    "value": "mid",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Cranium Booster Box 1",
@@ -1726,7 +1729,8 @@
       3
     ],
     "section": "Party, word & trivia",
-    "value": "mid"
+    "value": "mid",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Crazy 8s",
@@ -1775,7 +1779,8 @@
       10.7,
       2.6
     ],
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Cube Checkers",
@@ -1887,7 +1892,8 @@
       10.5,
       3
     ],
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Disney Villainous",
@@ -1914,7 +1920,8 @@
       10.5,
       2.5
     ],
-    "section": "Strategy & campaigns"
+    "section": "Strategy & campaigns",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Dixit",
@@ -2080,7 +2087,8 @@
       2
     ],
     "image": "https://cf.geekdo-images.com/l50fmNwr_NDd3vFZgzIOOA__itemrep/img/wgIulwLdrBMs7yW-9csqB9zk57Y=/fit-in/246x300/filters:strip_icc()/pic1854888.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/151532"
+    "imageCredit": "https://boardgamegeek.com/boardgame/151532",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Dutch Blitz",
@@ -2222,7 +2230,8 @@
       2.9
     ],
     "section": "Party, word & trivia",
-    "value": "mid"
+    "value": "mid",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Escape from the Mall",
@@ -3383,7 +3392,8 @@
       10.6,
       2.4
     ],
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Fire Tower",
@@ -3778,7 +3788,8 @@
       4
     ],
     "section": "Party, word & trivia",
-    "value": "mid"
+    "value": "mid",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Galactic Destiny",
@@ -3907,7 +3918,8 @@
     "bggId": 93094,
     "bggVerified": true,
     "image": "https://cf.geekdo-images.com/JmtVNbyAvgRvd2HIH23EPA__itemrep@2x/img/jYFbswL4o1GDNVnMUEPOgBP9nms=/fit-in/492x600/filters:strip_icc()/pic2521102.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/93094"
+    "imageCredit": "https://boardgamegeek.com/boardgame/93094",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Gravwell: Escape from the 9th Dimension",
@@ -4098,7 +4110,8 @@
     "bggVerified": true,
     "image": "images/ive-never.jpg",
     "imageLocked": true,
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Impossibles: Sleeping Puppies",
@@ -5655,7 +5668,8 @@
       10,
       3
     ],
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Minecraft Card Game?",
@@ -5951,7 +5965,8 @@
       2.1
     ],
     "section": "Party, word & trivia",
-    "value": "mid"
+    "value": "mid",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Name 5",
@@ -6322,7 +6337,8 @@
       2.5
     ],
     "section": "Party, word & trivia",
-    "value": "mid"
+    "value": "mid",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Pentago",
@@ -6578,7 +6594,8 @@
       10.2,
       3.3
     ],
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Poetry for Neanderthals",
@@ -7420,7 +7437,8 @@
       2.2
     ],
     "image": "https://cf.geekdo-images.com/feDfQsVvpkiBbI1pxOzMwQ__itemrep@2x/img/OJ7SJfgNbYKEejFdD--_0lnQpP4=/fit-in/492x600/filters:strip_icc()/pic7984291.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/406037"
+    "imageCredit": "https://boardgamegeek.com/boardgame/406037",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Sheriff of Nottingham",
@@ -7468,7 +7486,8 @@
     "theme": "Classic",
     "description": "A Simon game; details need checking.",
     "needsReview": true,
-    "section": "Family"
+    "section": "Family",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Skribble Head",
@@ -7818,7 +7837,8 @@
       8,
       1.9
     ],
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Squashed",
@@ -7848,7 +7868,8 @@
       6.5,
       6.5
     ],
-    "sizeLocked": true
+    "sizeLocked": true,
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Squint",
@@ -8069,7 +8090,8 @@
       9,
       6,
       2.5
-    ]
+    ],
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Take Off",
@@ -9147,7 +9169,8 @@
       2.3
     ],
     "image": "https://cf.geekdo-images.com/1jS4znu7CuGTMabzP-uCUQ__itemrep@2x/img/m2xD3_xZTTjo7_Rp09uw5wt7TCE=/fit-in/492x600/filters:strip_icc()/pic1191579.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/6566"
+    "imageCredit": "https://boardgamegeek.com/boardgame/6566",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "We Didn't Playtest This at All",
@@ -9203,7 +9226,8 @@
       4.8,
       4.5
     ],
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "What Do You Meme? Basic",
@@ -9232,7 +9256,8 @@
       1.5
     ],
     "section": "Party, word & trivia",
-    "bggVerified": true
+    "bggVerified": true,
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "What Do You Meme? Family",
@@ -9261,7 +9286,8 @@
       8,
       2
     ],
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "What Do You Meme? Fresh Memes",
@@ -9289,7 +9315,8 @@
       4.5,
       1.5
     ],
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Where in the World Is Carmen Sandiego?",
@@ -9428,7 +9455,8 @@
       2.1
     ],
     "image": "https://cf.geekdo-images.com/cl6xoa6vtLvaTsmaCKwNXw__itemrep@2x/img/8bnDnU14mTI3hSZDLZKEEtrC5ac=/fit-in/492x600/filters:strip_icc()/pic2378096.jpg",
-    "imageCredit": "https://boardgamegeek.com/boardgame/13507"
+    "imageCredit": "https://boardgamegeek.com/boardgame/13507",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Wits & Wagers",
@@ -9455,7 +9483,8 @@
       11.6,
       3.1
     ],
-    "section": "Party, word & trivia"
+    "section": "Party, word & trivia",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Wonky",
@@ -9512,7 +9541,8 @@
       3.4
     ],
     "image": "https://cf.geekdo-images.com/FXs_Jdasyh1CnPfc4A4EhA__itemrep@2x/img/z8XUjp02gb-qAA5WPZtli9XfRfg=/fit-in/492x600/filters:strip_icc()/pic8783277.png",
-    "imageCredit": "https://boardgamegeek.com/boardgame/677"
+    "imageCredit": "https://boardgamegeek.com/boardgame/677",
+    "cubby": "BACK-CLOSET"
   },
   {
     "name": "Would You Rather? (Card Game)",

@@ -121,8 +121,10 @@ shelf top-left first in the order listed there:
 10. **Upstairs closet**: escape rooms, mysteries and jigsaws we don't plan to play again, kept in
    the upstairs front closet (cubby `CLOSET`). Only games whose `shelfSection` is
    `Upstairs closet` go here.
-11. **Party, word & trivia**
-12. **Kids**: the bottom row
+11. **Back bedroom closet**: games that don't fit on the shelf (cubby `BACK-CLOSET`). To keep a
+   game here even when there's room, set its `shelfSection` to `Back bedroom closet`.
+12. **Party, word & trivia**
+13. **Kids**: the bottom row
 
 Only cheap, easy-to-replace games (`value` `low`) go on the bottom row: the kids' games
 first, then low-value games from the other sections, party games first. Kids' games that
@@ -133,14 +135,14 @@ counts as full when the thicknesses add up to 1.15 × its width (`fillLimit`), s
 small boxes end up lying flat on top. That figure was measured on the real shelf. Games
 with no BoardGameGeek size get a typical size for their style.
 
-The collection is bigger than the shelf. Games that don't fit have no cubby, and the site
-lists them under **Not on the shelf**. `fullCubbies` in `shelf.json` lists cubbies that
-are full in real life, and new games are never put there.
+The collection is bigger than the shelf. Games that don't fit go in the back bedroom
+closet, the section marked `overflow` in `shelf.json`. `fullCubbies` in the same file lists
+cubbies that are full in real life, and new games are never put there.
 
 Plain `plan-shelf` never moves a game that already has a cubby. Each new game goes in the
-emptiest cubby that already holds its section. If none has room, the game is listed as not
-on the shelf. Games an earlier run left off the shelf stay off it, since they're stored
-elsewhere. `--fresh` re-sorts everything, ignoring `fullCubbies`.
+emptiest cubby that already holds its section. If none has room, the game goes in the
+back bedroom closet. Games already in that closet stay there. `--fresh` re-sorts everything,
+ignoring `fullCubbies`.
 
 ## Running locally
 
