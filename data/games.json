@@ -7818,7 +7818,6 @@
       8,
       1.9
     ],
-    "cubby": "D3",
     "section": "Party, word & trivia"
   },
   {
@@ -8188,6 +8187,37 @@
     ],
     "cubby": "A3",
     "section": "Strategy & campaigns"
+  },
+  {
+    "name": "The Chameleon",
+    "publisher": "Big Potato Games",
+    "type": "Base game",
+    "minPlayers": 3,
+    "maxPlayers": 8,
+    "minAge": 12,
+    "minTime": 15,
+    "maxTime": 15,
+    "difficulty": "Easy",
+    "style": "Party",
+    "genres": [
+      "Social deduction",
+      "Bluffing",
+      "Party",
+      "Word"
+    ],
+    "theme": "Words",
+    "description": "Give one-word clues to the secret word and catch the player who's bluffing.",
+    "bggId": 227072,
+    "bggVerified": true,
+    "image": "https://cf.geekdo-images.com/-uBkiypUVyRKxNuOI_-ZpQ__itemrep/img/jvv0mLqK_99ftOamm799kL8-Gi8=/fit-in/246x300/filters:strip_icc()/pic3552344.png",
+    "imageCredit": "https://boardgamegeek.com/boardgame/227072",
+    "size": [
+      12.4,
+      8.9,
+      2.2
+    ],
+    "section": "Party, word & trivia",
+    "cubby": "D3"
   },
   {
     "name": "The Core Thing: Core Values",
