@@ -9342,6 +9342,35 @@
     "imageCredit": "https://boardgamegeek.com/boardgame/93563"
   },
   {
+    "name": "Wingspan Pocket",
+    "publisher": "Stonemaier Games",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 5,
+    "minAge": 8,
+    "minTime": 25,
+    "maxTime": 35,
+    "difficulty": "Easy",
+    "style": "Card",
+    "genres": [
+      "Engine building",
+      "Drafting"
+    ],
+    "theme": "Nature & Animals",
+    "description": "Collect food and birds, activating one row of cards each turn to build your flock.",
+    "bggId": 473508,
+    "bggVerified": true,
+    "image": "https://cf.geekdo-images.com/AfkejqlRG__xwd8qPDVh0A__itemrep@2x/img/ZXIx6JyMGhO_3wvjnw4Hub_MQO4=/fit-in/492x600/filters:strip_icc()/pic9667472.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/473508",
+    "size": [
+      6.3,
+      4.3,
+      2
+    ],
+    "cubby": "OFF",
+    "section": "Card game bin"
+  },
+  {
     "name": "Wink",
     "publisher": "Blue Orange Games",
     "type": "Base game",
