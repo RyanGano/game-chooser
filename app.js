@@ -8,7 +8,7 @@ const DIFFICULTIES = ["Easy", "Medium", "Hard"];
 const TYPE_ORDER = ["Base game", "Standalone", "Collection", "Expansion", "Accessory"];
 const STYLE_EMOJI = {
   Board: "♟️", Card: "🃏", Dice: "🎲", Tile: "🧩", Party: "🎉", Word: "🔤", Trivia: "❓",
-  Drawing: "✏️", Dexterity: "🤹", Puzzle: "🧠", Audio: "🎧", Accessory: "🖌️",
+  Drawing: "✏️", Dexterity: "🤹", Puzzle: "🧠", Audio: "🎧", Jigsaw: "🖼️", Accessory: "🖌️",
 };
 
 const PLAYER_BUCKETS = [
@@ -97,7 +97,7 @@ function cardHtml(g, i) {
         <span title="Recommended age">${g.minAge}+</span>
         <span class="diff ${g.difficulty}">${g.difficulty}</span>
       </div>
-      <div>${g.needsReview ? `<span class="tag warn" title="Details need verification">⚠ verify</span> ` : ""}${isExtra(g) ? `<span class="tag exp">${esc(g.type)}</span> ` : ""}<span class="tag">${esc(g.style)}</span> <span class="tag">${esc(g.theme)}</span></div>
+      <div>${g.needsReview ? `<span class="tag warn" title="Details need verification">⚠ verify</span> ` : ""}${g.retired ? `<span class="tag" title="We own it but don't plan to play it again">one-time</span> ` : ""}${isExtra(g) ? `<span class="tag exp">${esc(g.type)}</span> ` : ""}<span class="tag">${esc(g.style)}</span> <span class="tag">${esc(g.theme)}</span></div>
     </div>
   </button>`;
 }
@@ -149,6 +149,7 @@ function readState() {
   $("f-expansions").checked = p.get("extras") === "1";
   $("f-coop").checked = p.get("coop") === "1";
   $("f-review").checked = p.get("review") === "1";
+  $("f-hide-retired").checked = p.get("onetime") === "0";
   $("group").value = p.get("group") ?? "";
   $("sort").value = p.get("sort") ?? "name";
 }
@@ -159,6 +160,7 @@ function writeState() {
   if ($("f-expansions").checked) p.set("extras", "1");
   if ($("f-coop").checked) p.set("coop", "1");
   if ($("f-review").checked) p.set("review", "1");
+  if ($("f-hide-retired").checked) p.set("onetime", "0");
   if ($("group").value) p.set("group", $("group").value);
   if ($("sort").value !== "name") p.set("sort", $("sort").value);
   history.replaceState(null, "", p.size ? `#${p}` : location.pathname + location.search);
@@ -184,13 +186,14 @@ function matches(g) {
   if (!$("f-expansions").checked && isExtra(g) && $("group").value !== "shelf") return false; // expansions take shelf space too
   if ($("f-coop").checked && !isCoop(g)) return false;
   if ($("f-review").checked && !g.needsReview) return false;
+  if ($("f-hide-retired").checked && g.retired) return false;
   return true;
 }
 
 function render() {
   writeState();
   for (const f of FILTERS) $(`f-${f}`).classList.toggle("active", !!$(`f-${f}`).value);
-  const active = FILTERS.filter((f) => $(`f-${f}`).value).length + ($("f-coop").checked ? 1 : 0) + ($("f-review").checked ? 1 : 0) + ($("search").value ? 1 : 0);
+  const active = FILTERS.filter((f) => $(`f-${f}`).value).length + ($("f-coop").checked ? 1 : 0) + ($("f-review").checked ? 1 : 0) + ($("f-hide-retired").checked ? 1 : 0) + ($("search").value ? 1 : 0);
   $("filters").querySelector("summary").textContent = active ? `Filters (${active} active)` : "Filters";
   const sort = SORTS[$("sort").value] ?? SORTS.name;
   visible = games.filter(matches).sort((a, b) => sort(a, b) || SORTS.name(a, b));
@@ -249,6 +252,7 @@ function showDetail(g) {
         ${g.expands ? `<dt>Expands</dt><dd><button class="link" data-name="${esc(g.expands)}">${esc(g.expands)}</button></dd>` : ""}
         ${expansions.length ? `<dt>Add-ons</dt><dd>${expansions.map((x) => `<button class="link" data-name="${esc(x.name)}">${esc(x.name)}</button>`).join(", ")}</dd>` : ""}
       </dl>
+      ${g.retired ? `<p>One-time use: we own it but don't plan to play it again.</p>` : ""}
       ${g.needsReview ? `<p class="review">⚠ Some details for this game are a best guess and need checking.</p>` : ""}
       <div class="links">
         <a href="${bgg}" target="_blank" rel="noopener">BoardGameGeek ↗</a>
@@ -268,6 +272,7 @@ function reset() {
   $("f-expansions").checked = false;
   $("f-coop").checked = false;
   $("f-review").checked = false;
+  $("f-hide-retired").checked = false;
   render();
 }
 
@@ -295,10 +300,10 @@ async function init() {
   if (matchMedia("(max-width: 560px)").matches) $("filters").open = false;
 
   $("search").addEventListener("input", render);
-  for (const id of ["group", "sort", "f-expansions", "f-coop", "f-review", ...FILTERS.map((f) => `f-${f}`)]) $(id).addEventListener("change", render);
+  for (const id of ["group", "sort", "f-expansions", "f-coop", "f-review", "f-hide-retired", ...FILTERS.map((f) => `f-${f}`)]) $(id).addEventListener("change", render);
   $("reset").addEventListener("click", reset);
   $("random").addEventListener("click", () => {
-    const pool = visible.filter((g) => !isExtra(g));
+    const pool = visible.filter((g) => !isExtra(g) && !g.retired);
     if (pool.length) showDetail(pool[Math.floor(Math.random() * pool.length)]);
   });
   $("results").addEventListener("click", (e) => {

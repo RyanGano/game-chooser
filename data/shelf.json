@@ -54,6 +54,22 @@
       "place": "In the garage or basement"
     },
     {
+      "name": "Legendary",
+      "note": "The Marvel Legendary sets, kept together in their own spot",
+      "offShelf": true,
+      "cubby": "LEGENDARY",
+      "label": "Legendary",
+      "place": "In its own spot, apart from the other games"
+    },
+    {
+      "name": "Upstairs closet",
+      "note": "Escape rooms, mysteries and jigsaws we don't plan to play again",
+      "offShelf": true,
+      "cubby": "CLOSET",
+      "label": "Upstairs closet",
+      "place": "In the upstairs front closet"
+    },
+    {
       "name": "Party, word & trivia",
       "note": "Groups, teams, laughing"
     },

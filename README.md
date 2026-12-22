@@ -64,7 +64,7 @@ image URL yourself).
 | --- | --- |
 | `type` | `Base game`, `Standalone`, `Collection`, `Expansion` (also set `expands` to the base game's exact name), `Accessory` |
 | `difficulty` | `Easy`, `Medium`, `Hard` |
-| `style` | The kind of game: `Board`, `Card`, `Dice`, `Tile`, `Party`, `Word`, `Trivia`, `Drawing`, `Dexterity`, `Puzzle`, `Audio`, `Accessory` |
+| `style` | The kind of game: `Board`, `Card`, `Dice`, `Tile`, `Party`, `Word`, `Trivia`, `Drawing`, `Dexterity`, `Puzzle`, `Jigsaw`, `Audio`, `Accessory` |
 | `genres` | List; reuse existing ones where possible (`Cooperative`, `Strategy`, `Deck-building`, `Bluffing`…) |
 | `theme` | One setting, e.g. `Fantasy`, `Space`, `Disney`, `Trains` |
 | `box` | Name of a box that holds several games (e.g. `AEG Black Box`); those games are listed separately but shelved together |
@@ -75,6 +75,7 @@ image URL yourself).
 | `shelfSection` | Puts a game in a named shelf section, overriding the automatic choice |
 | `size` | Box `[length, width, depth]` in inches. Add `"sizeLocked": true` if BGG's size is wrong |
 | `behind` | `true` if the box sits behind the others in its cubby (e.g. Take Off on the top row), so it takes no shelf width |
+| `retired` | `true` for things we own but don't plan to play again (escape rooms, jigsaws). They're listed with a **one-time** tag, and **Pick one for me** skips them |
 | `value` | `low`, `mid` or `high`: how hard the game is to replace, if the guess is wrong. Only `low` games (cheap, still in print) go on the bottom row, where small children can reach |
 | `needsReview` | `true` marks details that are a best guess; the site shows a note |
 
@@ -115,8 +116,13 @@ shelf top-left first in the order listed there:
    set its `shelfSection` to `Legacy & less-used`.
 8. **Outdoor**: lawn and outdoor games, kept in the garage or basement (cubby `OUTDOOR`).
    Only games whose `shelfSection` is `Outdoor` go here.
-9. **Party, word & trivia**
-10. **Kids**: the bottom row
+9. **Legendary**: the Marvel Legendary sets, kept together in their own spot apart from
+   everything else (cubby `LEGENDARY`).
+10. **Upstairs closet**: escape rooms, mysteries and jigsaws we don't plan to play again, kept in
+   the upstairs front closet (cubby `CLOSET`). Only games whose `shelfSection` is
+   `Upstairs closet` go here.
+11. **Party, word & trivia**
+12. **Kids**: the bottom row
 
 Only cheap, easy-to-replace games (`value` `low`) go on the bottom row: the kids' games
 first, then low-value games from the other sections, party games first. Kids' games that
