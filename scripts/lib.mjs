@@ -2,6 +2,9 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import { norm } from "../gift/names.js";
+
+export { norm };
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const GAMES_FILE = path.join(root, "data", "games.json");
@@ -16,16 +19,6 @@ export async function saveGames(games) {
   games.sort((a, b) => a.name.localeCompare(b.name, "en", { sensitivity: "base" }));
   await writeFile(GAMES_FILE, JSON.stringify(games, null, 2) + "\n", "utf8");
 }
-
-/** Loose name comparison: case, punctuation, "The", editions and parentheses ignored. */
-export const norm = (s) =>
-  s.toLowerCase()
-    .replace(/\(.*?\)/g, " ")
-    .replace(/&/g, " and ")
-    .replace(/[^a-z0-9 ]/g, " ")
-    .replace(/\b(the|a|second|2nd|edition|deluxe|game|board|card)\b/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
 
 async function getJson(url, headers = {}) {
   for (let attempt = 0; attempt < 5; attempt++) {

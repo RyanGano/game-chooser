@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find us a game · Game Chooser</title>
+  <meta name="description" content="Gift ideas: games we don't own yet and think we'd like.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/gift/gift.css">
+</head>
+<body>
+  <header class="top">
+    <div class="title-row">
+      <h1>🎁 Find us a game</h1>
+      <a href="/">See the games we have</a>
+    </div>
+    <p class="count">Pick a budget and a kind of game. These are all games we don't own yet.</p>
+    <fieldset class="chips" id="budget"><legend>Budget</legend></fieldset>
+    <fieldset class="chips" id="kind"><legend>What kind?</legend></fieldset>
+  </header>
+
+  <main>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="gifts" id="gifts"></div>
+    <div class="gift-actions">
+      <button id="more" class="btn" type="button">Show me others</button>
+      <button id="share" class="link" type="button">Copy a link to these choices</button>
+    </div>
+    <p class="count" id="hint"></p>
+  </main>
+
+  <footer class="foot">
+    <p>As an Amazon Associate I earn from qualifying purchases.</p>
+    <p>Each price is the regular price at the store named, checked <span id="checked">recently</span>. Amazon's price may be different. Covers come from publishers, stores and Wikipedia, and are used to identify each game.</p>
+  </footer>
+
+  <script src="/gift/gift.js" type="module"></script>
+</body>
+</html>

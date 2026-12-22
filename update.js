@@ -1,7 +1,7 @@
 // Shows a "Refresh" note when the live site no longer matches what this page loaded.
 // There's no build step to stamp a version, so it compares the files themselves.
 
-const FILES = [location.pathname, "app.js", "update.js", "styles.css", "data/games.json", "data/shelf.json", "data/shelf-plan.json"];
+const MAIN_PAGE_FILES = [location.pathname, "app.js", "update.js", "styles.css", "data/games.json", "data/shelf.json", "data/shelf-plan.json"];
 const CHECK_EVERY_MS = 10 * 60 * 1000;
 const MIN_GAP_MS = 60 * 1000; // visibilitychange and focus often fire together
 
@@ -15,15 +15,18 @@ async function read(file, cache) {
   }
 }
 
-/** Call once the page has loaded its data, so the browser's cache holds what it's showing. */
-export async function watchForUpdates() {
+/**
+ * Call once the page has loaded its data, so the browser's cache holds what it's showing.
+ * `files` is every file the page loads.
+ */
+export async function watchForUpdates(files = MAIN_PAGE_FILES) {
   // Made here, not in index.html: just after a deploy, a cached old index.html can run this script.
   const notice = document.createElement("div");
   notice.setAttribute("role", "status");
   document.body.prepend(notice);
 
   // "force-cache" returns the copy the page is using, even if that copy is already out of date.
-  const loaded = await Promise.all(FILES.map((f) => read(f, "force-cache")));
+  const loaded = await Promise.all(files.map((f) => read(f, "force-cache")));
   let checkedAt = -Infinity;
   let found = false;
 
@@ -31,7 +34,7 @@ export async function watchForUpdates() {
     if (found || document.visibilityState !== "visible" || Date.now() - checkedAt < MIN_GAP_MS) return;
     checkedAt = Date.now();
     // "no-cache" asks the server, and leaves the new copies in the cache for the reload to use.
-    const live = await Promise.all(FILES.map((f) => read(f, "no-cache")));
+    const live = await Promise.all(files.map((f) => read(f, "no-cache")));
     if (found || !live.some((text, i) => text !== undefined && loaded[i] !== undefined && text !== loaded[i])) return;
     found = true;
     clearInterval(timer);

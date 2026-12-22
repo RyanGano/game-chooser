@@ -81,6 +81,29 @@ image URL yourself).
 
 Expansions and accessories are hidden unless **Show expansions & accessories** is ticked.
 
+## Gift ideas
+
+[games.ryangano.com/gift/](https://games.ryangano.com/gift/) suggests games we don't own to anyone
+looking for a gift. Visitors pick a budget and a kind of game, and get three ideas at a time. Games in
+smaller boxes tend to come up first, because the shelf is full.
+
+The ideas are in [`data/gift-ideas.json`](data/gift-ideas.json). To drop one, delete its entry. An idea
+disappears from the page by itself once the game is in `data/games.json`, matched by `bggId` or by name.
+
+| Field | Values |
+| --- | --- |
+| `price` | Regular US price in dollars, from the publisher or a game store. Don't copy Amazon's: it only allows showing its prices through its own API |
+| `priceFrom`, `priceChecked` | The page the price came from, and the date it was checked |
+| `asin` | The 10-character code in the game's Amazon address, after `/dp/`. The page adds our Associates tag |
+| `image`, `imageCredit` | The box picture, and the page it came from |
+| `kinds` | One or more of `family`, `party`, `two`, `strategy`, `once` (can only be played once), `addon` (expands a game we own) |
+| `box` | `small`, `medium` or `large` |
+| `because` | Games we own that led to this idea, using their exact names. Not shown on the page |
+| `why` | The reason shown to visitors |
+
+After changing the list, run `node scripts/check-gifts.mjs`. It reports mistakes and covers
+that don't load, and looks up missing ids on Wikidata and covers on Wikipedia.
+
 ## Scripts
 
 | Command | What it does |
@@ -92,6 +115,7 @@ Expansions and accessories are hidden unless **Show expansions & accessories** i
 | `node scripts/fetch-sizes.mjs` | Fetch box sizes from BoardGameGeek for games that don't have one |
 | `node scripts/plan-shelf.mjs` | Give new games a cubby, leaving everything else where it is |
 | `node scripts/plan-shelf.mjs --fresh` | Re-sort the whole shelf from scratch |
+| `node scripts/check-gifts.mjs` | Check the gift ideas, and find their ids and covers |
 
 `find-covers` checks that BoardGameGeek's name for each ID matches ours and drops any
 that don't. It also lists where BGG's player counts or times differ from ours, without

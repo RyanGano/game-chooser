@@ -1,0 +1,1482 @@
+[
+  {
+    "name": "7 Wonders Duel: Pantheon",
+    "price": 26.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/7-wonders-duel-pantheon",
+    "priceChecked": "2026-12-22",
+    "asin": "B01K9MNAOG",
+    "kinds": [
+      "addon"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minAge": 10,
+    "minTime": 30,
+    "maxTime": 30,
+    "box": "small",
+    "because": [
+      "7 Wonders Duel"
+    ],
+    "why": "Adds gods and their powers to our 7 Wonders Duel.",
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/c76c6ede7-Wonders-Duel-Pantheon-Mox-Boarding-House-Seattle.jpg?v=1755727341&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/7-wonders-duel-pantheon"
+  },
+  {
+    "name": "A Fake Artist Goes to New York",
+    "price": 22.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/a-fake-artist-goes-to-new-york",
+    "priceChecked": "2026-12-22",
+    "asin": "B0746GVNHC",
+    "kinds": [
+      "party"
+    ],
+    "minPlayers": 5,
+    "maxPlayers": 10,
+    "minAge": 8,
+    "minTime": 20,
+    "maxTime": 20,
+    "box": "small",
+    "because": [
+      "The Chameleon"
+    ],
+    "why": "Everyone draws one line, but one player doesn't know the subject. It's The Chameleon with a pen.",
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/f9849e79A-Fake-Artist-Goes-to-NY-Mox-Boarding-House-Seattle.jpg?v=1768162689&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/a-fake-artist-goes-to-new-york"
+  },
+  {
+    "name": "Betrayal at House on the Hill",
+    "price": 59.99,
+    "priceFrom": "https://thecompleatstrategist.com/products/woc-f4541uu00-betrayal-at-house-on-the-hill",
+    "priceChecked": "2026-12-22",
+    "asin": "B09H23M384",
+    "kinds": [
+      "strategy",
+      "family"
+    ],
+    "minPlayers": 3,
+    "maxPlayers": 6,
+    "minAge": 12,
+    "minTime": 60,
+    "maxTime": 60,
+    "box": "large",
+    "because": [
+      "Zombicide"
+    ],
+    "why": "Explore a haunted house until someone turns traitor. Different every time.",
+    "bggId": 10547,
+    "image": "https://cdn.shopify.com/s/files/1/0014/6410/7072/files/betrayal-at-house-on-the-hill-in-board-games-at-the-compleat-strategist-883695.jpg?v=1718401676&width=600",
+    "imageCredit": "https://thecompleatstrategist.com/products/woc-f4541uu00-betrayal-at-house-on-the-hill"
+  },
+  {
+    "name": "Calico",
+    "price": 39.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/calico",
+    "priceChecked": "2026-12-22",
+    "asin": "B08B53WGWX",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 4,
+    "minAge": 10,
+    "minTime": 30,
+    "maxTime": 45,
+    "box": "medium",
+    "because": [
+      "Cascadia",
+      "Sagrada"
+    ],
+    "why": "Sew a quilt and attract cats. A tile puzzle for people who like Cascadia and Sagrada.",
+    "bggId": 283155,
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/b1ae3487Calico-Mox-Boarding-House-Seattle.jpg?v=1755728215&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/calico"
+  },
+  {
+    "name": "Camel Up",
+    "price": 42.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/camel-up-second-edition",
+    "priceChecked": "2026-12-22",
+    "asin": "B09KWZMXLX",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 3,
+    "maxPlayers": 8,
+    "minAge": 8,
+    "minTime": 30,
+    "maxTime": 45,
+    "box": "medium",
+    "because": [
+      "Wits & Wagers"
+    ],
+    "why": "Bet on a silly camel race. Good for a big group that likes Wits & Wagers.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/f/fb/Camel_Up_box_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "https://en.wikipedia.org/wiki/Camel_Up"
+  },
+  {
+    "name": "Cartographers",
+    "price": 29.95,
+    "priceFrom": "https://thunderworksgames.com/products/cartographers-board-game",
+    "priceChecked": "2026-12-22",
+    "asin": "B07PDNNLGR",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 100,
+    "minAge": 10,
+    "minTime": 30,
+    "maxTime": 45,
+    "box": "small",
+    "because": [
+      "Tiny Towns"
+    ],
+    "why": "Everyone draws their own map from the same cards. It scratches the same itch as Tiny Towns.",
+    "bggId": 263918,
+    "image": "https://cdn.shopify.com/s/files/1/0525/7753/4134/files/Cartographers-normalized.png?v=1761778991&width=600",
+    "imageCredit": "https://thunderworksgames.com/products/cartographers-board-game"
+  },
+  {
+    "name": "Cascadia: Landmarks",
+    "price": 34.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/cascadia-landmarks",
+    "priceChecked": "2026-12-22",
+    "asin": "B0CB9BRD5N",
+    "kinds": [
+      "addon"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 10,
+    "minTime": 30,
+    "maxTime": 45,
+    "box": "medium",
+    "because": [
+      "Cascadia"
+    ],
+    "why": "Adds landmarks to our Cascadia and lets up to six people play.",
+    "bggId": 385318,
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/71641774CascadiaLandmarks.jpg?v=1755728099&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/cascadia-landmarks"
+  },
+  {
+    "name": "Century: Spice Road",
+    "price": 39.99,
+    "priceFrom": "https://www.thegamesteward.com/products/century-spice-road-board-game",
+    "priceChecked": "2026-12-22",
+    "asin": "B071DXCT5L",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 5,
+    "minAge": 8,
+    "minTime": 30,
+    "maxTime": 45,
+    "box": "medium",
+    "because": [
+      "Splendor"
+    ],
+    "why": "Trade spices up the chain and buy scoring cards. A natural next step from Splendor.",
+    "bggId": 209685,
+    "image": "https://upload.wikimedia.org/wikipedia/en/e/e9/Century_Spice_Road_box_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "https://en.wikipedia.org/wiki/Century%3A_Spice_Road"
+  },
+  {
+    "name": "Clank!: A Deck-Building Adventure",
+    "price": 64.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/clank-a-deck-building-adventure",
+    "priceChecked": "2026-12-22",
+    "asin": "B01KAC6268",
+    "kinds": [
+      "strategy",
+      "family"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 4,
+    "minAge": 12,
+    "minTime": 30,
+    "maxTime": 60,
+    "box": "large",
+    "because": [
+      "Dominion"
+    ],
+    "why": "Sneak into a dragon's lair, grab treasure and get out. Dominion's deck-building with a board and some danger.",
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/675d4fadCLANK_21-Mox-Boarding-House-Seattle.jpg?v=1755731050&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/clank-a-deck-building-adventure"
+  },
+  {
+    "name": "Cockroach Poker",
+    "price": 14.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/cockroach-poker",
+    "priceChecked": "2026-12-22",
+    "asin": "B0BN6YD72Q",
+    "kinds": [
+      "party"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 20,
+    "maxTime": 20,
+    "box": "small",
+    "because": [
+      "Sheriff of Nottingham"
+    ],
+    "why": "Pass a card and maybe lie about which bug it is. Bluffing like Sheriff of Nottingham in a tiny box.",
+    "bggId": 11971,
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/6d8c761bCockroachPoker.jpg?v=1764873729&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/cockroach-poker"
+  },
+  {
+    "name": "Dominion: Prosperity",
+    "price": 44.95,
+    "priceFrom": "https://www.atomicempire.com/Item/320871",
+    "priceChecked": "2026-12-22",
+    "asin": "B0B5B2BP7D",
+    "kinds": [
+      "addon"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 4,
+    "minAge": 13,
+    "minTime": 30,
+    "maxTime": 30,
+    "box": "medium",
+    "because": [
+      "Dominion"
+    ],
+    "why": "Bigger treasures and richer turns for our Dominion. We only have the Empires expansion.",
+    "bggId": 66690,
+    "image": "https://d1rbbjrn2xovty.cloudfront.net/000002/32/08/71/032087144758_big.jpg",
+    "imageCredit": "https://www.atomicempire.com/Item/320871"
+  },
+  {
+    "name": "Dominion: Seaside",
+    "price": 39.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/dominion-seaside-second-edition",
+    "priceChecked": "2026-12-22",
+    "asin": "B0B1VXPX6H",
+    "kinds": [
+      "addon"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 4,
+    "minAge": 13,
+    "minTime": 30,
+    "maxTime": 30,
+    "box": "medium",
+    "because": [
+      "Dominion"
+    ],
+    "why": "Adds cards to our Dominion that carry over to your next turn.",
+    "bggId": 51811,
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/8ff2d5eb12-8-8.jpg?v=1762899803&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/dominion-seaside-second-edition"
+  },
+  {
+    "name": "Dune: Imperium",
+    "price": 55,
+    "priceFrom": "https://shop.direwolfdigital.com/products/dune-imperium-1",
+    "priceChecked": "2026-12-22",
+    "asin": "B08JHB9V72",
+    "kinds": [
+      "strategy"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 4,
+    "minAge": 13,
+    "minTime": 60,
+    "maxTime": 120,
+    "box": "large",
+    "because": [
+      "Dominion",
+      "Lords of Waterdeep"
+    ],
+    "why": "Building a deck and sending out workers in one game. We have Dominion and Lords of Waterdeep, and this joins the two.",
+    "bggId": 316554,
+    "image": "https://upload.wikimedia.org/wikipedia/en/6/62/Dune_Imperium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "https://en.wikipedia.org/wiki/Dune%3A_Imperium"
+  },
+  {
+    "name": "Everdell",
+    "price": 75,
+    "priceFrom": "https://tabletoptycoon.com/products/everdell-standard-edition-2nd-edition",
+    "priceChecked": "2026-12-22",
+    "asin": "B09PGYJPW6",
+    "kinds": [
+      "strategy"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 4,
+    "minAge": 13,
+    "minTime": 40,
+    "maxTime": 80,
+    "box": "large",
+    "because": [
+      "Lords of Waterdeep"
+    ],
+    "why": "Build a woodland city by sending out animal workers. Like Lords of Waterdeep with a softer setting.",
+    "image": "https://cdn.shopify.com/s/files/1/0559/8245/6947/files/Everdell-Standard-Edition-FlatCover-_01.webp?v=1772549363&width=600",
+    "imageCredit": "https://tabletoptycoon.com/products/everdell-standard-edition-2nd-edition"
+  },
+  {
+    "name": "EXIT: The Game – Family: The Trophy Case & Night at the Carnival",
+    "price": 31.95,
+    "priceFrom": "https://www.thamesandkosmos.com/products/exit-the-game-family-the-trophy-case-night-at-the-carnival",
+    "priceChecked": "2026-12-22",
+    "asin": "B0GF48V5TW",
+    "kinds": [
+      "once"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 4,
+    "minAge": 8,
+    "minTime": 45,
+    "maxTime": 75,
+    "box": "small",
+    "because": [
+      "EXIT: The Game – The Haunted Roller Coaster"
+    ],
+    "why": "Two new EXIT cases in one box. We've played more than 30 EXIT games, but not these.",
+    "image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/1_079b49b8-4430-4674-b2a7-5361a6e11907.jpg?v=1785870384&width=600",
+    "imageCredit": "https://www.thamesandkosmos.com/products/exit-the-game-family-the-trophy-case-night-at-the-carnival"
+  },
+  {
+    "name": "Faraway",
+    "price": 29.95,
+    "priceFrom": "https://pandasaurusgames.com/products/faraway",
+    "priceChecked": "2026-12-22",
+    "asin": "B0CZG14VHH",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 6,
+    "minAge": 10,
+    "minTime": 15,
+    "maxTime": 30,
+    "box": "small",
+    "because": [
+      "7 Wonders"
+    ],
+    "why": "Play cards left to right, then score them backwards. Quick, and good for fans of 7 Wonders.",
+    "bggId": 385761,
+    "image": "https://cdn.shopify.com/s/files/1/0064/9972/9490/files/Farawaywebsitethumbnail.png?v=1794766710&width=600",
+    "imageCredit": "https://pandasaurusgames.com/products/faraway"
+  },
+  {
+    "name": "Flamecraft",
+    "price": 44.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/flamecraft",
+    "priceChecked": "2026-12-22",
+    "asin": "B0BJWB514M",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 5,
+    "minAge": 10,
+    "minTime": 60,
+    "maxTime": 60,
+    "box": "medium",
+    "because": [
+      "Lanterns: The Harvest Festival"
+    ],
+    "why": "Help small dragons run shops in a cozy village. Friendly and pretty, like Lanterns.",
+    "bggId": 336986,
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/18c3c14410-28-31.jpg?v=1755725160&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/flamecraft"
+  },
+  {
+    "name": "Forbidden Jungle",
+    "price": 44.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/forbidden-jungle",
+    "priceChecked": "2026-12-22",
+    "asin": "B0CGY4YHFR",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 5,
+    "minAge": 10,
+    "minTime": 45,
+    "maxTime": 45,
+    "box": "medium",
+    "because": [
+      "Forbidden Island",
+      "Forbidden Desert"
+    ],
+    "why": "Another team adventure from the series that includes Forbidden Island and Forbidden Desert, both on our shelf.",
+    "bggId": 380226,
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/773127abForbiddenJungle.jpg?v=1755729840&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/forbidden-jungle"
+  },
+  {
+    "name": "Harmonies",
+    "price": 39.99,
+    "priceFrom": "https://store.asmodee.com/products/harmonies-1",
+    "priceChecked": "2026-12-22",
+    "asin": "B0CVNPHPZY",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 4,
+    "minAge": 10,
+    "minTime": 30,
+    "maxTime": 45,
+    "box": "medium",
+    "because": [
+      "Cascadia",
+      "Azul"
+    ],
+    "why": "Build a landscape from colored tokens and settle animals in it. It's close in feel to Cascadia and Azul.",
+    "bggId": 414317,
+    "image": "https://cdn.shopify.com/s/files/1/0694/1402/7563/files/LIBTL01ML1-image0_2000.jpg?v=1732028567&width=600",
+    "imageCredit": "https://store.asmodee.com/products/harmonies-1"
+  },
+  {
+    "name": "Heat: Pedal to the Metal",
+    "price": 74.99,
+    "priceFrom": "https://store.asmodee.com/products/heat",
+    "priceChecked": "2026-12-22",
+    "asin": "B0BGXPZG4B",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 10,
+    "minTime": 30,
+    "maxTime": 60,
+    "box": "large",
+    "because": [
+      "Formula D"
+    ],
+    "why": "Car racing like Formula D, but you manage a hand of cards and an engine that overheats.",
+    "bggId": 366013,
+    "image": "https://upload.wikimedia.org/wikipedia/en/8/8c/Heat-_Pedal_to_the_Metal_box.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "https://en.wikipedia.org/wiki/Heat%3A_Pedal_to_the_Metal"
+  },
+  {
+    "name": "Herd Mentality",
+    "price": 24.99,
+    "priceFrom": "https://bigpotato.com/products/herd-mentality",
+    "priceChecked": "2026-12-22",
+    "asin": "B093HBBMPT",
+    "kinds": [
+      "party"
+    ],
+    "minPlayers": 4,
+    "maxPlayers": 20,
+    "minAge": 10,
+    "minTime": 20,
+    "maxTime": 20,
+    "box": "medium",
+    "because": [
+      "Compatibility"
+    ],
+    "why": "Write the answer you think everyone else will write. Works for up to 20 people.",
+    "image": "https://cdn.shopify.com/s/files/1/0525/4565/0856/files/HERD_PACKSHOT_1.5x.png?v=1726732836&width=600",
+    "imageCredit": "https://bigpotato.com/products/herd-mentality"
+  },
+  {
+    "name": "Horrified",
+    "price": 39.99,
+    "priceFrom": "https://www.ravensburger.us/en-US/products/games/board-games/horrified-universal-monsters-60001836",
+    "priceChecked": "2026-12-22",
+    "asin": "B07QQHTD4Q",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 5,
+    "minAge": 10,
+    "minTime": 60,
+    "maxTime": 60,
+    "box": "medium",
+    "because": [
+      "Pandemic"
+    ],
+    "why": "Work together to save a town from classic movie monsters, much as Pandemic has you fight diseases.",
+    "image": "https://cdn.shopify.com/s/files/1/0348/4221/4459/products/pic4848330.jpg?v=1586554411&width=600",
+    "imageCredit": "https://www.boardgamesdallas.com/products/horrified-universal-monsters"
+  },
+  {
+    "name": "Jaipur",
+    "price": 26.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/jaipur",
+    "priceChecked": "2026-12-22",
+    "asin": "B07SRMXRZB",
+    "kinds": [
+      "two"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minAge": 10,
+    "minTime": 30,
+    "maxTime": 30,
+    "box": "small",
+    "because": [
+      "Splendor"
+    ],
+    "why": "Trade camels and jewels against one rival. Quick and travel-sized, with a little of Splendor's collecting.",
+    "bggId": 54043,
+    "image": "https://upload.wikimedia.org/wikipedia/en/6/69/Japiur_card_game_box_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "https://en.wikipedia.org/wiki/Jaipur_(card_game)"
+  },
+  {
+    "name": "Just One",
+    "price": 24.99,
+    "priceFrom": "https://store.asmodee.com/products/just-one-refresh",
+    "priceChecked": "2026-12-22",
+    "asin": "B07GJ7NDZQ",
+    "kinds": [
+      "party"
+    ],
+    "minPlayers": 3,
+    "maxPlayers": 7,
+    "minAge": 8,
+    "minTime": 20,
+    "maxTime": 20,
+    "box": "medium",
+    "because": [
+      "Codenames"
+    ],
+    "why": "Write one-word clues, but matching clues cancel out. For people who like Codenames and want to be on the same team.",
+    "bggId": 254640,
+    "image": "https://upload.wikimedia.org/wikipedia/en/6/61/Just_One_box.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "https://en.wikipedia.org/wiki/Just_One_(board_game)"
+  },
+  {
+    "name": "Kingdomino",
+    "price": 24.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/kingdomino",
+    "priceChecked": "2026-12-22",
+    "asin": "B07FH5SCSV",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 4,
+    "minAge": 8,
+    "minTime": 15,
+    "maxTime": 20,
+    "box": "small",
+    "because": [
+      "Carcassonne Big Box"
+    ],
+    "why": "Build a kingdom from domino tiles. It's like a 15-minute Carcassonne.",
+    "bggId": 204583,
+    "image": "https://upload.wikimedia.org/wikipedia/en/a/a3/Kingdomino_Box_Cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "https://en.wikipedia.org/wiki/Kingdomino"
+  },
+  {
+    "name": "Legendary: Weapon X",
+    "price": 24.99,
+    "priceFrom": "https://upperdeckstore.com/legendary-weapon-x.html",
+    "priceChecked": "2026-12-22",
+    "asin": "B0DPJK3WXD",
+    "kinds": [
+      "addon"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 5,
+    "minAge": 14,
+    "minTime": 30,
+    "maxTime": 60,
+    "box": "small",
+    "because": [
+      "Legendary: A Marvel Deck Building Game"
+    ],
+    "why": "A Wolverine expansion for our Legendary collection. We don't have this one yet.",
+    "image": "https://upperdeckstore.com/media/catalog/product/m/a/marvel_legendary_weaponx.jpg",
+    "imageCredit": "https://upperdeckstore.com/legendary-weapon-x.html"
+  },
+  {
+    "name": "Lost Cities",
+    "price": 19.95,
+    "priceFrom": "https://www.thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition",
+    "priceChecked": "2026-12-22",
+    "asin": "B07KLWPHFF",
+    "kinds": [
+      "two"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minAge": 10,
+    "minTime": 30,
+    "maxTime": 30,
+    "box": "small",
+    "because": [
+      "Air, Land & Sea"
+    ],
+    "why": "A classic two-player card game about risky expeditions. Easy to learn and quick, like Air, Land & Sea.",
+    "bggId": 50,
+    "image": "https://upload.wikimedia.org/wikipedia/en/9/93/Lostcities250px.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "https://en.wikipedia.org/wiki/Lost_Cities"
+  },
+  {
+    "name": "Lost Ruins of Arnak",
+    "price": 59.99,
+    "priceFrom": "https://store.czechgames.com/products/lost-ruins-of-arnak",
+    "priceChecked": "2026-12-22",
+    "asin": "B08CD3JVQB",
+    "kinds": [
+      "strategy"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 4,
+    "minAge": 12,
+    "minTime": 30,
+    "maxTime": 120,
+    "box": "large",
+    "because": [
+      "Dominion"
+    ],
+    "why": "Explore an island, dig up artifacts and improve your deck. For Dominion fans who want an adventure.",
+    "bggId": 312484,
+    "image": "https://upload.wikimedia.org/wikipedia/en/0/0c/Lost_Ruins_of_Arnak_box_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "https://en.wikipedia.org/wiki/Lost_Ruins_of_Arnak"
+  },
+  {
+    "name": "Marvel Champions: The Card Game",
+    "price": 69.99,
+    "priceFrom": "https://store.asmodee.com/products/marvel-champions-the-card-game-1",
+    "priceChecked": "2026-12-22",
+    "asin": "B07W1BF6D5",
+    "kinds": [
+      "two",
+      "strategy"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 4,
+    "minAge": 14,
+    "minTime": 45,
+    "maxTime": 90,
+    "box": "large",
+    "because": [
+      "Legendary: A Marvel Deck Building Game"
+    ],
+    "why": "Play as one Marvel hero and team up against a villain. An obvious fit with our wall of Legendary.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/a/ac/Marvel_Champions%2C_core_set_box_art%2C_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "https://en.wikipedia.org/wiki/Marvel_Champions%3A_The_Card_Game"
+  },
+  {
+    "name": "Monikers",
+    "price": 29.99,
+    "priceFrom": "https://cmyk.games/products/monikers",
+    "priceChecked": "2026-12-22",
+    "asin": "B00M07OQ1U",
+    "kinds": [
+      "party"
+    ],
+    "minPlayers": 4,
+    "maxPlayers": 16,
+    "minAge": 17,
+    "minTime": 60,
+    "maxTime": 60,
+    "box": "small",
+    "because": [
+      "Reverse Charades"
+    ],
+    "why": "Guess the same names three ways: talking, one word, then charades. For adults who like Reverse Charades.",
+    "image": "https://cdn.shopify.com/s/files/1/0473/5562/5629/files/Group_14.png?v=1759779868&width=600",
+    "imageCredit": "https://cmyk.games/products/monikers"
+  },
+  {
+    "name": "Mysterium",
+    "price": 49.99,
+    "priceFrom": "https://store.asmodee.com/products/mysterium-2025-refresh",
+    "priceChecked": "2026-12-22",
+    "asin": "B013TJ5P80",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 7,
+    "minAge": 10,
+    "minTime": 45,
+    "maxTime": 45,
+    "box": "large",
+    "because": [
+      "Dixit"
+    ],
+    "why": "A silent ghost gives clues with dreamlike pictures. It's Dixit with a mystery to solve.",
+    "bggId": 181304,
+    "image": "https://upload.wikimedia.org/wikipedia/en/5/5e/Mysterium_board_game_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "https://en.wikipedia.org/wiki/Mysterium_(board_game)"
+  },
+  {
+    "name": "One Night Ultimate Werewolf",
+    "price": 29.95,
+    "priceFrom": "https://beziergames.com/products/one-night-ultimate-werewolf",
+    "priceChecked": "2026-12-22",
+    "asin": "B00HS7GG5G",
+    "kinds": [
+      "party"
+    ],
+    "minPlayers": 3,
+    "maxPlayers": 10,
+    "minAge": 8,
+    "minTime": 10,
+    "maxTime": 10,
+    "box": "small",
+    "because": [
+      "The Resistance"
+    ],
+    "why": "Hidden roles in one 10-minute round. A quicker take on The Resistance.",
+    "image": "https://cdn.shopify.com/s/files/1/0740/4855/products/ONUW_272896be-e795-4aec-9e37-ccd43ca0872d.png?v=1653932533&width=600",
+    "imageCredit": "https://beziergames.com/products/one-night-ultimate-werewolf"
+  },
+  {
+    "name": "Pandemic: On the Brink",
+    "price": 49.99,
+    "priceFrom": "https://store.asmodee.com/products/pandemic-on-the-brink",
+    "priceChecked": "2026-12-22",
+    "asin": "B00CAG5LJ2",
+    "kinds": [
+      "addon"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 5,
+    "minAge": 8,
+    "minTime": 45,
+    "maxTime": 45,
+    "box": "medium",
+    "because": [
+      "Pandemic"
+    ],
+    "why": "New roles, harder viruses and room for a fifth player. We have In the Lab, but not this one.",
+    "bggId": 40849,
+    "image": "https://cdn.shopify.com/s/files/1/0694/1402/7563/products/ZM7111-image0_2000.jpg?v=1691433574&width=600",
+    "imageCredit": "https://store.asmodee.com/products/pandemic-on-the-brink"
+  },
+  {
+    "name": "Parks",
+    "price": 49.99,
+    "priceFrom": "https://keymastergames.com/products/parks",
+    "priceChecked": "2026-12-22",
+    "asin": "B07SVNZXY4",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 5,
+    "minAge": 10,
+    "minTime": 40,
+    "maxTime": 70,
+    "box": "medium",
+    "because": [
+      "Tokaido"
+    ],
+    "why": "Hike the trails and visit national parks. Moving along the path works a lot like Tokaido.",
+    "bggId": 266524,
+    "image": "https://cdn.shopify.com/s/files/1/1898/8501/products/PARKS_Front.jpg?v=1604440491&width=600",
+    "imageCredit": "https://keymastergames.com/products/parks"
+  },
+  {
+    "name": "Patchwork",
+    "price": 29.99,
+    "priceFrom": "https://store.asmodee.com/products/patchwork-revised-edition",
+    "priceChecked": "2026-12-22",
+    "asin": "B0FPXTLZ21",
+    "kinds": [
+      "two"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minAge": 8,
+    "minTime": 15,
+    "maxTime": 30,
+    "box": "medium",
+    "because": [
+      "Azul"
+    ],
+    "why": "Race to fill a quilt with odd-shaped pieces. A calm two-player puzzle for fans of Azul.",
+    "bggId": 163412,
+    "image": "https://cdn.shopify.com/s/files/1/0694/1402/7563/files/LOG007502EN-image0_2000.jpg?v=1764798930&width=600",
+    "imageCredit": "https://store.asmodee.com/products/patchwork-revised-edition"
+  },
+  {
+    "name": "Point Salad",
+    "price": 24.99,
+    "priceFrom": "https://alderacstore.com/point-salad/",
+    "priceChecked": "2026-12-22",
+    "asin": "B07PGQKT5V",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 15,
+    "maxTime": 30,
+    "box": "small",
+    "because": [
+      "Sushi Go!"
+    ],
+    "why": "Fast card picking like Sushi Go!, where every card is either a vegetable or a way to score.",
+    "bggId": 274960,
+    "image": "https://cdn11.bigcommerce.com/s-86h53ibcga/products/259/images/2439/PointSalad_3D__80251.1725644205.500.750.png?c=2",
+    "imageCredit": "https://alderacstore.com/point-salad/"
+  },
+  {
+    "name": "Radlands",
+    "price": 24.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/radlands",
+    "priceChecked": "2026-12-22",
+    "asin": "1988884136",
+    "kinds": [
+      "two"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minAge": 14,
+    "minTime": 20,
+    "maxTime": 40,
+    "box": "small",
+    "because": [
+      "Smash Up"
+    ],
+    "why": "A tense card duel over desert camps. For people who like the card combos in Smash Up.",
+    "bggId": 329082,
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/77442f822-24-49.jpg?v=1755727282&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/radlands"
+  },
+  {
+    "name": "Raiders of the North Sea",
+    "price": 60,
+    "priceFrom": "https://renegadegamestudios.com/raiders-of-the-north-sea/",
+    "priceChecked": "2026-12-22",
+    "asin": "B0721VGFKF",
+    "kinds": [
+      "strategy"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 4,
+    "minAge": 12,
+    "minTime": 60,
+    "maxTime": 80,
+    "box": "large",
+    "because": [
+      "Lords of Waterdeep"
+    ],
+    "why": "Gather a Viking crew and go raiding. A clever twist on sending out workers in Lords of Waterdeep.",
+    "bggId": 170042,
+    "image": "https://cdn11.bigcommerce.com/s-kftzvkkgjv/products/220/images/756/RaidersNS_3DBox_RGB__32728.1614986478.386.513.png?c=1",
+    "imageCredit": "https://renegadegamestudios.com/raiders-of-the-north-sea/"
+  },
+  {
+    "name": "Ready Set Bet",
+    "price": 39.99,
+    "priceFrom": "https://alderacstore.com/ready-set-bet/",
+    "priceChecked": "2026-12-22",
+    "asin": "B09YBXXVLQ",
+    "kinds": [
+      "party"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 9,
+    "minAge": 14,
+    "minTime": 45,
+    "maxTime": 60,
+    "box": "medium",
+    "because": [
+      "Wits & Wagers"
+    ],
+    "why": "Shout and slap down bets during a live horse race. For groups that like Wits & Wagers.",
+    "image": "https://cdn11.bigcommerce.com/s-86h53ibcga/products/639/images/2442/RSB_3D__66577.1725910564.500.750.png?c=2",
+    "imageCredit": "https://alderacstore.com/ready-set-bet/"
+  },
+  {
+    "name": "Sagrada: 5 & 6 Player Expansion",
+    "price": 24.95,
+    "priceFrom": "https://floodgate.games/products/sagrada-5-6-player-expansion",
+    "priceChecked": "2026-12-22",
+    "asin": "B07BN74G2G",
+    "kinds": [
+      "addon"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 13,
+    "minTime": 45,
+    "maxTime": 45,
+    "box": "medium",
+    "because": [
+      "Sagrada"
+    ],
+    "why": "Lets two more people join in on Sagrada.",
+    "image": "https://cdn.shopify.com/s/files/1/2319/3985/files/Sagrada_5_6XPac_Box_Front_right.png?v=1775504225&width=600",
+    "imageCredit": "https://floodgate.games/products/sagrada-5-6-player-expansion"
+  },
+  {
+    "name": "Schotten Totten",
+    "price": 14.95,
+    "priceFrom": "https://levelonegameshop.com/products/schotten-totten",
+    "priceChecked": "2026-12-22",
+    "asin": "B01DCGBMPU",
+    "kinds": [
+      "two"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minAge": 8,
+    "minTime": 20,
+    "maxTime": 20,
+    "box": "small",
+    "because": [
+      "Air, Land & Sea"
+    ],
+    "why": "Fight over nine stones with poker-like sets. Fast, like Air, Land & Sea.",
+    "image": "https://cdn.shopify.com/s/files/1/0396/7320/0807/products/9dc785db39ecb21e4711059effc395bb.jpg?v=1611337997&width=600",
+    "imageCredit": "https://levelonegameshop.com/products/schotten-totten"
+  },
+  {
+    "name": "Scout",
+    "price": 22.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/scout",
+    "priceChecked": "2026-12-22",
+    "asin": "B09Q99T87T",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 5,
+    "minAge": 9,
+    "minTime": 15,
+    "maxTime": 15,
+    "box": "small",
+    "because": [
+      "Red7",
+      "No Thanks!"
+    ],
+    "why": "A clever card game where you can't rearrange your hand. It would sit well beside Red7 and No Thanks!",
+    "bggId": 291453,
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/b872ac892-24-52.jpg?v=1755729185&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/scout"
+  },
+  {
+    "name": "Sea Salt & Paper",
+    "price": 17.95,
+    "priceFrom": "https://pandasaurusgames.com/products/sea-salt-and-paper",
+    "priceChecked": "2026-12-22",
+    "asin": "B0CFMY3SW2",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 4,
+    "minAge": 8,
+    "minTime": 30,
+    "maxTime": 45,
+    "box": "small",
+    "because": [
+      "Sushi Go!"
+    ],
+    "why": "Collect sets of origami sea creatures and choose when to end the round. A tiny box, for fans of Sushi Go!",
+    "bggId": 367220,
+    "image": "https://cdn.shopify.com/s/files/1/0064/9972/9490/files/Productphoto_4.png?v=1794767121&width=600",
+    "imageCredit": "https://pandasaurusgames.com/products/sea-salt-and-paper"
+  },
+  {
+    "name": "Sherlock Holmes Consulting Detective: The Thames Murders & Other Cases",
+    "price": 59.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/sherlock-holmes-consulting-detective-the-thames-murders-other-cases",
+    "priceChecked": "2026-12-22",
+    "asin": "2370990074",
+    "kinds": [
+      "once"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 8,
+    "minAge": 13,
+    "minTime": 60,
+    "maxTime": 120,
+    "box": "medium",
+    "because": [
+      "MicroMacro: Crime City"
+    ],
+    "why": "Ten cases to solve with a map, a directory and newspapers. For people who like the detective work in MicroMacro.",
+    "bggId": 2511,
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/3cf4ecd1Sherlock-Holmes-Consulting-Detective-The-Thames-Murders-and-Other-Cases-Mox-Boarding-House-Seattle.jpg?v=1755729623&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/sherlock-holmes-consulting-detective-the-thames-murders-other-cases"
+  },
+  {
+    "name": "Skull",
+    "price": 20.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/skull",
+    "priceChecked": "2026-12-22",
+    "asin": "B08R2BPLSN",
+    "kinds": [
+      "party"
+    ],
+    "minPlayers": 3,
+    "maxPlayers": 6,
+    "minAge": 10,
+    "minTime": 15,
+    "maxTime": 45,
+    "box": "small",
+    "because": [
+      "Coup"
+    ],
+    "why": "Pure bluffing with coasters and flowers. It's even simpler than Coup.",
+    "bggId": 92415,
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/baa0773c5-25-2023-32.jpg?v=1755726522&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/skull"
+  },
+  {
+    "name": "So Clover!",
+    "price": 27.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/so-clover",
+    "priceChecked": "2026-12-22",
+    "asin": "B0941TJHXX",
+    "kinds": [
+      "party"
+    ],
+    "minPlayers": 3,
+    "maxPlayers": 6,
+    "minAge": 10,
+    "minTime": 30,
+    "maxTime": 30,
+    "box": "medium",
+    "because": [
+      "Codenames: Duet"
+    ],
+    "why": "A word-linking game you win together, for fans of Codenames: Duet.",
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/9ef608b78-3-2023-14.jpg?v=1755726882&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/so-clover"
+  },
+  {
+    "name": "Spirit Island",
+    "price": 69.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/spirit-island",
+    "priceChecked": "2026-12-22",
+    "asin": "B01MUHP51S",
+    "kinds": [
+      "strategy"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 4,
+    "minAge": 13,
+    "minTime": 90,
+    "maxTime": 120,
+    "box": "large",
+    "because": [
+      "Pandemic"
+    ],
+    "why": "Island spirits team up to drive off invaders. A big step up from Pandemic.",
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/9fbf026f5-26-1.jpg?v=1753831123&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/spirit-island"
+  },
+  {
+    "name": "Splendor Duel",
+    "price": 32.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/splendor-duel",
+    "priceChecked": "2026-12-22",
+    "asin": "B0BF57RNPC",
+    "kinds": [
+      "two"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minAge": 10,
+    "minTime": 30,
+    "maxTime": 30,
+    "box": "small",
+    "because": [
+      "Splendor"
+    ],
+    "why": "Splendor rebuilt for two players, with more ways to win.",
+    "bggId": 364073,
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/50d70ed011-10-58.jpg?v=1755726874&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/splendor-duel"
+  },
+  {
+    "name": "Splendor: Cities of Splendor",
+    "price": 39.99,
+    "priceFrom": "https://boardtopiagames.com/products/splendor-cities-of-splendor-expansion",
+    "priceChecked": "2026-12-22",
+    "asin": "B075LQLQ3H",
+    "kinds": [
+      "addon"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 4,
+    "minAge": 10,
+    "minTime": 30,
+    "maxTime": 30,
+    "box": "medium",
+    "because": [
+      "Splendor"
+    ],
+    "why": "Four small expansions in one box for our Splendor.",
+    "image": "https://cdn11.bigcommerce.com/s-wue8xznink/products/2221/images/10006/pic3711701__15374.1586393838.386.513.jpg?c=2",
+    "imageCredit": "https://theboardroomgamecafe.mybigcommerce.com/splendor-cities-of-splendor/"
+  },
+  {
+    "name": "Targi",
+    "price": 24.95,
+    "priceFrom": "https://www.thamesandkosmos.com/products/targi",
+    "priceChecked": "2026-12-22",
+    "asin": "B07B7TTRDF",
+    "kinds": [
+      "two"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minAge": 12,
+    "minTime": 60,
+    "maxTime": 60,
+    "box": "small",
+    "because": [
+      "7 Wonders Duel"
+    ],
+    "why": "Trade in the desert and get in each other's way. A deeper two-player game, like 7 Wonders Duel.",
+    "bggId": 118048,
+    "image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/Web_Targi_3Dbox--Front.jpg?v=1667484504&width=600",
+    "imageCredit": "https://www.thamesandkosmos.com/products/targi"
+  },
+  {
+    "name": "Terraforming Mars: Prelude",
+    "price": 24.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/terraforming-mars-prelude",
+    "priceChecked": "2026-12-22",
+    "asin": "B07F4J9MFZ",
+    "kinds": [
+      "addon"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 5,
+    "minAge": 12,
+    "minTime": 90,
+    "maxTime": 120,
+    "box": "small",
+    "because": [
+      "Terraforming Mars"
+    ],
+    "why": "Gives everyone a head start, so our Terraforming Mars gets going faster.",
+    "bggId": 247030,
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/1fdb53c4Terraforming-Mars-Prelude-Mox-Boarding-House-Seattle.jpg?v=1762900170&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/terraforming-mars-prelude"
+  },
+  {
+    "name": "The Crew: Mission Deep Sea",
+    "price": 14.95,
+    "priceFrom": "https://www.thamesandkosmos.com/products/the-crew-mission-deep-sea",
+    "priceChecked": "2026-12-22",
+    "asin": "B08TX1GGSH",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 5,
+    "minAge": 10,
+    "minTime": 20,
+    "maxTime": 20,
+    "box": "small",
+    "because": [
+      "The Crew: The Quest for Planet Nine"
+    ],
+    "why": "The follow-up to The Crew: The Quest for Planet Nine, with new missions to win as a team.",
+    "bggId": 324856,
+    "image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/TheCrew2_3DBox.jpg?v=1667421638&width=600",
+    "imageCredit": "https://www.thamesandkosmos.com/products/the-crew-mission-deep-sea"
+  },
+  {
+    "name": "The Fox in the Forest",
+    "price": 15.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/fox-in-the-forest",
+    "priceChecked": "2026-12-22",
+    "asin": "B06XP7ZDH1",
+    "kinds": [
+      "two"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minAge": 10,
+    "minTime": 30,
+    "maxTime": 30,
+    "box": "small",
+    "because": [
+      "Skull King"
+    ],
+    "why": "A fairy-tale trick-taking game. It's like Skull King for nights when it's just a pair.",
+    "bggId": 221965,
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/29857f17The-Fox-in-the-Forest-Mox-Boarding-House-Seattle.jpg?v=1754080952&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/fox-in-the-forest"
+  },
+  {
+    "name": "The Quacks of Quedlinburg",
+    "price": 39.99,
+    "priceFrom": "https://cmyk.games/products/quacks",
+    "priceChecked": "2026-12-22",
+    "asin": "B0F4SRMRG9",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 4,
+    "minAge": 10,
+    "minTime": 45,
+    "maxTime": 45,
+    "box": "large",
+    "because": [
+      "Dominion",
+      "Zombie Dice"
+    ],
+    "why": "Pull potion ingredients from a bag and stop before it explodes. It mixes Dominion's building with the luck of Zombie Dice.",
+    "bggId": 244521,
+    "image": "https://cdn.shopify.com/s/files/1/0473/5562/5629/files/Group25.png?v=1759841863&width=600",
+    "imageCredit": "https://cmyk.games/products/quacks"
+  },
+  {
+    "name": "The Resistance: Avalon",
+    "price": 24.99,
+    "priceFrom": "https://www.moxboardinghouse.com/products/the-resistance-avalon",
+    "priceChecked": "2026-12-22",
+    "asin": "B009SAAV0C",
+    "kinds": [
+      "party"
+    ],
+    "minPlayers": 5,
+    "maxPlayers": 10,
+    "minAge": 13,
+    "minTime": 30,
+    "maxTime": 30,
+    "box": "small",
+    "because": [
+      "The Resistance"
+    ],
+    "why": "The Resistance with King Arthur's knights and special roles.",
+    "bggId": 128882,
+    "image": "https://cdn.shopify.com/s/files/1/0712/4533/2653/files/8765ace4Avalon-Mox-Boarding-House-Seattle.jpg?v=1755726955&width=600",
+    "imageCredit": "https://www.moxboardinghouse.com/products/the-resistance-avalon"
+  },
+  {
+    "name": "Ticket to Ride: New York",
+    "price": 27.99,
+    "priceFrom": "https://store.asmodee.com/products/ticket-to-ride-new-york",
+    "priceChecked": "2026-12-22",
+    "asin": "B07F46X4GY",
+    "kinds": [
+      "family"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 4,
+    "minAge": 8,
+    "minTime": 10,
+    "maxTime": 15,
+    "box": "small",
+    "because": [
+      "Ticket to Ride"
+    ],
+    "why": "Ticket to Ride with taxis, finished in 15 minutes.",
+    "bggId": 253284,
+    "image": "https://cdn.shopify.com/s/files/1/0694/1402/7563/files/DO7260-image0_2000_1a3e7836-cc5a-4344-a4c7-e930c5cdd903.jpg?v=1726062707&width=600",
+    "imageCredit": "https://store.asmodee.com/products/ticket-to-ride-new-york"
+  },
+  {
+    "name": "Ticket to Ride: USA 1910",
+    "price": 21.99,
+    "priceFrom": "https://store.asmodee.com/products/ticket-to-ride-usa-1910-expansion",
+    "priceChecked": "2026-12-22",
+    "asin": "B000K8FYAS",
+    "kinds": [
+      "addon"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 5,
+    "minAge": 8,
+    "minTime": 30,
+    "maxTime": 60,
+    "box": "small",
+    "because": [
+      "Ticket to Ride"
+    ],
+    "why": "More tickets and full-size cards for our Ticket to Ride.",
+    "image": "https://cdn.shopify.com/s/files/1/0694/1402/7563/files/DO7216-image0_2000.jpg?v=1696429455&width=600",
+    "imageCredit": "https://store.asmodee.com/products/ticket-to-ride-usa-1910-expansion"
+  },
+  {
+    "name": "Unlock! Heroic Adventures",
+    "price": 40,
+    "priceFrom": "https://store.boardgamebarrister.com/unlock-heroic-adventures/",
+    "priceChecked": "2026-12-22",
+    "asin": "B07NRSY4DW",
+    "kinds": [
+      "once"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 10,
+    "minTime": 60,
+    "maxTime": 60,
+    "box": "medium",
+    "because": [
+      "Unlock! Game Adventures"
+    ],
+    "why": "Three more escape rooms from the Unlock! series, including one based on Alice in Wonderland.",
+    "image": "https://cdn11.bigcommerce.com/s-9im8f1/products/10062/images/13421/unl05_0__20319.1630622434.500.750.jpg?c=2",
+    "imageCredit": "https://store.boardgamebarrister.com/unlock-heroic-adventures/"
+  },
+  {
+    "name": "Unlock! Mystery Adventures",
+    "price": 40,
+    "priceFrom": "https://store.boardgamebarrister.com/unlock-mystery-adventures/",
+    "priceChecked": "2026-12-22",
+    "asin": "B077XVY44P",
+    "kinds": [
+      "once"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 10,
+    "minTime": 60,
+    "maxTime": 60,
+    "box": "medium",
+    "because": [
+      "Unlock! Game Adventures"
+    ],
+    "why": "Three escape rooms in one box, from a series we already play.",
+    "bggId": 228867,
+    "image": "https://cdn11.bigcommerce.com/s-9im8f1/products/10060/images/13428/unl02-0__66478.1685465796.500.750.jpg?c=2",
+    "imageCredit": "https://store.boardgamebarrister.com/unlock-mystery-adventures/"
+  },
+  {
+    "name": "Unlock! Star Wars",
+    "price": 40.99,
+    "priceFrom": "https://www.gamekastle.com/products/unlock-star-wars",
+    "priceChecked": "2026-12-22",
+    "asin": "B08CB9XJS2",
+    "kinds": [
+      "once"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 10,
+    "minTime": 60,
+    "maxTime": 60,
+    "box": "medium",
+    "because": [
+      "Unlock! Game Adventures"
+    ],
+    "why": "Three Star Wars escape rooms in a box. We've played other Unlock! games, but not this one.",
+    "image": "https://cdn.shopify.com/s/files/1/1098/5414/files/product_157595.jpg?v=1750264204&width=600",
+    "imageCredit": "https://www.gamekastle.com/products/unlock-star-wars"
+  },
+  {
+    "name": "Unmatched: Battle of Legends, Volume One",
+    "price": 45,
+    "priceFrom": "https://restorationgames.com/shop/battle-of-legends-vol-1-unmatched/",
+    "priceChecked": "2026-12-22",
+    "asin": "B08LVRQNYK",
+    "kinds": [
+      "two"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 4,
+    "minAge": 9,
+    "minTime": 20,
+    "maxTime": 40,
+    "box": "medium",
+    "because": [
+      "Marvel Dice Throne"
+    ],
+    "why": "King Arthur, Alice, Medusa and Sinbad fight it out. Hero battles like Marvel Dice Throne.",
+    "image": "https://restorationgames.com/wp-content/uploads/2019/07/UM_BoLv1_primary-900x900-1.png",
+    "imageCredit": "https://restorationgames.com/shop/battle-of-legends-vol-1-unmatched/"
+  },
+  {
+    "name": "Unsolved Case Files: Harmony Ashcroft",
+    "price": 26.99,
+    "priceFrom": "https://www.kingsoopers.com/p/unsolved-case-files-harmony-ashcroft/0002185308773",
+    "priceChecked": "2026-12-22",
+    "asin": "B07MPCMXGR",
+    "kinds": [
+      "once"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 8,
+    "minAge": 14,
+    "minTime": 30,
+    "maxTime": 120,
+    "box": "small",
+    "because": [
+      "Unsolved Case Files: Sandra Ivey"
+    ],
+    "why": "Another cold case from the same series as Sandra Ivey, which we've done.",
+    "image": "https://www.unsolvedcasefiles.com/uploads/1/2/2/8/122835582/01-ashcroft_orig.jpg",
+    "imageCredit": "https://www.unsolvedcasefiles.com/"
+  },
+  {
+    "name": "Viticulture Essential Edition",
+    "price": 65,
+    "priceFrom": "https://store.stonemaiergames.com/products/viticulture-essential-edition",
+    "priceChecked": "2026-12-22",
+    "asin": "B018GRSLK4",
+    "kinds": [
+      "strategy"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 13,
+    "minTime": 45,
+    "maxTime": 90,
+    "box": "large",
+    "because": [
+      "Lords of Waterdeep"
+    ],
+    "why": "Run a vineyard in Tuscany through the seasons, sending out workers as in Lords of Waterdeep.",
+    "image": "https://cdn.shopify.com/s/files/1/0900/3540/files/ViticultureBoardGame.png?v=1706204516&width=600",
+    "imageCredit": "https://store.stonemaiergames.com/products/viticulture-essential-edition"
+  },
+  {
+    "name": "Wavelength",
+    "price": 39.99,
+    "priceFrom": "https://cmyk.games/products/wavelength",
+    "priceChecked": "2026-12-22",
+    "asin": "B07T446163",
+    "kinds": [
+      "party"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 12,
+    "minAge": 14,
+    "minTime": 30,
+    "maxTime": 45,
+    "box": "large",
+    "because": [
+      "Hues and Cues"
+    ],
+    "why": "Guess where a clue falls on a hidden dial. Big-group fun like Hues and Cues.",
+    "bggId": 262543,
+    "image": "https://cdn.shopify.com/s/files/1/0473/5562/5629/files/Hvass_Hannibal_007_PhotobyDavidStjernholm.jpg?v=1687451642&width=600",
+    "imageCredit": "https://cmyk.games/products/wavelength"
+  },
+  {
+    "name": "Wyrmspan",
+    "price": 65,
+    "priceFrom": "https://store.stonemaiergames.com/products/wyrmspan",
+    "priceChecked": "2026-12-22",
+    "asin": "B0CJXNW71N",
+    "kinds": [
+      "strategy"
+    ],
+    "minPlayers": 1,
+    "maxPlayers": 5,
+    "minAge": 14,
+    "minTime": 90,
+    "maxTime": 90,
+    "box": "large",
+    "because": [
+      "Wingspan Pocket"
+    ],
+    "why": "Wingspan's dragon cousin. We only have the pocket Wingspan.",
+    "bggId": 410201,
+    "image": "https://upload.wikimedia.org/wikipedia/en/b/b5/Wyrmspan_Board_Game_Box.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "https://en.wikipedia.org/wiki/Wyrmspan"
+  }
+]

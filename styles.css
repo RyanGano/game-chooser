@@ -50,6 +50,7 @@ body {
 .title-row { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
 h1 { font-size: 1.4rem; margin: 0; }
 .count { margin: 0; color: var(--muted); }
+.gift-link { margin-left: auto; color: var(--accent); }
 
 .search-row { display: flex; gap: 8px; margin-top: 10px; }
 #search {
