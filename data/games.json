@@ -7785,6 +7785,35 @@
     "section": "Family"
   },
   {
+    "name": "Splendor: Cities of Splendor",
+    "publisher": "Space Cowboys",
+    "type": "Expansion",
+    "expands": "Splendor",
+    "minPlayers": 2,
+    "maxPlayers": 4,
+    "minAge": 10,
+    "minTime": 30,
+    "maxTime": 30,
+    "difficulty": "Easy",
+    "style": "Card",
+    "genres": [
+      "Engine building",
+      "Set collection"
+    ],
+    "theme": "Renaissance",
+    "description": "Four small expansions in one box: Cities, Trading Posts, Orient and Strongholds.",
+    "bggId": 220653,
+    "image": "https://cf.geekdo-images.com/H7YUcZPxhbq2fPuzuxODlg__itemrep@2x/img/SeDfUhMaA4krMwbzjo1KdUMl7Qw=/fit-in/492x600/filters:strip_icc()/pic3711701.jpg",
+    "imageCredit": "https://boardgamegeek.com/boardgame/220653",
+    "size": [
+      11,
+      8.5,
+      2.8
+    ],
+    "cubby": "C2",
+    "section": "Family"
+  },
+  {
     "name": "Spy Alley",
     "publisher": "Spy Alley Partners",
     "type": "Base game",
