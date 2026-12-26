@@ -548,6 +548,27 @@
     "section": "Family"
   },
   {
+    "name": "Barn Time",
+    "publisher": "Pastime Puzzles",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 300,
+    "maxTime": 600,
+    "difficulty": "Medium",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Farm",
+    "description": "1000-piece jigsaw. Children and animals in a barn by Kim Jacobs, with 100 specially shaped pieces.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
+  },
+  {
     "name": "Beat the Parents",
     "publisher": "Spin Master",
     "type": "Base game",
@@ -574,6 +595,27 @@
     ],
     "cubby": "D1",
     "section": "Party, word & trivia"
+  },
+  {
+    "name": "Beauty and the Beast Christmas Celebration (Thomas Kinkade)",
+    "publisher": "Ceaco",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 300,
+    "maxTime": 600,
+    "difficulty": "Medium",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Disney",
+    "description": "1000-piece jigsaw. Belle and the Beast decorate the ballroom for Christmas.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
   },
   {
     "name": "Befudiom",
@@ -604,6 +646,27 @@
     ],
     "section": "Party, word & trivia",
     "cubby": "BACK-CLOSET"
+  },
+  {
+    "name": "Beyond the Kelp",
+    "publisher": "Odd Pieces",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 300,
+    "maxTime": 600,
+    "difficulty": "Medium",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Ocean",
+    "description": "1000-piece jigsaw. The finished picture differs from the box, revealing what shakes up life under the sea.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
   },
   {
     "name": "Black Box Puzzle: Kunst (Art)",
@@ -1556,6 +1619,27 @@
     ]
   },
   {
+    "name": "Colors on Colors (Karen Puzzles)",
+    "publisher": "Ravensburger",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 300,
+    "maxTime": 600,
+    "difficulty": "Medium",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Abstract",
+    "description": "1000-piece jigsaw. A rainbow of puzzle pieces scattered over puzzles.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
+  },
+  {
     "name": "Compatibility",
     "publisher": "Unknown",
     "type": "Base game",
@@ -1924,6 +2008,27 @@
     "cubby": "BACK-CLOSET"
   },
   {
+    "name": "Disney100 Deco-Luxe Character Collage",
+    "publisher": "Ceaco",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 14,
+    "minTime": 300,
+    "maxTime": 600,
+    "difficulty": "Medium",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Disney",
+    "description": "1000-piece jigsaw. Eight Disney characters, from Mickey to Elsa, in art deco panels.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
+  },
+  {
     "name": "Dixit",
     "publisher": "Libellud",
     "type": "Base game",
@@ -2091,6 +2196,27 @@
     "cubby": "BACK-CLOSET"
   },
   {
+    "name": "Drops of Color (Aimee Stewart)",
+    "publisher": "Buffalo Games",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 900,
+    "maxTime": 1500,
+    "difficulty": "Hard",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Abstract",
+    "description": "2000-piece jigsaw. Water droplets over a rainbow.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
+  },
+  {
     "name": "Dutch Blitz",
     "publisher": "Dutch Blitz Games",
     "type": "Base game",
@@ -2254,6 +2380,28 @@
     "bggId": 312698,
     "image": "https://cf.geekdo-images.com/8JKOCRbuFNKoi2E5W3qpug__itemrep@2x/img/QeiTp2sqhMY807KUfpf8jNCsO3g=/fit-in/492x600/filters:strip_icc()/pic6930383.jpg",
     "imageCredit": "https://boardgamegeek.com/boardgame/312698",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
+  },
+  {
+    "name": "Escape Puzzle: The Circle – Rome",
+    "publisher": "Ravensburger",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 14,
+    "minTime": 300,
+    "maxTime": 600,
+    "difficulty": "Hard",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw",
+      "Escape room"
+    ],
+    "theme": "Mystery",
+    "description": "919-piece jigsaw. Find clues hidden in an Italian villa and decode them with a rotating disk.",
     "shelfSection": "Upstairs closet",
     "retired": true,
     "cubby": "CLOSET",
@@ -3612,7 +3760,7 @@
       "Jigsaw"
     ],
     "theme": "Nature & Animals",
-    "description": "Jigsaw of brightly colored treetops seen from below. The piece count isn't visible in our photo.",
+    "description": "1000-piece jigsaw. Brightly colored treetops seen from below. The box doesn't show a title, so this name is descriptive.",
     "shelfSection": "Upstairs closet",
     "retired": true,
     "needsReview": true,
@@ -3922,6 +4070,27 @@
     "cubby": "BACK-CLOSET"
   },
   {
+    "name": "Gradient Cascade (Karen Puzzles)",
+    "publisher": "Ravensburger",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 300,
+    "maxTime": 600,
+    "difficulty": "Medium",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Abstract",
+    "description": "1027-piece jigsaw. A puzzle about puzzles, with mini puzzles inside the larger image.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
+  },
+  {
     "name": "Gravwell: Escape from the 9th Dimension",
     "publisher": "Cryptozoic Entertainment",
     "type": "Base game",
@@ -4007,6 +4176,28 @@
     "cubby": "B1",
     "section": "Two-player",
     "value": "mid"
+  },
+  {
+    "name": "Hot Air Balloons (Colorluxe)",
+    "publisher": "Lafayette Puzzle Factory",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 600,
+    "maxTime": 1000,
+    "difficulty": "Hard",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Aviation",
+    "description": "1500-piece jigsaw. A balloon festival with sun and clown balloons. The box doesn't show a title, so this name is descriptive.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "needsReview": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
   },
   {
     "name": "How to Rob a Bank",
@@ -4275,6 +4466,27 @@
     ],
     "cubby": "B3",
     "section": "Family"
+  },
+  {
+    "name": "Krypt Black",
+    "publisher": "Ravensburger",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 14,
+    "minTime": 300,
+    "maxTime": 600,
+    "difficulty": "Hard",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Abstract",
+    "description": "736-piece jigsaw. Solid black with no picture, so you go by piece shape alone.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
   },
   {
     "name": "Lanterns: The Harvest Festival",
@@ -5700,6 +5912,28 @@
     "section": "Card game bin"
   },
   {
+    "name": "Mini Puzzle (black)",
+    "publisher": "CHengQiSM",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 12,
+    "minTime": 300,
+    "maxTime": 600,
+    "difficulty": "Hard",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Abstract",
+    "description": "Jigsaw with very small pieces. The box shows a black puzzle; the piece count isn't visible in our photo.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "needsReview": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
+  },
+  {
     "name": "Monopoly Gamer",
     "publisher": "Hasbro",
     "type": "Base game",
@@ -5866,6 +6100,27 @@
     "section": "Upstairs closet"
   },
   {
+    "name": "My Cats and Me",
+    "publisher": "Odd Pieces",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 120,
+    "maxTime": 300,
+    "difficulty": "Medium",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Nature & Animals",
+    "description": "500-piece jigsaw. The picture changes slightly from the box as you build. Art by Song Chuaynukoon.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
+  },
+  {
     "name": "My City",
     "publisher": "Kosmos",
     "type": "Base game",
@@ -5894,50 +6149,6 @@
     "cubby": "A2",
     "section": "Strategy & campaigns",
     "shelfSection": "Strategy & campaigns"
-  },
-  {
-    "name": "Mystery Jigsaw Puzzle (mushroom and flower creatures)",
-    "publisher": "Unknown",
-    "type": "Base game",
-    "minPlayers": 1,
-    "maxPlayers": 6,
-    "minAge": 8,
-    "minTime": 300,
-    "maxTime": 600,
-    "difficulty": "Medium",
-    "style": "Jigsaw",
-    "genres": [
-      "Jigsaw"
-    ],
-    "theme": "Fantasy",
-    "description": "1000-piece jigsaw. Build it to find out what happens next. The name describes the box art.",
-    "shelfSection": "Upstairs closet",
-    "retired": true,
-    "needsReview": true,
-    "cubby": "CLOSET",
-    "section": "Upstairs closet"
-  },
-  {
-    "name": "Mystery Jigsaw Puzzle (robed creatures)",
-    "publisher": "Unknown",
-    "type": "Base game",
-    "minPlayers": 1,
-    "maxPlayers": 6,
-    "minAge": 8,
-    "minTime": 300,
-    "maxTime": 600,
-    "difficulty": "Medium",
-    "style": "Jigsaw",
-    "genres": [
-      "Jigsaw"
-    ],
-    "theme": "Humor",
-    "description": "1000-piece jigsaw. Build it to find out what happens next. The name describes the box art.",
-    "shelfSection": "Upstairs closet",
-    "retired": true,
-    "needsReview": true,
-    "cubby": "CLOSET",
-    "section": "Upstairs closet"
   },
   {
     "name": "Nab-It!",
@@ -6598,6 +6809,27 @@
     "cubby": "BACK-CLOSET"
   },
   {
+    "name": "Playroom",
+    "publisher": "Odd Pieces",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 120,
+    "maxTime": 300,
+    "difficulty": "Medium",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Kids",
+    "description": "500-piece jigsaw. The picture changes slightly from the box as you build. Art by Song Chuaynukoon.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
+  },
+  {
     "name": "Poetry for Neanderthals",
     "publisher": "Exploding Kittens",
     "type": "Base game",
@@ -6902,24 +7134,23 @@
     "section": "Family"
   },
   {
-    "name": "Rainbow Water Drops (Aimee Stewart)",
-    "publisher": "Buffalo Games",
+    "name": "Rainbow Triangle",
+    "publisher": "Bgraamiens",
     "type": "Base game",
     "minPlayers": 1,
     "maxPlayers": 6,
-    "minAge": 8,
-    "minTime": 900,
-    "maxTime": 1500,
+    "minAge": 12,
+    "minTime": 300,
+    "maxTime": 600,
     "difficulty": "Hard",
     "style": "Jigsaw",
     "genres": [
       "Jigsaw"
     ],
     "theme": "Abstract",
-    "description": "2000-piece jigsaw. Water droplets over a rainbow. The box side doesn't give a title, so this name is descriptive.",
+    "description": "1000-piece jigsaw. Bands of rainbow color made of small triangles.",
     "shelfSection": "Upstairs closet",
     "retired": true,
-    "needsReview": true,
     "cubby": "CLOSET",
     "section": "Upstairs closet"
   },
@@ -7469,6 +7700,48 @@
     "section": "Strategy & campaigns"
   },
   {
+    "name": "Shutter Bug",
+    "publisher": "Odd Pieces",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 300,
+    "maxTime": 600,
+    "difficulty": "Medium",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Fantasy",
+    "description": "1000-piece jigsaw. The finished picture differs from the box, revealing why photos are banned in an ancient town.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
+  },
+  {
+    "name": "Siblings",
+    "publisher": "Odd Pieces",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 120,
+    "maxTime": 300,
+    "difficulty": "Medium",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Family",
+    "description": "500-piece jigsaw. The picture changes slightly from the box as you build. Art by Song Chuaynukoon.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
+  },
+  {
     "name": "Simon Says: Slide",
     "publisher": "Unknown",
     "type": "Base game",
@@ -7956,6 +8229,27 @@
     "section": "Card game bin"
   },
   {
+    "name": "Starlight Rainforest",
+    "publisher": "Pastime Puzzles",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 300,
+    "maxTime": 600,
+    "difficulty": "Medium",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Jungle",
+    "description": "1000-piece jigsaw. A moonlit rainforest by David Utz, with 100 specially shaped pieces.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
+  },
+  {
     "name": "Summer Camp",
     "publisher": "Buffalo Games",
     "type": "Base game",
@@ -8240,6 +8534,49 @@
     "section": "Strategy & campaigns"
   },
   {
+    "name": "The Awakened Artifacts",
+    "publisher": "Magic Puzzle Company",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 300,
+    "maxTime": 600,
+    "difficulty": "Medium",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Archaeology",
+    "description": "1000-piece jigsaw. Museum exhibits come to life.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
+  },
+  {
+    "name": "The Cave-1 (3D Vision Inside)",
+    "publisher": "Unknown",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 300,
+    "maxTime": 600,
+    "difficulty": "Medium",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Nature & Animals",
+    "description": "Round wooden jigsaw of a sunset seen through a cave, drawn to look 3D. The piece count isn't visible in our photo.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "needsReview": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
+  },
+  {
     "name": "The Chameleon",
     "publisher": "Big Potato Games",
     "type": "Base game",
@@ -8290,6 +8627,27 @@
     "shelfSection": "Card game bin",
     "section": "Card game bin",
     "cubby": "OFF"
+  },
+  {
+    "name": "The Coveted Comet",
+    "publisher": "Magic Puzzle Company",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 300,
+    "maxTime": 600,
+    "difficulty": "Medium",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Space",
+    "description": "1000-piece jigsaw. Tiny scenes in and under the surface of a comet. Art by Samuel Hayward.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
   },
   {
     "name": "The Crew: The Quest for Planet Nine",
@@ -8585,6 +8943,27 @@
     "section": "Card game bin"
   },
   {
+    "name": "The Puzzled Patron",
+    "publisher": "Magic Puzzle Company",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 300,
+    "maxTime": 600,
+    "difficulty": "Medium",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Fantasy",
+    "description": "1000-piece jigsaw. A one-eyed creature opens a whirlpool in the middle of a busy tavern.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
+  },
+  {
     "name": "The Resistance",
     "publisher": "Indie Boards & Cards",
     "type": "Base game",
@@ -8611,6 +8990,27 @@
     ],
     "cubby": "OFF",
     "section": "Card game bin"
+  },
+  {
+    "name": "The Spooky Shire",
+    "publisher": "Magic Puzzle Company",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 300,
+    "maxTime": 600,
+    "difficulty": "Medium",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Ghosts",
+    "description": "1000-piece jigsaw. A Halloween village full of ghosts, witches and tiny scenes.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
   },
   {
     "name": "The Wimpy Kid: 10-Second Challenge",
