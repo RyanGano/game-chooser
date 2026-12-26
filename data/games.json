@@ -9325,6 +9325,27 @@
     "cubby": "C3"
   },
   {
+    "name": "Turbo 3000",
+    "publisher": "Odd Pieces",
+    "type": "Base game",
+    "minPlayers": 1,
+    "maxPlayers": 6,
+    "minAge": 8,
+    "minTime": 300,
+    "maxTime": 600,
+    "difficulty": "Medium",
+    "style": "Jigsaw",
+    "genres": [
+      "Jigsaw"
+    ],
+    "theme": "Humor",
+    "description": "1000-piece jigsaw. The finished picture differs from the box, revealing what is about to hit a tiny, odd town.",
+    "shelfSection": "Upstairs closet",
+    "retired": true,
+    "cubby": "CLOSET",
+    "section": "Upstairs closet"
+  },
+  {
     "name": "Ultra Tiny Epic Galaxies",
     "publisher": "Gamelyn Games",
     "type": "Base game",
